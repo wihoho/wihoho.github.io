@@ -21,6 +21,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Give GitHub Pages time to publish this push
+        # the script only waits for /apps/ in the sitemap, which is always there, so it used to read the old sitemap
+        run: sleep 150
+
       - name: Submit sitemap URLs to IndexNow
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
