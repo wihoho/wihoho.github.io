@@ -234,6 +234,14 @@ def main() -> int:
         if p.name != "index.md" and "generated: true" not in p.read_text():
             hand_pages.add(p.stem)
 
+    guides = {}  # app_id -> (url, title) of a how-to post written for it (script/app_guides.py sets app_id)
+    for post in sorted((ROOT / "_posts").glob("*.md")):
+        fm = post.read_text().split("---", 2)[1] if post.read_text().startswith("---") else ""
+        m, t = re.search(r"^app_id:\s*(\S+)", fm, re.M), re.search(r'^title:\s*"?(.*?)"?\s*$', fm, re.M)
+        d = re.match(r"(\d{4})-(\d{2})-(\d{2})-(.+)\.md$", post.name)
+        if m and d and m.group(1) not in guides:
+            guides[m.group(1)] = (f"/{d.group(1)}/{d.group(2)}/{d.group(3)}/{d.group(4)}.html", t.group(1) if t else "")
+
     apps = []
     for pkg in pkgs:
         try:
@@ -285,6 +293,8 @@ def main() -> int:
             }
             if related:
                 entry["related"] = related
+            if app_id in guides:
+                entry["post"], entry["post_title"] = guides[app_id]
             text = page(app, app_id, short, job, qa)
             target = ROOT / "apps" / f"{app_id}.md"
             if not args.dry_run:
@@ -292,7 +302,7 @@ def main() -> int:
             written += 1
         entry["updated"] = app.get("updated", "")
         entries.append(entry)
-        llms.append(llms_entry(app, app_id, short, job, qa, prev))
+        llms.append(llms_entry(app, app_id, short, job, qa, entry))
 
     kept = [e for e in old if e["id"] not in {x["id"] for x in entries}]
     all_entries = entries + kept
