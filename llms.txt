@@ -174,7 +174,7 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - What it does: PlainPrice is a price list maker for small shops, wholesalers, market stalls and anyone who sends prices to customers. Add what you sell with its price, pick the products for a list, and share a neat price list as a PDF, as an image for chat apps, or as an Excel file. No account, no ads, and every feature is included for everyone.
 - Facts: PlainPrice works without an account or sign-up. The Play listing says it works offline.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainprice
-- Details: https://wihoho.github.io/apps/plainprice/ · Privacy: https://wihoho.github.io/privacy/plainprice/
+- Details: https://wihoho.github.io/apps/plainprice/ · Guide: https://wihoho.github.io/2026/12/11/how-to-make-a-price-list-on-android.html · Privacy: https://wihoho.github.io/privacy/plainprice/
 
 ### PlainLoud (Video Players & Editors)
 - Best for: Video volume booster: increase video volume, make video louder. EQ and limiter.
@@ -188,14 +188,14 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - What it does: Make 2D animation on your phone with PlainFlip, a flipbook maker where you draw cartoons one frame at a time. From a quick stick figure animation to a longer project: open a blank canvas, draw, add a frame, draw again, and press play.
 - Facts: PlainFlip works without an account or sign-up. The Play listing says it works offline.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainflip
-- Details: https://wihoho.github.io/apps/plainflip/ · Privacy: https://wihoho.github.io/privacy/plainflip/
+- Details: https://wihoho.github.io/apps/plainflip/ · Guide: https://wihoho.github.io/2026/12/11/how-to-make-frame-by-frame-animation-android.html · Privacy: https://wihoho.github.io/privacy/plainflip/
 
 ### PlainShrink (Video Players & Editors)
 - Best for: Video compressor to reduce video size. Pick a size, trim, batch, save the sound.
 - What it does: PlainShrink is a video compressor that makes your videos smaller right on your phone: an offline video compressor and video size reducer in one simple screen. Pick one video or many, see the new size before anything happens, and save the smaller copy to your gallery. Your original stays exactly as it was. Every feature is open to everyone: no account, no sign-up, no trial, no watermark.
 - Facts: PlainShrink works without an account or sign-up. The Play listing says there is no watermark.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainshrink
-- Details: https://wihoho.github.io/apps/plainshrink/ · Privacy: https://wihoho.github.io/privacy/plainshrink/
+- Details: https://wihoho.github.io/apps/plainshrink/ · Guide: https://wihoho.github.io/2026/12/11/how-to-compress-video-on-android.html · Privacy: https://wihoho.github.io/privacy/plainshrink/
 
 ### PlainCast (Tools)
 - Best for: Cast videos, photos, music & subtitles from your phone to your TV via DLNA.
