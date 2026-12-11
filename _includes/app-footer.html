@@ -2,7 +2,9 @@
 {%- if this_app -%}
 <h2>On this site</h2>
 <ul>
+  {%- if this_app.post %}
   <li><a href="{{ this_app.post }}">{{ this_app.post_title }}</a></li>
+  {%- endif %}
   <li><a href="{{ this_app.privacy }}">Privacy policy</a></li>
   <li><a href="{{ '/apps/' | relative_url }}">All Android apps</a></li>
 </ul>
