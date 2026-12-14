@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainDish: free Satellite Finder app for Android, no ads"
+title: "PlainDish: free Satellite Finder app for iPhone & Android, no ads"
 permalink: /apps/plaindish/
 app_id: plaindish
 description: "Satellite finder & dish pointer: azimuth, elevation, tilt & LNB skew. Offline."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Satellite Finder: PlainDish** is a free Android app with no ads. Satellite finder & dish pointer: azimuth, elevation, tilt & LNB skew. Offline.
+**Satellite Finder: PlainDish** is a free iPhone & Android app with no ads. Satellite finder & dish pointer: azimuth, elevation, tilt & LNB skew. Offline.
 {% endraw %}
 
 {% include play-cta.html id="plaindish" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainDish free?** Yes. PlainDish is free on Google Play and has no in-app purchases.
+- **Is PlainDish free?** Yes. PlainDish is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainDish have ads?** No. PlainDish shows no ads.
 - **Do I need an account?** No. PlainDish works without an account or sign-up.
-- **Does PlainDish work offline?** Yes. The Play listing says it works offline.
+- **Does PlainDish work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -76,7 +76,7 @@ An honest note: phone compasses are not survey instruments and can read several 
    "name": "Is PlainDish free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainDish is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainDish is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -100,7 +100,7 @@ An honest note: phone compasses are not survey instruments and can read several 
    "name": "Does PlainDish work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -109,4 +109,4 @@ An honest note: phone compasses are not survey instruments and can read several 
 
 {% include play-cta.html id="plaindish" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 21, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 21, 2026.*

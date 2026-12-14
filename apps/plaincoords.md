@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCoords: free GPS Converter app for Android, no ads"
+title: "PlainCoords: free GPS Converter app for iPhone & Android, no ads"
 permalink: /apps/plaincoords/
 app_id: plaincoords
 description: "GPS converter for coordinates: lat long, DMS, UTM, MGRS and Maidenhead. Offline."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**GPS Converter: PlainCoords** is a free Android app with no ads. GPS converter for coordinates: lat long, DMS, UTM, MGRS and Maidenhead. Offline.
+**GPS Converter: PlainCoords** is a free iPhone & Android app with no ads. GPS converter for coordinates: lat long, DMS, UTM, MGRS and Maidenhead. Offline.
 {% endraw %}
 
 {% include play-cta.html id="plaincoords" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCoords free?** Yes. PlainCoords is free on Google Play and has no in-app purchases.
+- **Is PlainCoords free?** Yes. PlainCoords is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCoords have ads?** No. PlainCoords shows no ads.
 - **Do I need an account?** No. PlainCoords works without an account or sign-up.
-- **Does PlainCoords work offline?** Yes. The Play listing says it works offline.
+- **Does PlainCoords work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -79,7 +79,7 @@ All positions use WGS84. UTM and MGRS cover 80°S to 84°N. PlainCoords is a con
    "name": "Is PlainCoords free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainCoords is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainCoords is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -103,7 +103,7 @@ All positions use WGS84. UTM and MGRS cover 80°S to 84°N. PlainCoords is a con
    "name": "Does PlainCoords work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -112,4 +112,4 @@ All positions use WGS84. UTM and MGRS cover 80°S to 84°N. PlainCoords is a con
 
 {% include play-cta.html id="plaincoords" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 22, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 22, 2026.*

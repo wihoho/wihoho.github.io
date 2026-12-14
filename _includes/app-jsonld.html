@@ -7,8 +7,13 @@
   "name": {{ this_app.name | jsonify }},
   "description": {{ this_app.schema_description | jsonify }},
   "url": {{ this_app.path | absolute_url | jsonify }},
+{%- if this_app.app_store %}
+  "installUrl": [{{ this_app.app_store | jsonify }}, {{ this_app.play | jsonify }}],
+  "operatingSystem": "iOS, Android",
+{%- else %}
   "installUrl": {{ this_app.play | jsonify }},
   "operatingSystem": "Android",
+{%- endif %}
   "applicationCategory": {{ this_app.schema_category | jsonify }},
   "applicationSubCategory": {{ this_app.play_category | jsonify }},
   "contentRating": {{ this_app.content_rating | jsonify }},

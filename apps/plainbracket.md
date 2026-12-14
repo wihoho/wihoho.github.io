@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainBracket: free Tournament Maker app for Android, no ads"
+title: "PlainBracket: free Tournament Maker app for iPhone & Android, no ads"
 permalink: /apps/plainbracket/
 app_id: plainbracket
 description: "Tournament maker for brackets, leagues and round robin. No ads, no sign-up."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Tournament Maker: PlainBracket** is a free Android app with no ads. Tournament maker for brackets, leagues and round robin. No ads, no sign-up.
+**Tournament Maker: PlainBracket** is a free iPhone & Android app with no ads. Tournament maker for brackets, leagues and round robin. No ads, no sign-up.
 {% endraw %}
 
 {% include play-cta.html id="plainbracket" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainBracket free?** Yes. PlainBracket is free on Google Play and has no in-app purchases.
+- **Is PlainBracket free?** Yes. PlainBracket is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainBracket have ads?** No. PlainBracket shows no ads.
 - **Do I need an account?** No. PlainBracket works without an account or sign-up.
-- **Does PlainBracket work offline?** Yes. The Play listing says it works offline.
+- **Does PlainBracket work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -61,7 +61,7 @@ PlainBracket is a tournament maker for knockout brackets, leagues and round robi
 
 - Autosave after every change, written safely so a crash can't wipe a season
 - Back up every tournament and logo to one file and restore it on a new phone, without an account
-- Light and dark theme
+- Light and dark theme, in four colour styles: warm chalk paper, Slate, Ocean or Forest
 
 ### Private by design
 
@@ -80,7 +80,7 @@ Made for football and futsal, basketball, volleyball, tennis and padel, table te
    "name": "Is PlainBracket free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainBracket is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainBracket is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -104,7 +104,7 @@ Made for football and futsal, basketball, volleyball, tennis and padel, table te
    "name": "Does PlainBracket work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -113,4 +113,4 @@ Made for football and futsal, basketball, volleyball, tennis and padel, table te
 
 {% include play-cta.html id="plainbracket" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 4, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*

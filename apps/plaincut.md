@@ -29,7 +29,7 @@ PlainCut is an MP3 cutter, audio cutter, audio editor and ringtone maker that wo
 
 ### Cut and trim
 
-- A clear waveform you can zoom with two fingers. Drag the handles, or type the exact start and end (1:23.4) and nudge them by a tenth of a second.
+- A clear waveform you can zoom with two fingers and scroll at the same zoom, with an overview strip to jump anywhere. Drag the handles, or type the exact start and end (1:23.4) and nudge them by a tenth of a second; Undo selection puts a handle back.
 - Keep the part you select, or remove it and keep the rest: the ends are joined without a click, or blended with an optional crossfade of up to 5 seconds.
 - Multi-cut: mark several parts and keep (or remove) them all in one go.
 - Play the result before you save it, with sound.
@@ -120,4 +120,4 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
 
 {% include play-cta.html id="plaincut" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 10, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*

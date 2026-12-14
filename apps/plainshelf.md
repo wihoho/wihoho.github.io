@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainShelf: free ISBN Scanner app for Android, no ads"
+title: "PlainShelf: free ISBN Scanner app for iPhone & Android, no ads"
 permalink: /apps/plainshelf/
 app_id: plainshelf
 description: "ISBN scanner that adds books to your home library with details filled in"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**ISBN Scanner: PlainShelf** is a free Android app with no ads. ISBN scanner that adds books to your home library with details filled in.
+**ISBN Scanner: PlainShelf** is a free iPhone & Android app with no ads. ISBN scanner that adds books to your home library with details filled in.
 {% endraw %}
 
 {% include play-cta.html id="plainshelf" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainShelf free?** Yes. PlainShelf is free on Google Play and has no in-app purchases.
+- **Is PlainShelf free?** Yes. PlainShelf is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainShelf have ads?** No. PlainShelf shows no ads.
 - **Do I need an account?** No. PlainShelf works without an account or sign-up.
-- **Does PlainShelf work offline?** Yes. The Play listing says it works offline.
+- **Does PlainShelf work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -84,7 +84,7 @@ Your library is stored on your phone. There is no account and no tracking. When 
    "name": "Is PlainShelf free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainShelf is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainShelf is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -108,7 +108,7 @@ Your library is stored on your phone. There is no account and no tracking. When 
    "name": "Does PlainShelf work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -117,4 +117,4 @@ Your library is stored on your phone. There is no account and no tracking. When 
 
 {% include play-cta.html id="plainshelf" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 24, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 24, 2026.*

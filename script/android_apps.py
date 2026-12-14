@@ -22,6 +22,7 @@ import argparse
 import html
 import json
 import re
+import sqlite3
 import sys
 import time
 import urllib.request
@@ -30,6 +31,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+IOS_SCOUT_DB = Path.home() / "ios-scout" / "data" / "ios_scout.db"
+IOS_MAP_PATH = ROOT / "_data" / "ios_apps.yml"
 DEVELOPER = "https://play.google.com/store/apps/developer?id=tedmosby"
 UA = "Mozilla/5.0 (compatible; wihoho-site-builder/1.0)"
 KNOWN = ["TalkLog", "LocalLog", "Starlight", "VocabCurve", "Quill", "Event Creator", "Daily Reflect"]
@@ -105,19 +108,44 @@ def has(text: str, pattern: str) -> bool:
     return re.search(pattern, text, re.I) is not None
 
 
-def quick_answers(app: dict, short: str) -> list[tuple[str, str]]:
+def load_ios_apps(dry_run: bool = False) -> dict[str, str]:
+    """Return {package: asc_app_id} from ios-scout SQLite DB (synced into _data/ios_apps.yml) or cached YAML."""
+    mapping: dict[str, str] = {}
+    if IOS_MAP_PATH.is_file():
+        loaded = yaml.safe_load(IOS_MAP_PATH.read_text()) or {}
+        if isinstance(loaded, dict):
+            mapping.update({str(k): str(v) for k, v in loaded.items() if v})
+    if IOS_SCOUT_DB.is_file():
+        try:
+            with sqlite3.connect(str(IOS_SCOUT_DB)) as c:
+                for pkg, aid in c.execute(
+                    "SELECT package, asc_app_id FROM apps WHERE asc_app_id IS NOT NULL AND asc_app_id != '' ORDER BY package"
+                ).fetchall():
+                    mapping[str(pkg)] = str(aid)
+        except Exception:
+            pass
+    if mapping and not dry_run:
+        IOS_MAP_PATH.write_text(
+            "# Auto-synced from ~/ios-scout/data/ios_scout.db (package -> Apple App Store ID).\n"
+            + yaml.safe_dump(dict(sorted(mapping.items())), sort_keys=True)
+        )
+    return mapping
+
+
+def quick_answers(app: dict, short: str, has_ios: bool = False) -> list[tuple[str, str]]:
     d = app["desc"]
     qa = []
     if not app["iap"]:
-        qa.append((f"Is {short} free?", f"Yes. {short} is free on Google Play and has no in-app purchases."))
+        stores = "the App Store and Google Play" if has_ios else "Google Play"
+        qa.append((f"Is {short} free?", f"Yes. {short} is free on {stores} and has no in-app purchases."))
     if not app["contains_ads"]:
         qa.append((f"Does {short} have ads?", f"No. {short} shows no ads."))
     if has(d, r"no account|no sign[- ]?up|without an account|no login"):
         qa.append((f"Do I need an account?", f"No. {short} works without an account or sign-up."))
     if has(d, r"no internet (access|permission)|has no internet|works (fully |completely )?offline|works offline"):
-        qa.append((f"Does {short} work offline?", f"Yes. The Play listing says it works offline."))
+        qa.append((f"Does {short} work offline?", "Yes. It works offline." if has_ios else "Yes. The Play listing says it works offline."))
     if has(d, r"no watermark"):
-        qa.append((f"Does {short} add a watermark?", "No. The Play listing says there is no watermark."))
+        qa.append((f"Does {short} add a watermark?", "No. There is no watermark." if has_ios else "No. The Play listing says there is no watermark."))
     return qa
 
 
@@ -149,13 +177,14 @@ def yaml_str(s: str) -> str:
     return json.dumps(s, ensure_ascii=False)
 
 
-def page(app: dict, app_id: str, short: str, job: str, qa: list) -> str:
+def page(app: dict, app_id: str, short: str, job: str, qa: list, app_store_url: str = "") -> str:
     free_bits = []
     if not app["iap"]:
         free_bits.append("free")
     lead_tail = "no ads" if not app["contains_ads"] else ""
     job_words = "" if job in (short, app["title"]) else f"{job} "
-    head_title = f"{short}: {'free ' if free_bits else ''}{job_words}app for Android" + (", no ads" if lead_tail else "")
+    plat_label = "iPhone & Android" if app_store_url else "Android"
+    head_title = f"{short}: {'free ' if free_bits else ''}{job_words}app for {plat_label}" + (", no ads" if lead_tail else "")
     meta_desc = app["short"] or job
     lines = [
         "---",
@@ -169,7 +198,7 @@ def page(app: dict, app_id: str, short: str, job: str, qa: list) -> str:
         "---",
         "",
     ]
-    intro = f"**{app['title']}** is a {'free ' if free_bits else ''}Android app"
+    intro = f"**{app['title']}** is a {'free ' if free_bits else ''}{plat_label} app"
     intro += f" with no ads" if lead_tail else ""
     intro += f". {meta_desc}" if meta_desc else "."
     if not meta_desc.endswith((".", "!", "?")):
@@ -192,11 +221,13 @@ def page(app: dict, app_id: str, short: str, job: str, qa: list) -> str:
         }
         lines += ['<script type="application/ld+json">', json.dumps(faq, ensure_ascii=False, indent=1), "</script>", ""]
     lines += ['{% include play-cta.html id="' + app_id + '" content="app" %}', ""]
-    lines += [f"*Facts on this page come from the Google Play listing, updated {app['updated'] or 'recently'}.*", ""]
+    src_note = "App Store and Google Play listings" if app_store_url else "Google Play listing"
+    lines += [f"*Facts on this page come from the {src_note}, updated {app['updated'] or 'recently'}.*", ""]
     return "\n".join(lines)
 
 
-def llms_entry(app: dict, app_id: str, short: str, job: str, qa: list, existing: dict | None) -> str:
+def llms_entry(app: dict, app_id: str, short: str, job: str, qa: list, existing: dict | None,
+               app_store_url: str = "") -> str:
     first = app["desc"].split("\n\n")[0].replace("\n", " ").strip()
     price = "free" + (", no in-app purchases" if not app["iap"] else "") + (", no ads" if not app["contains_ads"] else "")
     out = [f"### {short} ({app['genre'] or 'App'})",
@@ -211,7 +242,10 @@ def llms_entry(app: dict, app_id: str, short: str, job: str, qa: list, existing:
         extra += f" · Guide: https://wihoho.github.io{existing['post']}"
     if app["privacy"]:
         extra += f" · Privacy: {app['privacy']}"
-    out.append(f"- Price: {price}. Google Play: https://play.google.com/store/apps/details?id={app['package']}")
+    stores = f"Google Play: https://play.google.com/store/apps/details?id={app['package']}"
+    if app_store_url:
+        stores = f"App Store: {app_store_url} · {stores}"
+    out.append(f"- Price: {price}. {stores}")
     out.append(f"- Details: {detail}{extra}")
     return "\n".join(out)
 
@@ -264,14 +298,20 @@ def main() -> int:
         by_genre.setdefault(app.get("genre", ""), []).append(app_id)
         rows.append((app, app_id, short, job))
 
+    ios_apps = load_ios_apps(dry_run=args.dry_run)
+
     entries, llms = [], []
     written = 0
     for app, app_id, short, job in rows:
-        qa = quick_answers(app, short)
+        asc_id = ios_apps.get(app["package"], "")
+        app_store_url = f"https://apps.apple.com/app/id{asc_id}" if asc_id else ""
+        qa = quick_answers(app, short, has_ios=bool(app_store_url))
         prev = old_by_id.get(app_id)
         if app_id in hand_pages and prev:
             entry = dict(prev)  # hand-written: keep its words, refresh the volatile facts only
             entry["image"] = app["image"] or prev.get("image")
+            if app_store_url:
+                entry["app_store"] = app_store_url
         else:
             related = [x for x in by_genre.get(app.get("genre", ""), []) if x != app_id][:2]
             entry = {
@@ -291,18 +331,20 @@ def main() -> int:
                 "image": app["image"],
                 "generated": True,
             }
+            if app_store_url:
+                entry["app_store"] = app_store_url
             if related:
                 entry["related"] = related
             if app_id in guides:
                 entry["post"], entry["post_title"] = guides[app_id]
-            text = page(app, app_id, short, job, qa)
+            text = page(app, app_id, short, job, qa, app_store_url=app_store_url)
             target = ROOT / "apps" / f"{app_id}.md"
             if not args.dry_run:
                 target.write_text(text)
             written += 1
         entry["updated"] = app.get("updated", "")
         entries.append(entry)
-        llms.append(llms_entry(app, app_id, short, job, qa, entry))
+        llms.append(llms_entry(app, app_id, short, job, qa, entry, app_store_url=app_store_url))
 
     kept = [e for e in old if e["id"] not in {x["id"] for x in entries}]
     all_entries = entries + kept

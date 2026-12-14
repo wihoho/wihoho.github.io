@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPrice: free Price List Maker app for Android, no ads"
+title: "PlainPrice: free Price List Maker app for iPhone & Android, no ads"
 permalink: /apps/plainprice/
 app_id: plainprice
 description: "Price list maker for shops: PDF, image or Excel, many lists, no account needed"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Price List Maker: PlainPrice** is a free Android app with no ads. Price list maker for shops: PDF, image or Excel, many lists, no account needed.
+**Price List Maker: PlainPrice** is a free iPhone & Android app with no ads. Price list maker for shops: PDF, image or Excel, many lists, no account needed.
 {% endraw %}
 
 {% include play-cta.html id="plainprice" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPrice free?** Yes. PlainPrice is free on Google Play and has no in-app purchases.
+- **Is PlainPrice free?** Yes. PlainPrice is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPrice have ads?** No. PlainPrice shows no ads.
 - **Do I need an account?** No. PlainPrice works without an account or sign-up.
-- **Does PlainPrice work offline?** Yes. The Play listing says it works offline.
+- **Does PlainPrice work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -78,7 +78,7 @@ Good for grocery shops, hardware and spare-parts stores, bakeries, clothing and 
    "name": "Is PlainPrice free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPrice is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainPrice is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,7 +102,7 @@ Good for grocery shops, hardware and spare-parts stores, bakeries, clothing and 
    "name": "Does PlainPrice work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -111,4 +111,4 @@ Good for grocery shops, hardware and spare-parts stores, bakeries, clothing and 
 
 {% include play-cta.html id="plainprice" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 4, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 4, 2026.*

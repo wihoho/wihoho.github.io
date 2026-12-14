@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCost: free Cake Pricing Calc app for Android, no ads"
+title: "PlainCost: free Cake Pricing Calc app for iPhone & Android, no ads"
 permalink: /apps/plaincost/
 app_id: plaincost
 description: "Cake pricing calculator: cost and sale price per piece from your ingredients."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Cake Pricing Calc: PlainCost** is a free Android app with no ads. Cake pricing calculator: cost and sale price per piece from your ingredients.
+**Cake Pricing Calc: PlainCost** is a free iPhone & Android app with no ads. Cake pricing calculator: cost and sale price per piece from your ingredients.
 {% endraw %}
 
 {% include play-cta.html id="plaincost" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCost free?** Yes. PlainCost is free on Google Play and has no in-app purchases.
+- **Is PlainCost free?** Yes. PlainCost is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCost have ads?** No. PlainCost shows no ads.
 - **Do I need an account?** No. PlainCost works without an account or sign-up.
-- **Does PlainCost work offline?** Yes. The Play listing says it works offline.
+- **Does PlainCost work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -95,7 +95,7 @@ For home bakery pricing at markets and orders, meal prep or catering, think of i
    "name": "Is PlainCost free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainCost is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainCost is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -119,7 +119,7 @@ For home bakery pricing at markets and orders, meal prep or catering, think of i
    "name": "Does PlainCost work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -128,4 +128,4 @@ For home bakery pricing at markets and orders, meal prep or catering, think of i
 
 {% include play-cta.html id="plaincost" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 4, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 4, 2026.*

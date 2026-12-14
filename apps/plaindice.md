@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainDice: free D20 RPG Dice Roller app for Android, no ads"
+title: "PlainDice: free D20 RPG Dice Roller app for iPhone & Android, no ads"
 permalink: /apps/plaindice/
 app_id: plaindice
 description: "Dice roller for RPGs & board games: d20, custom dice & coin flip. Offline."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**D20 RPG Dice Roller: PlainDice** is a free Android app with no ads. Dice roller for RPGs & board games: d20, custom dice & coin flip. Offline.
+**D20 RPG Dice Roller: PlainDice** is a free iPhone & Android app with no ads. Dice roller for RPGs & board games: d20, custom dice & coin flip. Offline.
 {% endraw %}
 
 {% include play-cta.html id="plaindice" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainDice free?** Yes. PlainDice is free on Google Play and has no in-app purchases.
+- **Is PlainDice free?** Yes. PlainDice is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainDice have ads?** No. PlainDice shows no ads.
 - **Do I need an account?** No. PlainDice works without an account or sign-up.
-- **Does PlainDice work offline?** Yes. The Play listing says it works offline.
+- **Does PlainDice work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -76,7 +76,7 @@ Ideal for family board games, tabletop role-playing campaigns, party games, clas
    "name": "Is PlainDice free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainDice is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainDice is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -100,7 +100,7 @@ Ideal for family board games, tabletop role-playing campaigns, party games, clas
    "name": "Does PlainDice work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -109,4 +109,4 @@ Ideal for family board games, tabletop role-playing campaigns, party games, clas
 
 {% include play-cta.html id="plaindice" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 15, 2026.*

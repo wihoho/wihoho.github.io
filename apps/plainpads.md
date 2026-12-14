@@ -3,7 +3,7 @@ layout: app
 title: "PlainPads: Beat Maker Drum Pad"
 permalink: /apps/plainpads/
 app_id: plainpads
-description: "Play drum pads, sequence 16 steps, and loop overdubs on Android. PlainPads has no sign-up, no trial screen, and no internet permission."
+description: "Play drum pads, sequence 16 steps, and loop overdubs on iPhone and Android. PlainPads has no sign-up, no trial screen, and no internet permission."
 image: https://play-lh.googleusercontent.com/OGGuLjKOvLZ9mGd8N0r6C3f5TtpbIUj-V69P9fgrOzkjU3Z6SKk4qheGLXAegd9mrpD5JMlFpLwmVBV3CUpZkMo
 ---
 

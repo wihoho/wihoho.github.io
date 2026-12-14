@@ -21,6 +21,7 @@
   related:
   - plainscan
   - plainwifi
+  app_store: https://apps.apple.com/app/id6840874535
 - id: plaincut
   short_name: PlainCut
   name: 'MP3 Cutter & Editor: PlainCut'
@@ -41,7 +42,7 @@
   - plainpitch
   post: /2026/12/11/how-to-cut-an-mp3-on-android.html
   post_title: How to Cut an MP3 on Android
-  updated: Dec 10, 2026
+  updated: Dec 14, 2026
 - id: plainbracket
   short_name: PlainBracket
   name: 'Tournament Maker: PlainBracket'
@@ -57,9 +58,10 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/IlBzBDK8FSgIjVvqZZwyR93g1ywh3DLGJGn0PSJ3bVWz92FifjMDcggXrco98qKZBZjhuul9lDWH--3Qdm9s
   generated: true
+  app_store: https://apps.apple.com/app/id6842415032
   post: /2026/12/11/how-to-make-a-tournament-bracket-on-android.html
   post_title: How to Make a Tournament Bracket on Android
-  updated: Dec 4, 2026
+  updated: Dec 14, 2026
 - id: plainpads
   short_name: PlainPads
   name: 'PlainPads: Beat Maker Drum Pad'
@@ -79,6 +81,7 @@
   image: https://play-lh.googleusercontent.com/OGGuLjKOvLZ9mGd8N0r6C3f5TtpbIUj-V69P9fgrOzkjU3Z6SKk4qheGLXAegd9mrpD5JMlFpLwmVBV3CUpZkMo
   related:
   - plainloud
+  app_store: https://apps.apple.com/app/id6841459714
 - id: plainpitch
   short_name: PlainPitch
   name: 'Pitch Changer: PlainPitch'
@@ -174,6 +177,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/_gHooxyVzj1_zImga9e2QGk_v2VLyDG4OTpfXDoHv7kJSIfQfQUD0fsW4qNlnzsUq805JAoIRUIa4JCqqeT8
   generated: true
+  app_store: https://apps.apple.com/app/id6842426031
   related:
   - plainhours
   - plainshop
@@ -200,7 +204,7 @@
   - plainhue
   post: /2026/12/11/how-to-make-frame-by-frame-animation-android.html
   post_title: How to Make a Frame-by-Frame Animation on Android
-  updated: Nov 22, 2026
+  updated: Dec 14, 2026
 - id: plaincast
   short_name: PlainCast
   name: 'DLNA Cast: PlainCast'
@@ -219,7 +223,7 @@
   related:
   - plaindish
   - plainrec
-  updated: Dec 3, 2026
+  updated: Dec 14, 2026
 - id: plainpassport
   short_name: PlainPassport
   name: 'ID Photo Maker: PlainPassport'
@@ -273,6 +277,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/4gTLvTkSgxrCQkEq2bDgE3jem2wHYSchnAwVgVOxaWdFh2_RUKTEQopdT5iQQRobAe-5wmt7l-7Vd0v7hOxNn10
   generated: true
+  app_store: https://apps.apple.com/app/id6842425733
   related:
   - plaincast
   - plainrec
@@ -330,6 +335,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/9RQGPTzeyj2oDKiwUAJyWPE8Rf4R0zpzqqof5RyDCKSCytxj8DpaQC60xtz8GbLOwgOviji4XrhUKsfyJCKmEw
   generated: true
+  app_store: https://apps.apple.com/app/id6842426730
   related:
   - plainmark
   - plainpassport
@@ -367,6 +373,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/JWr3TlausKPEwcz-TE4LBbJm93VhFyMsM_epHXuKjaJD3gzJPbt3frHGsiDYS3mAiHU5QpBflvTAUh12nwaNQQ
   generated: true
+  app_store: https://apps.apple.com/app/id6842426066
   related:
   - starlight
   - plainbaby
@@ -424,6 +431,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/gwi2U2UZkcDsnYoWlYDhH166plwqrTXAs3JROuk05Ix_06AMl3kBM5o2xIeM6zmqovPWgafUkjA2XZaZsg2M
   generated: true
+  app_store: https://apps.apple.com/app/id6842426754
   related:
   - plaincast
   - plaindish
@@ -446,7 +454,7 @@
   related:
   - plainplan
   - event-creator
-  updated: Dec 11, 2026
+  updated: Dec 14, 2026
 - id: plainaltitude
   short_name: PlainAltitude
   name: 'Altimeter: PlainAltitude'
@@ -462,6 +470,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/hXkbZofyqjhHn_ZaRYffciIryz_BabGwdHRXKg-RUM8VHT4ko_HVH8Q3FsYAEvtokegpFtsHZZl_J4rHGxI3
   generated: true
+  app_store: https://apps.apple.com/app/id6842020817
   related:
   - plaincast
   - plaindish
@@ -595,6 +604,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/mxpQrX2KrKzLUMGYpSFquLz04dB9_wlwBiBxf5tfnhaem2KXScPdn02nOXQbXp6e5sqVuW2tO91-VZRFdJcV8g
   generated: true
+  app_store: https://apps.apple.com/app/id6842427292
   related:
   - plainsky
   updated: Nov 24, 2026
@@ -613,6 +623,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/urQU-7nZaWFRFfS8730ToeDEY9L2dU5gewIMzT1cES_4i6RWe0ZSCdAzmr9NK3v1SCGJfeK14sWiut0VXBnGfpA
   generated: true
+  app_store: https://apps.apple.com/app/id6842426472
   updated: Dec 4, 2026
 - id: plaintally
   short_name: PlainTally
@@ -633,6 +644,7 @@
   image: https://play-lh.googleusercontent.com/7kFLht1sxNd1jd9i4R7BJr_k_xl6izxNc_pECVVr64lU41Lkj01Ox9cGn4iVbwdBU3SgxolByLki5YhDJy2u9g4
   related:
   - plainscan
+  app_store: https://apps.apple.com/app/id6842426529
 - id: plainpet
   short_name: PlainPet
   name: 'Dog Weight Tracker: PlainPet'
@@ -779,6 +791,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/1qqhtWhTtQHZAeJuWpKOf4BKzj1BQfdt7I_YdnOd4VSUAf5jJJSbzDpI6F5tYqyFWXSO6glA6ZI2CVCMlsOf
   generated: true
+  app_store: https://apps.apple.com/app/id6842427168
   related:
   - plainarea
   - plainbus
@@ -855,7 +868,7 @@
   related:
   - plaingrade
   - leetcode
-  updated: Dec 8, 2026
+  updated: Dec 14, 2026
 - id: plainschengen
   short_name: PlainSchengen
   name: 'Schengen 90/180: PlainSchengen'
@@ -871,6 +884,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/sLQDPgMLvneTEkwJwD_zepebWMuOFTdXekwZ0SOEFAG-daApkcYzd5mtd2iXZLX9uJuDybGimj871E8wQz2QWw
   generated: true
+  app_store: https://apps.apple.com/app/id6842427795
   updated: Dec 5, 2026
 - id: plainplate
   short_name: PlainPlate
@@ -887,6 +901,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/wnXYow8D8p2Y4YZ2l_PmOtSKVA1rwQbb0CJ5GROqcxnBY1zRscmPCmFm9S5YZdFxp-vobEtSj7Ie5NSVlsO7nFA
   generated: true
+  app_store: https://apps.apple.com/app/id6842416430
   related:
   - plainsip
   - plaininterval
@@ -1080,7 +1095,7 @@
   related:
   - plaincast
   - plaindish
-  updated: Dec 7, 2026
+  updated: Dec 14, 2026
 - id: plainscan
   short_name: PlainScan
   name: 'PlainScan: PDF Doc Scanner'
@@ -1101,6 +1116,7 @@
   related:
   - plainthread
   - plainplan
+  app_store: https://apps.apple.com/app/id6844568973
 - id: starlight
   short_name: Starlight
   name: 'Kids Rewards Chart: Starlight'
@@ -1173,6 +1189,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/pcsb/AEecphZhHQ3jb12BqwCZxBSPV5vrHNu0jD2iydZl2LJowfQsHuVmJpA5JEnahjWmiEfUmL7lre9lTFgnMqVP2TW4AMnegDCf56A
   generated: true
+  app_store: https://apps.apple.com/app/id6842427540
   related:
   - plaincast
   - plaindish
@@ -1464,8 +1481,8 @@
   play: https://play.google.com/store/apps/details?id=com.wihoho.plainlogo
   privacy: https://wihoho.github.io/privacy/plainlogo/
   developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'AI logo generator: type your brand name, get 4 logo concepts, edit, export PNG'
-  schema_description: PlainLogo is an AI logo generator for your phone. Type a business name, add a slogan if you like, pick an industry, a style and a colour palette, then tap Generate. Four concepts draw in about a minute each. The AI draws the symbol; PlainLogo sets the name and slogan in real fonts, so spelling is always right.
+  short: 'AI logo generator: type your brand name, get logo concepts, edit, export PNG'
+  schema_description: PlainLogo is an AI logo generator for your phone. Type a business name, add a slogan if you like, pick an industry, a style and a colour palette, then tap Generate. Each tap draws a new concept in about a minute. The AI draws the symbol; PlainLogo sets the name and slogan in real fonts, so spelling is always right.
   schema_category: DesignApplication
   play_category: Art & Design
   content_rating: Everyone
@@ -1474,7 +1491,7 @@
   related:
   - plainflip
   - plaintrace
-  updated: Dec 5, 2026
+  updated: Dec 14, 2026
 - id: plainpsf
   short_name: PlainPSF
   name: 'SG Property PSF: PlainPSF'
@@ -1582,6 +1599,7 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/pcsb/AEecphYwAsk0CqFr6VghGCb5YuSWFuDzrYen6r4jk60MVeS1HdB1phu0XjlwLXwmsKcHqTZOeot4dtzr5L9ybo2OSbJsTwP2fEI
   generated: true
+  app_store: https://apps.apple.com/app/id6842427786
   updated: Dec 5, 2026
 - id: swaplog
   short_name: 'Co parenting app: SwapLog'

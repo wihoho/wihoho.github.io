@@ -111,4 +111,4 @@ PlainFlip has no internet permission, so your drawings can't leave your phone un
 
 {% include play-cta.html id="plainflip" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 22, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*

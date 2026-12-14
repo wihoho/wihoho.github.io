@@ -55,7 +55,7 @@ Every note saves itself while you type. Close the app, switch away or turn off t
 - Folders for school, work, recipes, ideas or your diary
 - Pin the notes you need most at the top
 - Search all your notes and checklists
-- Sort by last edited, date created or title
+- Sort by last edited, date created or title, or drag notes into your own order
 
 ### Reminders
 
@@ -120,4 +120,4 @@ Made for students, planners, journal lovers and anyone who wants a notepad that 
 
 {% include play-cta.html id="cutenotes" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*

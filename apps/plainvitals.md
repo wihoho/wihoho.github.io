@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainVitals: free Blood Pressure app for Android, no ads"
+title: "PlainVitals: free Blood Pressure app for iPhone & Android, no ads"
 permalink: /apps/plainvitals/
 app_id: plainvitals
 description: "Blood pressure, blood sugar and fever diary. Offline, no account. Doctor PDF."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Blood Pressure: PlainVitals** is a free Android app with no ads. Blood pressure, blood sugar and fever diary. Offline, no account. Doctor PDF.
+**Blood Pressure: PlainVitals** is a free iPhone & Android app with no ads. Blood pressure, blood sugar and fever diary. Offline, no account. Doctor PDF.
 {% endraw %}
 
 {% include play-cta.html id="plainvitals" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainVitals free?** Yes. PlainVitals is free on Google Play and has no in-app purchases.
+- **Is PlainVitals free?** Yes. PlainVitals is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainVitals have ads?** No. PlainVitals shows no ads.
 - **Do I need an account?** No. PlainVitals works without an account or sign-up.
-- **Does PlainVitals work offline?** Yes. The Play listing says it works offline.
+- **Does PlainVitals work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -79,7 +79,7 @@ PlainVitals is not a medical device and does not give medical advice. Talk to a 
    "name": "Is PlainVitals free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainVitals is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainVitals is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -103,7 +103,7 @@ PlainVitals is not a medical device and does not give medical advice. Talk to a 
    "name": "Does PlainVitals work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -112,4 +112,4 @@ PlainVitals is not a medical device and does not give medical advice. Talk to a 
 
 {% include play-cta.html id="plainvitals" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

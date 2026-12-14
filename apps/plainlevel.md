@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainLevel: free Angle Finder app for Android, no ads"
+title: "PlainLevel: free Angle Finder app for iPhone & Android, no ads"
 permalink: /apps/plainlevel/
 app_id: plainlevel
 description: "Angle finder and bubble level: calibrate in two steps. Works offline."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Angle Finder: PlainLevel** is a free Android app with no ads. Angle finder and bubble level: calibrate in two steps. Works offline.
+**Angle Finder: PlainLevel** is a free iPhone & Android app with no ads. Angle finder and bubble level: calibrate in two steps. Works offline.
 {% endraw %}
 
 {% include play-cta.html id="plainlevel" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainLevel free?** Yes. PlainLevel is free on Google Play and has no in-app purchases.
+- **Is PlainLevel free?** Yes. PlainLevel is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainLevel have ads?** No. PlainLevel shows no ads.
 - **Do I need an account?** No. PlainLevel works without an account or sign-up.
-- **Does PlainLevel work offline?** Yes. The Play listing says it works offline.
+- **Does PlainLevel work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -81,7 +81,7 @@ Phone sensors differ from phone to phone: calibrate before work that matters and
    "name": "Is PlainLevel free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainLevel is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainLevel is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -105,7 +105,7 @@ Phone sensors differ from phone to phone: calibrate before work that matters and
    "name": "Does PlainLevel work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -114,4 +114,4 @@ Phone sensors differ from phone to phone: calibrate before work that matters and
 
 {% include play-cta.html id="plainlevel" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 29, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 29, 2026.*

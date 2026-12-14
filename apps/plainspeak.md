@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSpeak: free AAC Talking Cards app for Android, no ads"
+title: "PlainSpeak: free AAC Talking Cards app for iPhone & Android, no ads"
 permalink: /apps/plainspeak/
 app_id: plainspeak
 description: "AAC picture cards that speak: tap words, build sentences, type to talk."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**AAC Talking Cards: PlainSpeak** is a free Android app with no ads. AAC picture cards that speak: tap words, build sentences, type to talk.
+**AAC Talking Cards: PlainSpeak** is a free iPhone & Android app with no ads. AAC picture cards that speak: tap words, build sentences, type to talk.
 {% endraw %}
 
 {% include play-cta.html id="plainspeak" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSpeak free?** Yes. PlainSpeak is free on Google Play and has no in-app purchases.
+- **Is PlainSpeak free?** Yes. PlainSpeak is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSpeak have ads?** No. PlainSpeak shows no ads.
 - **Do I need an account?** No. PlainSpeak works without an account or sign-up.
-- **Does PlainSpeak work offline?** Yes. The Play listing says it works offline.
+- **Does PlainSpeak work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -78,7 +78,7 @@ PlainSpeak is a communication tool. It is not medical advice and does not replac
    "name": "Is PlainSpeak free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSpeak is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSpeak is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,7 +102,7 @@ PlainSpeak is a communication tool. It is not medical advice and does not replac
    "name": "Does PlainSpeak work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -111,4 +111,4 @@ PlainSpeak is a communication tool. It is not medical advice and does not replac
 
 {% include play-cta.html id="plainspeak" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 18, 2026.*

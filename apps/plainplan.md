@@ -3,7 +3,7 @@ layout: app
 title: "PlainPlan: Floor Plan Maker"
 permalink: /apps/plainplan/
 app_id: plainplan
-description: "Draw a floor plan to scale on Android, with wall lengths and room areas, and export PDF, PNG, or DXF. Works offline."
+description: "Draw a floor plan to scale on iPhone, Mac, and Android, with wall lengths and room areas, and export PDF, PNG, or DXF. Works offline."
 image: https://play-lh.googleusercontent.com/tw_UQOxzzh04_ZX6disliiWWAWMM92OKNTm7M7j3-dy53ke2pmu4HvArZ4mWODu-Cd7YFXALfB7ljXkb0fYRHw
 ---
 

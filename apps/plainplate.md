@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPlate: free Calorie Counter app for Android, no ads"
+title: "PlainPlate: free Calorie Counter app for iPhone & Android, no ads"
 permalink: /apps/plainplate/
 app_id: plainplate
 description: "Calorie counter that estimates from a meal photo and keeps every day in a diary"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Calorie Counter: PlainPlate** is a free Android app with no ads. Calorie counter that estimates from a meal photo and keeps every day in a diary.
+**Calorie Counter: PlainPlate** is a free iPhone & Android app with no ads. Calorie counter that estimates from a meal photo and keeps every day in a diary.
 {% endraw %}
 
 {% include play-cta.html id="plainplate" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPlate free?** Yes. PlainPlate is free on Google Play and has no in-app purchases.
+- **Is PlainPlate free?** Yes. PlainPlate is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPlate have ads?** No. PlainPlate shows no ads.
 - **Do I need an account?** No. PlainPlate works without an account or sign-up.
 
@@ -111,7 +111,7 @@ Calorie and macro estimates are rough guesses from a photo. PlainPlate is a pers
    "name": "Is PlainPlate free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPlate is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainPlate is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -136,4 +136,4 @@ Calorie and macro estimates are rough guesses from a photo. PlainPlate is a pers
 
 {% include play-cta.html id="plainplate" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 27, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 27, 2026.*

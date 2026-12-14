@@ -107,4 +107,4 @@ The notebook stays on your phone unless you turn on sync between phones; then yo
 
 {% include play-cta.html id="plainredo" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 8, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*

@@ -108,4 +108,4 @@ Free, with no ads, no account and no in-app purchases.
 
 {% include play-cta.html id="plaincam" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 7, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*

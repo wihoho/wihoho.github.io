@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainGrid: free Grid & Feed Planner app for Android, no ads"
+title: "PlainGrid: free Grid & Feed Planner app for iPhone & Android, no ads"
 permalink: /apps/plaingrid/
 app_id: plaingrid
 description: "Feed planner and grid preview for your next posts. No login, no account, no ads."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Grid & Feed Planner: PlainGrid** is a free Android app with no ads. Feed planner and grid preview for your next posts. No login, no account, no ads.
+**Grid & Feed Planner: PlainGrid** is a free iPhone & Android app with no ads. Feed planner and grid preview for your next posts. No login, no account, no ads.
 {% endraw %}
 
 {% include play-cta.html id="plaingrid" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainGrid free?** Yes. PlainGrid is free on Google Play and has no in-app purchases.
+- **Is PlainGrid free?** Yes. PlainGrid is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainGrid have ads?** No. PlainGrid shows no ads.
 - **Do I need an account?** No. PlainGrid works without an account or sign-up.
-- **Does PlainGrid work offline?** Yes. The Play listing says it works offline.
+- **Does PlainGrid work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -81,7 +81,7 @@ PlainGrid is an independent app. It is not affiliated with, endorsed by or conne
    "name": "Is PlainGrid free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainGrid is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainGrid is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -105,7 +105,7 @@ PlainGrid is an independent app. It is not affiliated with, endorsed by or conne
    "name": "Does PlainGrid work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -114,4 +114,4 @@ PlainGrid is an independent app. It is not affiliated with, endorsed by or conne
 
 {% include play-cta.html id="plaingrid" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 21, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 21, 2026.*

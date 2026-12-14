@@ -3,7 +3,7 @@ layout: app
 title: "PlainTally: Barcode to CSV"
 permalink: /apps/plaintally/
 app_id: plaintally
-description: "Scan barcodes and QR codes into a list on Android and save CSV or XLSX. PlainTally has no account and works offline."
+description: "Scan barcodes and QR codes into a list on iPhone and Android and save CSV or XLSX. PlainTally has no account and works offline."
 image: https://play-lh.googleusercontent.com/7kFLht1sxNd1jd9i4R7BJr_k_xl6izxNc_pECVVr64lU41Lkj01Ox9cGn4iVbwdBU3SgxolByLki5YhDJy2u9g4
 ---
 

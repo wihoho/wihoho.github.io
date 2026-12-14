@@ -3,7 +3,7 @@ layout: app
 title: "PlainScan: PDF Doc Scanner"
 permalink: /apps/plainscan/
 app_id: plainscan
-description: "Scan paper to a clean PDF on Android. PlainScan finds page edges, copies text on the device, and has no internet permission."
+description: "Scan paper to a clean PDF on iPhone and Android. PlainScan finds page edges, copies text on the device, and has no internet permission."
 image: https://play-lh.googleusercontent.com/yFEFIyvhUtFqQ0XPV3UuPG4PDU6aXaNIfj7gtJK53gldWYJiwCJt-vTBtp0uJNiP7zquxOYgwy07drHgWd5S
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSchengen: free Schengen 90/180 app for Android, no ads"
+title: "PlainSchengen: free Schengen 90/180 app for iPhone & Android, no ads"
 permalink: /apps/plainschengen/
 app_id: plainschengen
 description: "Schengen calculator for the 90/180 rule. Plan future trips. Offline, no account."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Schengen 90/180: PlainSchengen** is a free Android app with no ads. Schengen calculator for the 90/180 rule. Plan future trips. Offline, no account.
+**Schengen 90/180: PlainSchengen** is a free iPhone & Android app with no ads. Schengen calculator for the 90/180 rule. Plan future trips. Offline, no account.
 {% endraw %}
 
 {% include play-cta.html id="plainschengen" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSchengen free?** Yes. PlainSchengen is free on Google Play and has no in-app purchases.
+- **Is PlainSchengen free?** Yes. PlainSchengen is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSchengen have ads?** No. PlainSchengen shows no ads.
 - **Do I need an account?** No. PlainSchengen works without an account or sign-up.
-- **Does PlainSchengen work offline?** Yes. The Play listing says it works offline.
+- **Does PlainSchengen work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -90,7 +90,7 @@ PlainSchengen is not legal advice: visas, residence permits and bilateral agreem
    "name": "Is PlainSchengen free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSchengen is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSchengen is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -114,7 +114,7 @@ PlainSchengen is not legal advice: visas, residence permits and bilateral agreem
    "name": "Does PlainSchengen work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -123,4 +123,4 @@ PlainSchengen is not legal advice: visas, residence permits and bilateral agreem
 
 {% include play-cta.html id="plainschengen" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

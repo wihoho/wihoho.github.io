@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainAltitude: free Altimeter app for Android, no ads"
+title: "PlainAltitude: free Altimeter app for iPhone & Android, no ads"
 permalink: /apps/plainaltitude/
 app_id: plainaltitude
 description: "Altimeter and barometer: altitude, air pressure and elevation, offline. No ads."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Altimeter: PlainAltitude** is a free Android app with no ads. Altimeter and barometer: altitude, air pressure and elevation, offline. No ads.
+**Altimeter: PlainAltitude** is a free iPhone & Android app with no ads. Altimeter and barometer: altitude, air pressure and elevation, offline. No ads.
 {% endraw %}
 
 {% include play-cta.html id="plainaltitude" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainAltitude free?** Yes. PlainAltitude is free on Google Play and has no in-app purchases.
+- **Is PlainAltitude free?** Yes. PlainAltitude is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainAltitude have ads?** No. PlainAltitude shows no ads.
 - **Do I need an account?** No. PlainAltitude works without an account or sign-up.
-- **Does PlainAltitude work offline?** Yes. The Play listing says it works offline.
+- **Does PlainAltitude work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -80,7 +80,7 @@ Readings are estimates from your phone's sensors. PlainAltitude is a hiking and 
    "name": "Is PlainAltitude free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainAltitude is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainAltitude is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -104,7 +104,7 @@ Readings are estimates from your phone's sensors. PlainAltitude is a hiking and 
    "name": "Does PlainAltitude work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -113,4 +113,4 @@ Readings are estimates from your phone's sensors. PlainAltitude is a hiking and 
 
 {% include play-cta.html id="plainaltitude" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 24, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 24, 2026.*
