@@ -103,25 +103,6 @@
   post: /2026/12/11/change-song-key-on-android.html
   post_title: How to change the key of a song on Android
   updated: Dec 2, 2026
-- id: plainmark
-  short_name: PlainMark
-  name: 'PlainMark: Watermark Photos'
-  package: com.wihoho.plainmark
-  path: /apps/plainmark/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainmark
-  privacy: https://wihoho.github.io/privacy/plainmark/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  post: /2026/11/08/watermark-photos-and-videos-on-android.html
-  post_title: How to watermark photos and videos on Android
-  short: Add text or logo watermarks to photos and videos. Full size, offline, no account.
-  schema_description: PlainMark adds a text or logo watermark to photos and videos on Android and saves full-size copies. Originals are not changed, and the app has no internet permission.
-  schema_category: MultimediaApplication
-  play_category: PHOTOGRAPHY
-  content_rating: Everyone
-  updated: Dec 3, 2026
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphYLZW3fvJiSFm79Wrd3qQnqPFA1Fi_RLA1NIHs66BRwwL3sUkbXve6cCYZ4RO_deTrnxXc1f-Z_4Gc-KhccsjAlK86bEnc
-  related:
-  - plainstamp
 - id: plainshrink
   short_name: PlainShrink
   name: 'Video Compressor: PlainShrink'
@@ -162,6 +143,25 @@
   image: https://play-lh.googleusercontent.com/pcsb/AEecphYCIbvHRH2E8pV5d6x7l2NduvkqnqLy4SUE2efuG1F69zeVh5tKGwWCfkxswhemGB0-gaFYTL9YlOTQ_lOQHgwKAOaPEIc
   related:
   - plainpads
+- id: plainmark
+  short_name: PlainMark
+  name: 'PlainMark: Watermark Photos'
+  package: com.wihoho.plainmark
+  path: /apps/plainmark/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainmark
+  privacy: https://wihoho.github.io/privacy/plainmark/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  post: /2026/11/08/watermark-photos-and-videos-on-android.html
+  post_title: How to watermark photos and videos on Android
+  short: Add text or logo watermarks to photos and videos. Full size, offline, no account.
+  schema_description: PlainMark adds a text or logo watermark to photos and videos on Android and saves full-size copies. Originals are not changed, and the app has no internet permission.
+  schema_category: MultimediaApplication
+  play_category: PHOTOGRAPHY
+  content_rating: Everyone
+  updated: Dec 3, 2026
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphYLZW3fvJiSFm79Wrd3qQnqPFA1Fi_RLA1NIHs66BRwwL3sUkbXve6cCYZ4RO_deTrnxXc1f-Z_4Gc-KhccsjAlK86bEnc
+  related:
+  - plainstamp
 - id: plainprice
   short_name: PlainPrice
   name: 'Price List Maker: PlainPrice'
@@ -223,7 +223,30 @@
   related:
   - plaindish
   - plainrec
+  post: /2026/12/14/cast-videos-from-android-phone-to-tv.html
+  post_title: How to Cast Videos From Your Android Phone to Your TV
   updated: Dec 14, 2026
+- id: plaincutout
+  short_name: PlainCutout
+  name: 'Cut Paste Photos: PlainCutout'
+  package: com.wihoho.plaincutout
+  path: /apps/plaincutout/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plaincutout
+  privacy: https://wihoho.github.io/privacy/plaincutout/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Cut paste photos: trace by hand or auto cut out, then paste on any picture.'
+  schema_description: 'PlainCutout is a cut paste photos app for people, pets and objects: cut out a subject from one picture and paste it onto another picture, a colour or a gradient. For cut paste photos your way, draw around the subject by hand with a lasso that stays exactly on your line, or let your phone find it for you. There''s no account, no ads, no watermark and no weekly subscription. Every feature is free.'
+  schema_category: MultimediaApplication
+  play_category: Photography
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphZxKZtg2ib1MyrLXdceif8thMzJUP14KcqxLScLuUQMN4v6cCN5FvZjKk8lCEqwXpv2trMi_gYXICSf1nn4MMmRcz3D1w
+  generated: true
+  related:
+  - plainmark
+  - plainpassport
+  post: /2026/12/14/cut-out-person-paste-onto-another-photo-android.html
+  post_title: How to Cut Out a Person and Paste Them onto Another Photo on Android
+  updated: Nov 28, 2026
 - id: plainpassport
   short_name: PlainPassport
   name: 'ID Photo Maker: PlainPassport'
@@ -242,6 +265,27 @@
   related:
   - plainmark
   - plaincutout
+  post: /2026/12/14/make-a-passport-photo-on-android.html
+  post_title: How to Make a Passport Photo at Home on Android
+  updated: Dec 3, 2026
+- id: plaincount
+  short_name: PlainCount
+  name: 'PlainCount: Days Left Widget'
+  package: com.wihoho.plaincount
+  path: /apps/plaincount/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plaincount
+  privacy: https://wihoho.github.io/privacy/plaincount/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Days left widget: a calm countdown to any event, right on your home screen.'
+  schema_description: PlainCount is a days left widget and countdown widget that shows the days until any event right on your home screen. Count down to a trip, birthday, wedding, exam or holiday and check it at a glance.
+  schema_category: LifestyleApplication
+  play_category: Lifestyle
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/ulG8OfnvpmsD2DKoAXtBk3RSGswncog4UieQPbUmJ_PAlxL01MzvDb-A3cMYTSbS7yxR8NIrJl387b5pBFEjUg
+  generated: true
+  related:
+  - plainpet
+  - dailyreflect
   updated: Dec 3, 2026
 - id: plainsplit
   short_name: PlainSplit
@@ -282,44 +326,6 @@
   - plaincast
   - plainrec
   updated: Nov 21, 2026
-- id: plaincount
-  short_name: PlainCount
-  name: 'PlainCount: Days Left Widget'
-  package: com.wihoho.plaincount
-  path: /apps/plaincount/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plaincount
-  privacy: https://wihoho.github.io/privacy/plaincount/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Days left widget: a calm countdown to any event, right on your home screen.'
-  schema_description: PlainCount is a days left widget and countdown widget that shows the days until any event right on your home screen. Count down to a trip, birthday, wedding, exam or holiday and check it at a glance.
-  schema_category: LifestyleApplication
-  play_category: Lifestyle
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/ulG8OfnvpmsD2DKoAXtBk3RSGswncog4UieQPbUmJ_PAlxL01MzvDb-A3cMYTSbS7yxR8NIrJl387b5pBFEjUg
-  generated: true
-  related:
-  - plainpet
-  - dailyreflect
-  updated: Dec 3, 2026
-- id: plaincutout
-  short_name: PlainCutout
-  name: 'Cut Paste Photos: PlainCutout'
-  package: com.wihoho.plaincutout
-  path: /apps/plaincutout/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plaincutout
-  privacy: https://wihoho.github.io/privacy/plaincutout/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Cut paste photos: trace by hand or auto cut out, then paste on any picture.'
-  schema_description: 'PlainCutout is a cut paste photos app for people, pets and objects: cut out a subject from one picture and paste it onto another picture, a colour or a gradient. For cut paste photos your way, draw around the subject by hand with a lasso that stays exactly on your line, or let your phone find it for you. There''s no account, no ads, no watermark and no weekly subscription. Every feature is free.'
-  schema_category: MultimediaApplication
-  play_category: Photography
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphZxKZtg2ib1MyrLXdceif8thMzJUP14KcqxLScLuUQMN4v6cCN5FvZjKk8lCEqwXpv2trMi_gYXICSf1nn4MMmRcz3D1w
-  generated: true
-  related:
-  - plainmark
-  - plainpassport
-  updated: Nov 28, 2026
 - id: plaingrid
   short_name: PlainGrid
   name: 'Grid & Feed Planner: PlainGrid'
@@ -338,8 +344,45 @@
   app_store: https://apps.apple.com/app/id6842426730
   related:
   - plainmark
-  - plainpassport
+  - plaincutout
   updated: Nov 21, 2026
+- id: cutenotes
+  short_name: PlainNotes
+  name: 'Cute Notes App: PlainNotes'
+  package: com.wihoho.cutenotes
+  path: /apps/cutenotes/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.cutenotes
+  privacy: https://wihoho.github.io/privacy/plainnotes/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock'
+  schema_description: 'PlainNotes is a cute notes app for everyday notes, to-do lists and diary pages. Pick a pretty paper, a handwriting font and a few stickers, and every note looks like a page from your own cute notebook. A cute notepad for school, kawaii notes for fun, or a quiet aesthetic diary: it is all here. A notes app for girls, teens and anyone who likes pretty pages.'
+  schema_category: BusinessApplication
+  play_category: Productivity
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphaWKKMZ3w7DIDzR9IUrD_lbXIoNArtnQs5SmAV0MTYsG0VZ9nQunI0eF3DZYmqI7QRqWu6Uifs8Sy2t1Qddm3lG2_ErdmY
+  generated: true
+  related:
+  - plainplan
+  - event-creator
+  updated: Dec 14, 2026
+- id: plainloop
+  short_name: PlainLoop
+  name: Video Live Wallpaper Maker
+  package: com.wihoho.plainloop
+  path: /apps/plainloop/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainloop
+  privacy: https://wihoho.github.io/privacy/plainloop/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Video wallpaper maker: turn any video into a looping live wallpaper. No ads.'
+  schema_description: Video Live Wallpaper Maker turns any video on your phone into a video wallpaper that loops on your home screen. Pick a clip, trim the part you love, choose how it fits your screen and set it in two taps. No account, no sign-up, no watermark, no ads.
+  schema_category: UtilitiesApplication
+  play_category: Personalization
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphaqhYMK2Jea9oB6_YOhpa6HpbG8gOMMvnqBr0r3aKRiJCXVjigtY-pTbVCVxX9lWtV55bN0yx3_K42OcSDwIeDruLZYUFWN
+  generated: true
+  related:
+  - plainspin
+  updated: Dec 5, 2026
 - id: plainspin
   short_name: PlainSpin
   name: 'Rotation Control: PlainSpin'
@@ -378,25 +421,25 @@
   - starlight
   - plainbaby
   updated: Nov 18, 2026
-- id: plainstitch
-  short_name: PlainStitch
-  name: 'PlainStitch: Before and After'
-  package: com.wihoho.plainstitch
-  path: /apps/plainstitch/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainstitch
-  privacy: https://wihoho.github.io/privacy/plainstitch/
+- id: plaintrace
+  short_name: PlainTrace
+  name: 'Trace Drawing: PlainTrace'
+  package: com.wihoho.plaintrace
+  path: /apps/plaintrace/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plaintrace
+  privacy: https://wihoho.github.io/privacy/plaintrace/
   developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Before and after photo app: stitch photos side by side, full resolution.'
-  schema_description: 'PlainStitch is a before and after photo app and a simple photo collage maker in one. Combine photos or join pictures in seconds: two side by side, a before and after, a long run of screenshots, or a neat grid. Pick them and save. No watermark, no sign-up, no waiting.'
-  schema_category: MultimediaApplication
-  play_category: Photography
+  short: 'Trace drawing made easy: lock a picture over your camera and copy it on paper'
+  schema_description: PlainTrace is a trace drawing app that turns your phone into a simple guide for real paper. Trace drawing starts when you lay a picture over the camera view, lock it in place and copy the lines with your pencil.
+  schema_category: DesignApplication
+  play_category: Art & Design
   content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphbs6lu8L-9t3DpOvLHb7Ihm63gqJQ3Oet0Uko4enM1ocoUTM_Zvwi2ZhXw4I_fB8hUc2It5ypZOxROeerdqh-R-CSCFDWU
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphbldjYXWh1Mi-FawjV4SeJYVYjnCHgJyxmD1AVtUBGyeAhy277krusyjQaw_MEKR_pTOMimsOaiatWOFbk8AbthBUszSA
   generated: true
   related:
-  - plainmark
-  - plainpassport
-  updated: Dec 2, 2026
+  - plainflip
+  - plainhue
+  updated: Dec 5, 2026
 - id: plainrec
   short_name: PlainRec
   name: 'Screen Recorder: PlainRec'
@@ -416,6 +459,25 @@
   - plaincast
   - plaindish
   updated: Nov 29, 2026
+- id: plainstitch
+  short_name: PlainStitch
+  name: 'PlainStitch: Before and After'
+  package: com.wihoho.plainstitch
+  path: /apps/plainstitch/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainstitch
+  privacy: https://wihoho.github.io/privacy/plainstitch/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Before and after photo app: stitch photos side by side, full resolution.'
+  schema_description: 'PlainStitch is a before and after photo app and a simple photo collage maker in one. Combine photos or join pictures in seconds: two side by side, a before and after, a long run of screenshots, or a neat grid. Pick them and save. No watermark, no sign-up, no waiting.'
+  schema_category: MultimediaApplication
+  play_category: Photography
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphbs6lu8L-9t3DpOvLHb7Ihm63gqJQ3Oet0Uko4enM1ocoUTM_Zvwi2ZhXw4I_fB8hUc2It5ypZOxROeerdqh-R-CSCFDWU
+  generated: true
+  related:
+  - plainmark
+  - plaincutout
+  updated: Dec 2, 2026
 - id: plaindice
   short_name: PlainDice
   name: 'D20 RPG Dice Roller: PlainDice'
@@ -436,25 +498,6 @@
   - plaincast
   - plaindish
   updated: Nov 15, 2026
-- id: cutenotes
-  short_name: PlainNotes
-  name: 'Cute Notes App: PlainNotes'
-  package: com.wihoho.cutenotes
-  path: /apps/cutenotes/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.cutenotes
-  privacy: https://wihoho.github.io/privacy/plainnotes/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock'
-  schema_description: 'PlainNotes is a cute notes app for everyday notes, to-do lists and diary pages. Pick a pretty paper, a handwriting font and a few stickers, and every note looks like a page from your own cute notebook. A cute notepad for school, kawaii notes for fun, or a quiet aesthetic diary: it is all here. A notes app for girls, teens and anyone who likes pretty pages.'
-  schema_category: BusinessApplication
-  play_category: Productivity
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphaWKKMZ3w7DIDzR9IUrD_lbXIoNArtnQs5SmAV0MTYsG0VZ9nQunI0eF3DZYmqI7QRqWu6Uifs8Sy2t1Qddm3lG2_ErdmY
-  generated: true
-  related:
-  - plainplan
-  - event-creator
-  updated: Dec 14, 2026
 - id: plainaltitude
   short_name: PlainAltitude
   name: 'Altimeter: PlainAltitude'
@@ -513,25 +556,6 @@
   image: https://play-lh.googleusercontent.com/jbNoEZaiK4AqnTSs8_UeTfA-CRt4fozw1O0Legia_iD2cEeBnrdTfA4qGH7efNMT8Fzw-OJ9KEDhx6FYK3Ci
   related:
   - plainplan
-- id: plainconvert
-  short_name: PlainConvert
-  name: 'HEIC to JPG: PlainConvert'
-  package: com.wihoho.plainconvert
-  path: /apps/plainconvert/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainconvert
-  privacy: https://wihoho.github.io/privacy/plainconvert/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Offline HEIC to JPG converter. Batch convert images to PNG, WebP, TIFF & PDF.
-  schema_description: PlainConvert is an offline HEIC to JPG converter that works right on your phone. Your images are never uploaded, because PlainConvert has no internet permission at all.
-  schema_category: UtilitiesApplication
-  play_category: Tools
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/bAg4Ns_gf59EY7WpI13DtdE85neVbPpKKHarPo8L0m9Ac-jsBEslYpbHUmBRKaQ4ABDDeludKIAl_9VFIKu2IA
-  generated: true
-  related:
-  - plaincast
-  - plaindish
-  updated: Nov 14, 2026
 - id: plainstamp
   short_name: PlainStamp
   name: 'PlainStamp: Timestamp Camera'
@@ -551,25 +575,6 @@
   image: https://play-lh.googleusercontent.com/avH9yMnedHFKXI8_urAUCmrSKsB_o6cwWY9JvMI8YxzjS7Q-hExb00GhH3DqhZ-uByPkzZv6MwXQvrC0Z2MROA
   related:
   - plainmark
-- id: event-creator
-  short_name: Event Creator
-  name: 'AI Calendar: Event Creator'
-  package: com.wihoho.event_creator
-  path: /apps/event-creator/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.event_creator
-  privacy: https://wihoho.github.io/privacy/event-creator/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Event creator that turns screenshots, photos and text into calendar events
-  schema_description: Event Creator turns a screenshot or photo into a calendar event in one tap. Saw something in a chat, an email, on a flyer or a ticket? Share it and the title, date, time and place are filled in for you. No retyping.
-  schema_category: BusinessApplication
-  play_category: Productivity
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/QCh7H-Ndb5jKozLA2Gy35--C8oyV_l1DyU6DljlJ_3Hx5jP_jBunksHkmmk-N4ECDr7vg6Mm1LGz8pZ1cJDk
-  generated: true
-  related:
-  - plainplan
-  - cutenotes
-  updated: Dec 2, 2026
 - id: plainfind
   short_name: PlainFind
   name: 'Bluetooth Finder: PlainFind'
@@ -589,6 +594,61 @@
   - plaincast
   - plaindish
   updated: Nov 29, 2026
+- id: plainconvert
+  short_name: PlainConvert
+  name: 'HEIC to JPG: PlainConvert'
+  package: com.wihoho.plainconvert
+  path: /apps/plainconvert/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainconvert
+  privacy: https://wihoho.github.io/privacy/plainconvert/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: Offline HEIC to JPG converter. Batch convert images to PNG, WebP, TIFF & PDF.
+  schema_description: PlainConvert is an offline HEIC to JPG converter that works right on your phone. Your images are never uploaded, because PlainConvert has no internet permission at all.
+  schema_category: UtilitiesApplication
+  play_category: Tools
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/bAg4Ns_gf59EY7WpI13DtdE85neVbPpKKHarPo8L0m9Ac-jsBEslYpbHUmBRKaQ4ABDDeludKIAl_9VFIKu2IA
+  generated: true
+  related:
+  - plaincast
+  - plaindish
+  updated: Nov 14, 2026
+- id: event-creator
+  short_name: Event Creator
+  name: 'AI Calendar: Event Creator'
+  package: com.wihoho.event_creator
+  path: /apps/event-creator/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.event_creator
+  privacy: https://wihoho.github.io/privacy/event-creator/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: Event creator that turns screenshots, photos and text into calendar events
+  schema_description: Event Creator turns a screenshot or photo into a calendar event in one tap. Saw something in a chat, an email, on a flyer or a ticket? Share it and the title, date, time and place are filled in for you. No retyping.
+  schema_category: BusinessApplication
+  play_category: Productivity
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/QCh7H-Ndb5jKozLA2Gy35--C8oyV_l1DyU6DljlJ_3Hx5jP_jBunksHkmmk-N4ECDr7vg6Mm1LGz8pZ1cJDk
+  generated: true
+  related:
+  - plainplan
+  - cutenotes
+  updated: Dec 2, 2026
+- id: plaincost
+  short_name: PlainCost
+  name: 'Cake Pricing Calc: PlainCost'
+  package: com.wihoho.plaincost
+  path: /apps/plaincost/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plaincost
+  privacy: https://wihoho.github.io/privacy/plaincost/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Cake pricing calculator: cost and sale price per piece from your ingredients.'
+  schema_description: PlainCost is a cake pricing calculator that works out your exact recipe cost and what to sell each piece for. Add what you paid for your ingredients, say how much goes into a recipe and how many it makes, and this cake pricing calculator shows what one cupcake, cookie, slice or jar costs you.
+  schema_category: LifestyleApplication
+  play_category: Food & Drink
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/urQU-7nZaWFRFfS8730ToeDEY9L2dU5gewIMzT1cES_4i6RWe0ZSCdAzmr9NK3v1SCGJfeK14sWiut0VXBnGfpA
+  generated: true
+  app_store: https://apps.apple.com/app/id6842426472
+  updated: Dec 4, 2026
 - id: plainshelf
   short_name: PlainShelf
   name: 'ISBN Scanner: PlainShelf'
@@ -608,23 +668,6 @@
   related:
   - plainsky
   updated: Nov 24, 2026
-- id: plaincost
-  short_name: PlainCost
-  name: 'Cake Pricing Calc: PlainCost'
-  package: com.wihoho.plaincost
-  path: /apps/plaincost/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plaincost
-  privacy: https://wihoho.github.io/privacy/plaincost/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Cake pricing calculator: cost and sale price per piece from your ingredients.'
-  schema_description: PlainCost is a cake pricing calculator that works out your exact recipe cost and what to sell each piece for. Add what you paid for your ingredients, say how much goes into a recipe and how many it makes, and this cake pricing calculator shows what one cupcake, cookie, slice or jar costs you.
-  schema_category: LifestyleApplication
-  play_category: Food & Drink
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/urQU-7nZaWFRFfS8730ToeDEY9L2dU5gewIMzT1cES_4i6RWe0ZSCdAzmr9NK3v1SCGJfeK14sWiut0VXBnGfpA
-  generated: true
-  app_store: https://apps.apple.com/app/id6842426472
-  updated: Dec 4, 2026
 - id: plaintally
   short_name: PlainTally
   name: 'PlainTally: Barcode to CSV'
@@ -645,61 +688,22 @@
   related:
   - plainscan
   app_store: https://apps.apple.com/app/id6842426529
-- id: plainpet
-  short_name: PlainPet
-  name: 'Dog Weight Tracker: PlainPet'
-  package: com.wihoho.plainpet
-  path: /apps/plainpet/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainpet
-  privacy: https://wihoho.github.io/privacy/plainpet/
+- id: plainschengen
+  short_name: PlainSchengen
+  name: 'Schengen 90/180: PlainSchengen'
+  package: com.wihoho.plainschengen
+  path: /apps/plainschengen/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainschengen
+  privacy: https://wihoho.github.io/privacy/plainschengen/
   developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Dog weight tracker that keeps weigh-ins, vaccines and vet visits in one place
-  schema_description: PlainPet is a dog weight tracker that keeps every weigh-in, vaccine and vet visit in one simple place. If you want a dog weight tracker that is easy to use, add your dog with a photo, log a weight and see the chart in pounds.
-  schema_category: LifestyleApplication
-  play_category: Lifestyle
+  short: Schengen calculator for the 90/180 rule. Plan future trips. Offline, no account.
+  schema_description: 'Schengen calculator for the 90/180-day rule: PlainSchengen counts the days you have spent in the Schengen area, shows how many you have left, and tells you the last day you can stay. Planning future trips is included for everyone: enter a trip you plan and see straight away whether it fits, and where it would break the rule.'
+  schema_category: TravelApplication
+  play_category: Travel & Local
   content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/VYOhpBFZrvlp9xgwOGlu3dj5M-Pf4WbaP98QuJNX8oajWPdsVdnJ6p1XaQ7CwKB9jGPleyMZiPRn52-owDczqg
+  image: https://play-lh.googleusercontent.com/sLQDPgMLvneTEkwJwD_zepebWMuOFTdXekwZ0SOEFAG-daApkcYzd5mtd2iXZLX9uJuDybGimj871E8wQz2QWw
   generated: true
-  related:
-  - plaincount
-  - dailyreflect
-  updated: Nov 14, 2026
-- id: plainsip
-  short_name: PlainSip
-  name: 'Water Reminder: PlainSip'
-  package: com.wihoho.plainsip
-  path: /apps/plainsip/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainsip
-  privacy: https://wihoho.github.io/privacy/plainsip/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Water reminder and drink tracker: reminders that keep coming. No account.'
-  schema_description: 'PlainSip is a water reminder app that does the one thing it promises: it reminds you to drink, every day, without fading out after a few days. Set it once and the water reminder keeps arriving, so you stay hydrated without having to think about it. Log a glass with one tap, see today''s progress fill up, and build a daily goal habit. No ads, no account and no sign-up. Your drinks stay on your phone.'
-  schema_category: HealthApplication
-  play_category: Health & Fitness
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphYwiCI9Gq6Vs0FK-OQVffUckxsnDjZYCuW7emvaPrsC1MwDm3iIgWsxY_EiQ7DQVYMCL_povamRy4gVu_phnpaXFbxhnEc
-  generated: true
-  related:
-  - plainplate
-  - plaininterval
-  updated: Nov 28, 2026
-- id: plainloop
-  short_name: PlainLoop
-  name: Video Live Wallpaper Maker
-  package: com.wihoho.plainloop
-  path: /apps/plainloop/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainloop
-  privacy: https://wihoho.github.io/privacy/plainloop/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Video wallpaper maker: turn any video into a looping live wallpaper. No ads.'
-  schema_description: Video Live Wallpaper Maker turns any video on your phone into a video wallpaper that loops on your home screen. Pick a clip, trim the part you love, choose how it fits your screen and set it in two taps. No account, no sign-up, no watermark, no ads.
-  schema_category: UtilitiesApplication
-  play_category: Personalization
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphaqhYMK2Jea9oB6_YOhpa6HpbG8gOMMvnqBr0r3aKRiJCXVjigtY-pTbVCVxX9lWtV55bN0yx3_K42OcSDwIeDruLZYUFWN
-  generated: true
-  related:
-  - plainspin
+  app_store: https://apps.apple.com/app/id6842427795
   updated: Dec 5, 2026
 - id: plainsky
   short_name: PlainSky
@@ -718,6 +722,25 @@
   generated: true
   related:
   - plainshelf
+  updated: Nov 28, 2026
+- id: plainsip
+  short_name: PlainSip
+  name: 'Water Reminder: PlainSip'
+  package: com.wihoho.plainsip
+  path: /apps/plainsip/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainsip
+  privacy: https://wihoho.github.io/privacy/plainsip/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Water reminder and drink tracker: reminders that keep coming. No account.'
+  schema_description: 'PlainSip is a water reminder app that does the one thing it promises: it reminds you to drink, every day, without fading out after a few days. Set it once and the water reminder keeps arriving, so you stay hydrated without having to think about it. Log a glass with one tap, see today''s progress fill up, and build a daily goal habit. No ads, no account and no sign-up. Your drinks stay on your phone.'
+  schema_category: HealthApplication
+  play_category: Health & Fitness
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphYwiCI9Gq6Vs0FK-OQVffUckxsnDjZYCuW7emvaPrsC1MwDm3iIgWsxY_EiQ7DQVYMCL_povamRy4gVu_phnpaXFbxhnEc
+  generated: true
+  related:
+  - plainplate
+  - plaininterval
   updated: Nov 28, 2026
 - id: plainhours
   short_name: PlainHours
@@ -738,44 +761,25 @@
   - plainprice
   - plainshop
   updated: Nov 15, 2026
-- id: plaintrace
-  short_name: PlainTrace
-  name: 'Trace Drawing: PlainTrace'
-  package: com.wihoho.plaintrace
-  path: /apps/plaintrace/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plaintrace
-  privacy: https://wihoho.github.io/privacy/plaintrace/
+- id: plainpet
+  short_name: PlainPet
+  name: 'Dog Weight Tracker: PlainPet'
+  package: com.wihoho.plainpet
+  path: /apps/plainpet/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainpet
+  privacy: https://wihoho.github.io/privacy/plainpet/
   developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Trace drawing made easy: lock a picture over your camera and copy it on paper'
-  schema_description: PlainTrace is a trace drawing app that turns your phone into a simple guide for real paper. Trace drawing starts when you lay a picture over the camera view, lock it in place and copy the lines with your pencil.
-  schema_category: DesignApplication
-  play_category: Art & Design
+  short: Dog weight tracker that keeps weigh-ins, vaccines and vet visits in one place
+  schema_description: PlainPet is a dog weight tracker that keeps every weigh-in, vaccine and vet visit in one simple place. If you want a dog weight tracker that is easy to use, add your dog with a photo, log a weight and see the chart in pounds.
+  schema_category: LifestyleApplication
+  play_category: Lifestyle
   content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphbldjYXWh1Mi-FawjV4SeJYVYjnCHgJyxmD1AVtUBGyeAhy277krusyjQaw_MEKR_pTOMimsOaiatWOFbk8AbthBUszSA
+  image: https://play-lh.googleusercontent.com/VYOhpBFZrvlp9xgwOGlu3dj5M-Pf4WbaP98QuJNX8oajWPdsVdnJ6p1XaQ7CwKB9jGPleyMZiPRn52-owDczqg
   generated: true
   related:
-  - plainflip
-  - plainhue
-  updated: Dec 5, 2026
-- id: plainalarm
-  short_name: PlainAlarm
-  name: 'Alarm Clock: PlainAlarm'
-  package: com.wihoho.plainalarm
-  path: /apps/plainalarm/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainalarm
-  privacy: http://wihoho.github.io/privacy/plainalarm/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Alarm clock with math, shake or barcode wake-up tasks, plus timer & stopwatch.
-  schema_description: PlainAlarm is a simple alarm clock for early starts and heavy sleepers. Your alarm clock rings over the lock screen with a gradual, loud sound, and an optional wake-up task makes sure you are really awake.
-  schema_category: BusinessApplication
-  play_category: Productivity
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphb0aFgh2CZj3INBRBsCbKAItiQkQUJd8_lUcssmo_2PTEk9QA-xzZO5L4h3j0Av7YDljPrHVajKpMLwxmpDeLV1d6lvIkg
-  generated: true
-  related:
-  - plainplan
-  - cutenotes
-  updated: Nov 29, 2026
+  - plaincount
+  - dailyreflect
+  updated: Nov 14, 2026
 - id: plaincoords
   short_name: PlainCoords
   name: 'GPS Converter: PlainCoords'
@@ -796,6 +800,25 @@
   - plainarea
   - plainbus
   updated: Nov 22, 2026
+- id: plainalarm
+  short_name: PlainAlarm
+  name: 'Alarm Clock: PlainAlarm'
+  package: com.wihoho.plainalarm
+  path: /apps/plainalarm/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainalarm
+  privacy: http://wihoho.github.io/privacy/plainalarm/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: Alarm clock with math, shake or barcode wake-up tasks, plus timer & stopwatch.
+  schema_description: PlainAlarm is a simple alarm clock for early starts and heavy sleepers. Your alarm clock rings over the lock screen with a gradual, loud sound, and an optional wake-up task makes sure you are really awake.
+  schema_category: BusinessApplication
+  play_category: Productivity
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphb0aFgh2CZj3INBRBsCbKAItiQkQUJd8_lUcssmo_2PTEk9QA-xzZO5L4h3j0Av7YDljPrHVajKpMLwxmpDeLV1d6lvIkg
+  generated: true
+  related:
+  - plainplan
+  - cutenotes
+  updated: Nov 29, 2026
 - id: plainthread
   short_name: PlainThread
   name: 'Chat & SMS to PDF: PlainThread'
@@ -815,6 +838,22 @@
   image: https://play-lh.googleusercontent.com/TYImtxYOYOfqd1RBtime6lNX3Q4x5PxwJxooH8W3Wv9TLd4AYfa1b6u0PjQbMjxp9lQeC-ejj4wh5RWyDil5BA
   related:
   - plainscan
+- id: locallog
+  short_name: LocalLog
+  name: 'Fuel Log & Mileage: LocalLog'
+  package: com.wihoho.locallog
+  path: /apps/locallog/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.locallog
+  privacy: https://wihoho.github.io/privacy/locallog/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: Fuel log book, mileage tracker & car maintenance log with receipts. No account.
+  schema_description: LocalLog is a fuel log book, mileage log book and car maintenance tracker that respects your privacy. Log fill-ups, services and costs, see your real fuel economy, and get reminded before service is due. No account to create, no ads, no cloud, no in-app purchases. Every feature is free. Your log stays on your phone, and you can back it up or export it any time.
+  schema_category: UtilitiesApplication
+  play_category: Auto & Vehicles
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/OFKWsGXBVk37hAZ7l_eP1q-oSpDLB6aUR7rZZkdROu6iGOiTWPFIFvJmyYGBreBmYRgonF9vmjGwwzj7A_KO
+  generated: true
+  updated: Nov 15, 2026
 - id: talklog
   short_name: TalkLog
   name: 'Voice Recorder: TalkLog'
@@ -833,58 +872,6 @@
   related:
   - plainplan
   - cutenotes
-  updated: Dec 5, 2026
-- id: locallog
-  short_name: LocalLog
-  name: 'Fuel Log & Mileage: LocalLog'
-  package: com.wihoho.locallog
-  path: /apps/locallog/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.locallog
-  privacy: https://wihoho.github.io/privacy/locallog/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Fuel log book, mileage tracker & car maintenance log with receipts. No account.
-  schema_description: LocalLog is a fuel log book, mileage log book and car maintenance tracker that respects your privacy. Log fill-ups, services and costs, see your real fuel economy, and get reminded before service is due. No account to create, no ads, no cloud, no in-app purchases. Every feature is free. Your log stays on your phone, and you can back it up or export it any time.
-  schema_category: UtilitiesApplication
-  play_category: Auto & Vehicles
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/OFKWsGXBVk37hAZ7l_eP1q-oSpDLB6aUR7rZZkdROu6iGOiTWPFIFvJmyYGBreBmYRgonF9vmjGwwzj7A_KO
-  generated: true
-  updated: Nov 15, 2026
-- id: plainredo
-  short_name: PlainRedo
-  name: 'Mistake Notebook: PlainRedo'
-  package: com.wihoho.plainredo
-  path: /apps/plainredo/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainredo
-  privacy: https://wihoho.github.io/privacy/plainredo/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Mistake notebook and homework checker: see the score, redo only the mistakes'
-  schema_description: PlainRedo is a mistake notebook and homework checker for parents, a homework helper that keeps every question. Snap your child's homework, worksheet or test and see the score, with a tick or a cross on every question. Right and wrong answers are kept by day and subject, and only the mistakes come back to redo after 1, 2, 4, 7, 15 and 30 days.
-  schema_category: EducationalApplication
-  play_category: Education
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphbo19d8lQE-0jO6MgQ1RS0wG3KqSY9UqSMjqvbI8sd86v2MSRw_jOCh6RMLmS_AoTZlVC5I6m1r4M4xHNpWwhx0A9ijWQ
-  generated: true
-  related:
-  - plaingrade
-  - leetcode
-  updated: Dec 14, 2026
-- id: plainschengen
-  short_name: PlainSchengen
-  name: 'Schengen 90/180: PlainSchengen'
-  package: com.wihoho.plainschengen
-  path: /apps/plainschengen/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainschengen
-  privacy: https://wihoho.github.io/privacy/plainschengen/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Schengen calculator for the 90/180 rule. Plan future trips. Offline, no account.
-  schema_description: 'Schengen calculator for the 90/180-day rule: PlainSchengen counts the days you have spent in the Schengen area, shows how many you have left, and tells you the last day you can stay. Planning future trips is included for everyone: enter a trip you plan and see straight away whether it fits, and where it would break the rule.'
-  schema_category: TravelApplication
-  play_category: Travel & Local
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/sLQDPgMLvneTEkwJwD_zepebWMuOFTdXekwZ0SOEFAG-daApkcYzd5mtd2iXZLX9uJuDybGimj871E8wQz2QWw
-  generated: true
-  app_store: https://apps.apple.com/app/id6842427795
   updated: Dec 5, 2026
 - id: plainplate
   short_name: PlainPlate
@@ -906,6 +893,25 @@
   - plainsip
   - plaininterval
   updated: Nov 27, 2026
+- id: plainredo
+  short_name: PlainRedo
+  name: 'Mistake Notebook: PlainRedo'
+  package: com.wihoho.plainredo
+  path: /apps/plainredo/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainredo
+  privacy: https://wihoho.github.io/privacy/plainredo/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Mistake notebook and homework checker: see the score, redo only the mistakes'
+  schema_description: PlainRedo is a mistake notebook and homework checker for parents, a homework helper that keeps every question. Snap your child's homework, worksheet or test and see the score, with a tick or a cross on every question. Right and wrong answers are kept by day and subject, and only the mistakes come back to redo after 1, 2, 4, 7, 15 and 30 days.
+  schema_category: EducationalApplication
+  play_category: Education
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphbo19d8lQE-0jO6MgQ1RS0wG3KqSY9UqSMjqvbI8sd86v2MSRw_jOCh6RMLmS_AoTZlVC5I6m1r4M4xHNpWwhx0A9ijWQ
+  generated: true
+  related:
+  - plaingrade
+  - leetcode
+  updated: Dec 14, 2026
 - id: plainruler
   short_name: PlainRuler
   name: 'Ruler & Protractor: PlainRuler'
@@ -982,6 +988,44 @@
   - plainplan
   - cutenotes
   updated: Nov 28, 2026
+- id: plainpaint
+  short_name: PlainPaint
+  name: 'Paint Visualizer: PlainPaint'
+  package: com.wihoho.plainpaint
+  path: /apps/plainpaint/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainpaint
+  privacy: https://wihoho.github.io/privacy/plainpaint/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Paint visualizer to paint my house or room: tap a wall and try colors on a photo'
+  schema_description: PlainPaint is a paint visualizer for your own photos. Take a photo of your house or a room, tap a wall, and this paint visualizer shows it in a new color in a second. It is the quick way to paint my house on screen before buying a single can.
+  schema_category: DesignApplication
+  play_category: House & Home
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphaQkXxgmWnVPu3EBW9RhPfVJlXfYRk-xI9oc_vc-bsjNWMvqY7-BAXnMuEoIfS6I953Ej9OCu7rh3lZchjEx4FW4ShNzzo
+  generated: true
+  related:
+  - plainlease
+  - plainpsf
+  updated: Dec 5, 2026
+- id: plainshop
+  short_name: PlainShop
+  name: 'Shop Manager: PlainShop'
+  package: com.wihoho.plainshop
+  path: /apps/plainshop/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainshop
+  privacy: https://wihoho.github.io/privacy/plainshop/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'Shop manager for small shops: track sales, stock and profit, even offline'
+  schema_description: 'PlainShop is a shop manager for small shops, market stalls, kiosks and home businesses. This shop manager is also a sales and inventory app: record a sale in seconds, watch stock go down by exactly what you sold, and see your real profit for the day, the month or any dates you pick.'
+  schema_category: BusinessApplication
+  play_category: Business
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/aPdjXbamZEcP34LnPoMmCKZJir2MosBpYdGtJ3c9w6kUR06MECCUzSu7TatAwdMsmEtz3EYOzH4PIQcvMdDQsQ
+  generated: true
+  related:
+  - plainprice
+  - plainhours
+  updated: Nov 23, 2026
 - id: dailyreflect
   short_name: Daily Reflect
   name: 'AI Journal: Daily Reflect'
@@ -1039,25 +1083,6 @@
   - plaincast
   - plaindish
   updated: Nov 22, 2026
-- id: plainshop
-  short_name: PlainShop
-  name: 'Shop Manager: PlainShop'
-  package: com.wihoho.plainshop
-  path: /apps/plainshop/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainshop
-  privacy: https://wihoho.github.io/privacy/plainshop/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Shop manager for small shops: track sales, stock and profit, even offline'
-  schema_description: 'PlainShop is a shop manager for small shops, market stalls, kiosks and home businesses. This shop manager is also a sales and inventory app: record a sale in seconds, watch stock go down by exactly what you sold, and see your real profit for the day, the month or any dates you pick.'
-  schema_category: BusinessApplication
-  play_category: Business
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/aPdjXbamZEcP34LnPoMmCKZJir2MosBpYdGtJ3c9w6kUR06MECCUzSu7TatAwdMsmEtz3EYOzH4PIQcvMdDQsQ
-  generated: true
-  related:
-  - plainprice
-  - plainhours
-  updated: Nov 23, 2026
 - id: vocabcurve
   short_name: VocabCurve
   name: 'Vocabulary Builder: VocabCurve'
@@ -1136,25 +1161,6 @@
   - plainspeak
   - plainbaby
   updated: Nov 29, 2026
-- id: plainpaint
-  short_name: PlainPaint
-  name: 'Paint Visualizer: PlainPaint'
-  package: com.wihoho.plainpaint
-  path: /apps/plainpaint/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainpaint
-  privacy: https://wihoho.github.io/privacy/plainpaint/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: 'Paint visualizer to paint my house or room: tap a wall and try colors on a photo'
-  schema_description: PlainPaint is a paint visualizer for your own photos. Take a photo of your house or a room, tap a wall, and this paint visualizer shows it in a new color in a second. It is the quick way to paint my house on screen before buying a single can.
-  schema_category: DesignApplication
-  play_category: House & Home
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphaQkXxgmWnVPu3EBW9RhPfVJlXfYRk-xI9oc_vc-bsjNWMvqY7-BAXnMuEoIfS6I953Ej9OCu7rh3lZchjEx4FW4ShNzzo
-  generated: true
-  related:
-  - plainlease
-  - plainpsf
-  updated: Dec 5, 2026
 - id: plainquill
   short_name: Quill
   name: 'Voice Typing Keyboard: Quill'
@@ -1174,6 +1180,44 @@
   - plainplan
   - cutenotes
   updated: Dec 6, 2026
+- id: plainbaby
+  short_name: PlainBaby
+  name: 'Baby Tracker: PlainBaby'
+  package: com.wihoho.plainbaby
+  path: /apps/plainbaby/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainbaby
+  privacy: https://wihoho.github.io/privacy/plainbaby/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: Baby tracker for feeds, sleep and diapers. Share with family, no account needed.
+  schema_description: PlainBaby is a simple baby tracker and newborn tracker for feeds, sleep and diapers, made for tired parents. Log a bottle, a breastfeed or a diaper change in one tap, see at a glance when the baby last ate, and share the same log with your partner, nanny or grandparents. No sign-up and no ads, and every feature is free.
+  schema_category: LifestyleApplication
+  play_category: Parenting
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphYJ3VKw8M9J7Swx3ibrjDMeUvd3tpND12v4nb6fwojen7fsv7fvEpWU8EjFDTi7xTo6547FVx0FZ2JCbhpP5KplaQSOzQE
+  generated: true
+  related:
+  - plainspeak
+  - starlight
+  updated: Dec 5, 2026
+- id: plaininterval
+  short_name: PlainInterval
+  name: 'Tabata Timer: PlainInterval'
+  package: com.wihoho.plaininterval
+  path: /apps/plaininterval/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plaininterval
+  privacy: https://wihoho.github.io/privacy/plaininterval/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: Tabata timer for HIIT and circuits that keeps time with the screen off
+  schema_description: 'PlainInterval is a Tabata timer and interval timer for HIIT, EMOM, circuits and stretching. Set your work, rest and rounds, tap Start, and put the phone down: big numbers, clear beeps and spoken cues tell you when to switch, even with the screen locked.'
+  schema_category: HealthApplication
+  play_category: Health & Fitness
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphYx6X4uWvsGyHBWsNXGcz4YNivxQ5kgyLYHDWm2k0dJRngIfYDxqEs8o24afpL_ggFNe95KDjoSn51UjeYdlKtJdE7dRJU
+  generated: true
+  related:
+  - plainsip
+  - plainplate
+  updated: Dec 5, 2026
 - id: plainlevel
   short_name: PlainLevel
   name: 'Angle Finder: PlainLevel'
@@ -1209,6 +1253,23 @@
   content_rating: Everyone
   image: https://play-lh.googleusercontent.com/pcsb/AEecphaBP81mLtQjHjapy2smkkSsEVVUBJsd0Mdlr07vD18kvkXUXtfIyhxLU50qH5Iri0nEBw0Aprgj4ahWoYCJiPQqH6BU00A
   generated: true
+  updated: Dec 5, 2026
+- id: plainvitals
+  short_name: PlainVitals
+  name: 'Blood Pressure: PlainVitals'
+  package: com.wihoho.plainvitals
+  path: /apps/plainvitals/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainvitals
+  privacy: https://wihoho.github.io/privacy/plainvitals/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: Blood pressure, blood sugar and fever diary. Offline, no account. Doctor PDF.
+  schema_description: 'PlainVitals is a diary for the readings you take with your own blood pressure cuff, glucose meter, thermometer and scale. It does not measure anything itself: a phone can''t. It keeps your numbers tidy, shows the trend and makes a clean report for your doctor. No ads, no account, and it works fully offline.'
+  schema_category: HealthApplication
+  play_category: Medical
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphYwAsk0CqFr6VghGCb5YuSWFuDzrYen6r4jk60MVeS1HdB1phu0XjlwLXwmsKcHqTZOeot4dtzr5L9ybo2OSbJsTwP2fEI
+  generated: true
+  app_store: https://apps.apple.com/app/id6842427786
   updated: Dec 5, 2026
 - id: plainwhistle
   short_name: PlainWhistle
@@ -1267,25 +1328,6 @@
   - plaincast
   - plaindish
   updated: Dec 5, 2026
-- id: plainbaby
-  short_name: PlainBaby
-  name: 'Baby Tracker: PlainBaby'
-  package: com.wihoho.plainbaby
-  path: /apps/plainbaby/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainbaby
-  privacy: https://wihoho.github.io/privacy/plainbaby/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Baby tracker for feeds, sleep and diapers. Share with family, no account needed.
-  schema_description: PlainBaby is a simple baby tracker and newborn tracker for feeds, sleep and diapers, made for tired parents. Log a bottle, a breastfeed or a diaper change in one tap, see at a glance when the baby last ate, and share the same log with your partner, nanny or grandparents. No sign-up and no ads, and every feature is free.
-  schema_category: LifestyleApplication
-  play_category: Parenting
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphYJ3VKw8M9J7Swx3ibrjDMeUvd3tpND12v4nb6fwojen7fsv7fvEpWU8EjFDTi7xTo6547FVx0FZ2JCbhpP5KplaQSOzQE
-  generated: true
-  related:
-  - plainspeak
-  - starlight
-  updated: Dec 5, 2026
 - id: plainblur
   short_name: PlainBlur
   name: 'Face blur: PlainBlur'
@@ -1303,7 +1345,7 @@
   generated: true
   related:
   - plainmark
-  - plainpassport
+  - plaincutout
   updated: Dec 11, 2026
 - id: plainbus
   short_name: PlainBus
@@ -1416,25 +1458,6 @@
   - plainspeak
   - starlight
   updated: Dec 11, 2026
-- id: plaininterval
-  short_name: PlainInterval
-  name: 'Tabata Timer: PlainInterval'
-  package: com.wihoho.plaininterval
-  path: /apps/plaininterval/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plaininterval
-  privacy: https://wihoho.github.io/privacy/plaininterval/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Tabata timer for HIIT and circuits that keeps time with the screen off
-  schema_description: 'PlainInterval is a Tabata timer and interval timer for HIIT, EMOM, circuits and stretching. Set your work, rest and rounds, tap Start, and put the phone down: big numbers, clear beeps and spoken cues tell you when to switch, even with the screen locked.'
-  schema_category: HealthApplication
-  play_category: Health & Fitness
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphYx6X4uWvsGyHBWsNXGcz4YNivxQ5kgyLYHDWm2k0dJRngIfYDxqEs8o24afpL_ggFNe95KDjoSn51UjeYdlKtJdE7dRJU
-  generated: true
-  related:
-  - plainsip
-  - plainplate
-  updated: Dec 5, 2026
 - id: plainintro
   short_name: PlainIntro
   name: 'Intro Maker: PlainIntro'
@@ -1492,6 +1515,25 @@
   - plainflip
   - plaintrace
   updated: Dec 14, 2026
+- id: plainp1
+  short_name: PlainP1
+  name: 'SG School Guide 2027: PlainP1'
+  package: com.wihoho.plainp1
+  path: /apps/plainp1/
+  play: https://play.google.com/store/apps/details?id=com.wihoho.plainp1
+  privacy: https://wihoho.github.io/privacy/plainp1/
+  developer: https://play.google.com/store/apps/developer?id=tedmosby
+  short: 'School guide for SG P1 registration: ballot odds and past results'
+  schema_description: PlainP1 is a school guide for parents planning SG P1 registration. Type your HDB postal code and see your child's chance of a place at each primary school near home, worked out from eight years of P1 balloting history.
+  schema_category: EducationalApplication
+  play_category: Education
+  content_rating: Everyone
+  image: https://play-lh.googleusercontent.com/pcsb/AEecphbpETJPznV37GsChUW9Vl9heNxmh1C3I9L9izAYyX49RPP7CrJ1U-UQl92td02N02f5W_y95IY4gtP3F4twKURfN_yH4A
+  generated: true
+  related:
+  - plaingrade
+  - plainredo
+  updated: Dec 11, 2026
 - id: plainpsf
   short_name: PlainPSF
   name: 'SG Property PSF: PlainPSF'
@@ -1584,23 +1626,6 @@
   - plaincast
   - plaindish
   updated: Nov 28, 2026
-- id: plainvitals
-  short_name: PlainVitals
-  name: 'Blood Pressure: PlainVitals'
-  package: com.wihoho.plainvitals
-  path: /apps/plainvitals/
-  play: https://play.google.com/store/apps/details?id=com.wihoho.plainvitals
-  privacy: https://wihoho.github.io/privacy/plainvitals/
-  developer: https://play.google.com/store/apps/developer?id=tedmosby
-  short: Blood pressure, blood sugar and fever diary. Offline, no account. Doctor PDF.
-  schema_description: 'PlainVitals is a diary for the readings you take with your own blood pressure cuff, glucose meter, thermometer and scale. It does not measure anything itself: a phone can''t. It keeps your numbers tidy, shows the trend and makes a clean report for your doctor. No ads, no account, and it works fully offline.'
-  schema_category: HealthApplication
-  play_category: Medical
-  content_rating: Everyone
-  image: https://play-lh.googleusercontent.com/pcsb/AEecphYwAsk0CqFr6VghGCb5YuSWFuDzrYen6r4jk60MVeS1HdB1phu0XjlwLXwmsKcHqTZOeot4dtzr5L9ybo2OSbJsTwP2fEI
-  generated: true
-  app_store: https://apps.apple.com/app/id6842427786
-  updated: Dec 5, 2026
 - id: swaplog
   short_name: 'Co parenting app: SwapLog'
   name: 'Co parenting app: SwapLog'
