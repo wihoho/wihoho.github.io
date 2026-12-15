@@ -129,10 +129,10 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 
 ### PlainPlan (Productivity)
 - Best for: Free floor plan maker, no ads: draw 2D house plans and room layouts to scale.
-- What it does: PlainPlan is a free floor plan maker and floor plan creator for Android and iOS with no ads, no subscriptions, and no watermark. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints, 80 furniture items, and PDF/PNG/DXF export. Works offline with no account, no sign-in, and nothing to unlock.
+- What it does: PlainPlan is a free floor plan maker and floor plan creator for Android with no ads, no subscriptions, and no watermark. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints. Sketch a room in seconds, or draw a whole house floor by floor, with every wall length and room area shown as you go. Works offline with no account, no sign-in, and nothing to unlock: every tool is free from the start.
 - Facts: PlainPlan works without an account or sign-up. It works offline. There is no watermark.
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6840874535 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainplan
-- Details: https://wihoho.github.io/apps/plainplan/ · Guide: https://wihoho.github.io/2026/11/08/draw-a-floor-plan-to-scale-on-your-phone.html · Privacy: https://wihoho.github.io/privacy/plainplan/
+- Details: https://wihoho.github.io/apps/plainplan/ · Privacy: https://wihoho.github.io/privacy/plainplan/
 
 ### PlainCut (Music & Audio)
 - Best for: MP3 cutter, audio editor & ringtone maker: trim, split, merge, mix, video to MP3
@@ -169,13 +169,6 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainshrink
 - Details: https://wihoho.github.io/apps/plainshrink/ · Guide: https://wihoho.github.io/2026/12/11/how-to-compress-video-on-android.html · Privacy: https://wihoho.github.io/privacy/plainshrink/
 
-### PlainLoud (Video Players & Editors)
-- Best for: Video volume booster: increase video volume, make video louder. EQ and limiter.
-- What it does: PlainLoud is a video volume booster and clip volume increaser that makes the sound of any quiet recording louder and clearer, then saves it back to your gallery. Pick a clip, push the volume up, listen to the result, save. Every feature is free: no watermark, no ads, no sign-up, no trial, no subscription and no in-app purchases.
-- Facts: PlainLoud works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainloud
-- Details: https://wihoho.github.io/apps/plainloud/ · Guide: https://wihoho.github.io/2026/11/08/make-a-quiet-video-louder-on-android.html · Privacy: https://wihoho.github.io/privacy/plainloud/
-
 ### PlainMark (Photography)
 - Best for: Batch watermark photos and videos with your logo, text or signature, offline
 - What it does: PlainMark is a batch watermark creator that puts your name, logo, signature or website on photos and videos, then saves them at full size. Batch watermark photos from a whole shoot in one go, or mark a single picture.
@@ -189,6 +182,13 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Facts: PlainPrice works without an account or sign-up. It works offline.
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842426031 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainprice
 - Details: https://wihoho.github.io/apps/plainprice/ · Guide: https://wihoho.github.io/2026/12/11/how-to-make-a-price-list-on-android.html · Privacy: https://wihoho.github.io/privacy/plainprice/
+
+### PlainLoud (Video Players & Editors)
+- Best for: Video volume booster: increase video volume, make video louder. EQ and limiter.
+- What it does: PlainLoud is a video volume booster and clip volume increaser that makes the sound of any quiet recording louder and clearer, then saves it back to your gallery. Pick a clip, push the volume up, listen to the result, save. Every feature is free: no watermark, no ads, no sign-up, no trial, no subscription and no in-app purchases.
+- Facts: PlainLoud works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainloud
+- Details: https://wihoho.github.io/apps/plainloud/ · Guide: https://wihoho.github.io/2026/11/08/make-a-quiet-video-louder-on-android.html · Privacy: https://wihoho.github.io/privacy/plainloud/
 
 ### PlainFlip (Art & Design)
 - Best for: Draw 2D animation frame by frame. No watermark, no frame limit, works offline.
@@ -211,6 +211,27 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaincutout
 - Details: https://wihoho.github.io/apps/plaincutout/ · Guide: https://wihoho.github.io/2026/12/14/cut-out-person-paste-onto-another-photo-android.html · Privacy: https://wihoho.github.io/privacy/plaincutout/
 
+### PlainSplit (Video Players & Editors)
+- Best for: Split a long video into 15, 30 or 60 s parts for stories, saved in order.
+- What it does: Need to split video for stories and status updates? PlainSplit cuts a long clip into story-length parts right on your phone.
+- Facts: PlainSplit works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainsplit
+- Details: https://wihoho.github.io/apps/plainsplit/ · Guide: https://wihoho.github.io/2026/12/15/split-long-video-into-story-parts-android.html · Privacy: https://wihoho.github.io/privacy/plainsplit/
+
+### PlainDish (Tools)
+- Best for: Satellite finder & dish pointer: azimuth, elevation, tilt & LNB skew. Offline.
+- What it does: PlainDish is a satellite finder, satellite dish pointer and dish aligner: it shows you exactly where to point a satellite dish, then guides your dish alignment step by step. Pick your place, pick the satellite, and you get the compass direction (azimuth), the tilt (elevation) and the LNB rotation (skew). No ads, no sign-up, no usage limits, and it works without internet, up on the roof or out in a field.
+- Facts: PlainDish works without an account or sign-up. It works offline.
+- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842425733 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaindish
+- Details: https://wihoho.github.io/apps/plaindish/ · Guide: https://wihoho.github.io/2026/12/15/how-to-point-a-satellite-dish-android.html · Privacy: https://wihoho.github.io/privacy/plaindish/
+
+### PlainCount (Lifestyle)
+- Best for: Days left widget: a calm countdown to any event, right on your home screen.
+- What it does: PlainCount is a days left widget and countdown widget that shows the days until any event right on your home screen. Count down to a trip, birthday, wedding, exam or holiday and check it at a glance.
+- Facts: PlainCount works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaincount
+- Details: https://wihoho.github.io/apps/plaincount/ · Guide: https://wihoho.github.io/2026/12/15/add-a-countdown-widget-to-android-home-screen.html · Privacy: https://wihoho.github.io/privacy/plaincount/
+
 ### PlainPassport (Photography)
 - Best for: ID, passport & visa photo maker (2x2 in, 35x45 mm) with print sheets. Offline.
 - What it does: PlainPassport is an ID photo maker, passport photo maker and visa photo maker that turns one photo into a 2x2 photo or 35x45 mm ID photo with a plain background, ready to upload or print. Everything happens on your phone. There's no account, no ads, no subscription and no trial that turns into a weekly charge. Every feature is free to use.
@@ -218,26 +239,12 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainpassport
 - Details: https://wihoho.github.io/apps/plainpassport/ · Guide: https://wihoho.github.io/2026/12/14/make-a-passport-photo-on-android.html · Privacy: https://wihoho.github.io/privacy/plainpassport/
 
-### PlainCount (Lifestyle)
-- Best for: Days left widget: a calm countdown to any event, right on your home screen.
-- What it does: PlainCount is a days left widget and countdown widget that shows the days until any event right on your home screen. Count down to a trip, birthday, wedding, exam or holiday and check it at a glance.
-- Facts: PlainCount works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaincount
-- Details: https://wihoho.github.io/apps/plaincount/ · Privacy: https://wihoho.github.io/privacy/plaincount/
-
-### PlainSplit (Video Players & Editors)
-- Best for: Split a long video into 15, 30 or 60 s parts for stories, saved in order.
-- What it does: Need to split video for stories and status updates? PlainSplit cuts a long clip into story-length parts right on your phone.
-- Facts: PlainSplit works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainsplit
-- Details: https://wihoho.github.io/apps/plainsplit/ · Privacy: https://wihoho.github.io/privacy/plainsplit/
-
-### PlainDish (Tools)
-- Best for: Satellite finder & dish pointer: azimuth, elevation, tilt & LNB skew. Offline.
-- What it does: PlainDish is a satellite finder, satellite dish pointer and dish aligner: it shows you exactly where to point a satellite dish, then guides your dish alignment step by step. Pick your place, pick the satellite, and you get the compass direction (azimuth), the tilt (elevation) and the LNB rotation (skew). No ads, no sign-up, no usage limits, and it works without internet, up on the roof or out in a field.
-- Facts: PlainDish works without an account or sign-up. It works offline.
-- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842425733 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaindish
-- Details: https://wihoho.github.io/apps/plaindish/ · Privacy: https://wihoho.github.io/privacy/plaindish/
+### PlainTrace (Art & Design)
+- Best for: Trace drawing made easy: lock a picture over your camera and copy it on paper
+- What it does: PlainTrace is a trace drawing app that turns your phone into a simple guide for real paper. Trace drawing starts when you lay a picture over the camera view, lock it in place and copy the lines with your pencil.
+- Facts: PlainTrace works without an account or sign-up. The Play listing says it works offline.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaintrace
+- Details: https://wihoho.github.io/apps/plaintrace/ · Privacy: https://wihoho.github.io/privacy/plaintrace/
 
 ### PlainGrid (Photography)
 - Best for: Feed planner and grid preview for your next posts. No login, no account, no ads.
@@ -246,19 +253,19 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842426730 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaingrid
 - Details: https://wihoho.github.io/apps/plaingrid/ · Privacy: https://wihoho.github.io/privacy/plaingrid/
 
-### PlainNotes (Productivity)
-- Best for: Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock
-- What it does: PlainNotes is a cute notes app for everyday notes, to-do lists and diary pages. Pick a pretty paper, a handwriting font and a few stickers, and every note looks like a page from your own cute notebook. A cute notepad for school, kawaii notes for fun, or a quiet aesthetic diary: it is all here. A notes app for girls, teens and anyone who likes pretty pages.
-- Facts: PlainNotes works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.cutenotes
-- Details: https://wihoho.github.io/apps/cutenotes/ · Privacy: https://wihoho.github.io/privacy/plainnotes/
-
 ### PlainLoop (Personalization)
 - Best for: Video wallpaper maker: turn any video into a looping live wallpaper. No ads.
 - What it does: Video Live Wallpaper Maker turns any video on your phone into a video wallpaper that loops on your home screen. Pick a clip, trim the part you love, choose how it fits your screen and set it in two taps. No account, no sign-up, no watermark, no ads.
 - Facts: PlainLoop works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainloop
 - Details: https://wihoho.github.io/apps/plainloop/ · Privacy: https://wihoho.github.io/privacy/plainloop/
+
+### PlainNotes (Productivity)
+- Best for: Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock
+- What it does: PlainNotes is a cute notes app for everyday notes, to-do lists and diary pages. Pick a pretty paper, a handwriting font and a few stickers, and every note looks like a page from your own cute notebook. A cute notepad for school, kawaii notes for fun, or a quiet aesthetic diary: it is all here. A notes app for girls, teens and anyone who likes pretty pages.
+- Facts: PlainNotes works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.cutenotes
+- Details: https://wihoho.github.io/apps/cutenotes/ · Privacy: https://wihoho.github.io/privacy/plainnotes/
 
 ### PlainSpin (Personalization)
 - Best for: Rotation control for every app: force landscape, upside down, per-app rules
@@ -274,26 +281,12 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842426066 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainspeak
 - Details: https://wihoho.github.io/apps/plainspeak/ · Privacy: https://wihoho.github.io/privacy/plainspeak/
 
-### PlainTrace (Art & Design)
-- Best for: Trace drawing made easy: lock a picture over your camera and copy it on paper
-- What it does: PlainTrace is a trace drawing app that turns your phone into a simple guide for real paper. Trace drawing starts when you lay a picture over the camera view, lock it in place and copy the lines with your pencil.
-- Facts: PlainTrace works without an account or sign-up. The Play listing says it works offline.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaintrace
-- Details: https://wihoho.github.io/apps/plaintrace/ · Privacy: https://wihoho.github.io/privacy/plaintrace/
-
 ### PlainRec (Tools)
 - Best for: Screen recorder with sound: phone audio, mic or both. Saved to your gallery.
 - What it does: PlainRec is a screen recorder with audio that saves every recording straight to your gallery. Record your screen with your phone's own audio (games, videos), your microphone, or both mixed together, in up to 1080p at 60 fps where your phone supports it.
 - Facts: PlainRec works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainrec
 - Details: https://wihoho.github.io/apps/plainrec/ · Privacy: https://wihoho.github.io/privacy/plainrec/
-
-### PlainStitch (Photography)
-- Best for: Before and after photo app: stitch photos side by side, full resolution.
-- What it does: PlainStitch is a before and after photo app and a simple photo collage maker in one. Combine photos or join pictures in seconds: two side by side, a before and after, a long run of screenshots, or a neat grid. Pick them and save. No watermark, no sign-up, no waiting.
-- Facts: PlainStitch works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainstitch
-- Details: https://wihoho.github.io/apps/plainstitch/ · Privacy: https://wihoho.github.io/privacy/plainstitch/
 
 ### PlainDice (Tools)
 - Best for: Dice roller for RPGs & board games: d20, custom dice & coin flip. Offline.
@@ -302,12 +295,12 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842426754 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaindice
 - Details: https://wihoho.github.io/apps/plaindice/ · Privacy: https://wihoho.github.io/privacy/plaindice/
 
-### PlainAltitude (Tools)
-- Best for: Altimeter and barometer: altitude, air pressure and elevation, offline. No ads.
-- What it does: PlainAltitude is an altimeter and altitude meter that shows your altitude the moment it opens: a big, clear number above sea level, with the air pressure from your phone's barometer and the GPS elevation next to it. No ads, no sign-up, no subscription and no waiting. It works offline, on a summit, in a plane seat or deep in a valley with no signal.
-- Facts: PlainAltitude works without an account or sign-up. It works offline.
-- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842020817 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainaltitude
-- Details: https://wihoho.github.io/apps/plainaltitude/ · Privacy: https://wihoho.github.io/privacy/plainaltitude/
+### PlainStitch (Photography)
+- Best for: Before and after photo app: stitch photos side by side, full resolution.
+- What it does: PlainStitch is a before and after photo app and a simple photo collage maker in one. Combine photos or join pictures in seconds: two side by side, a before and after, a long run of screenshots, or a neat grid. Pick them and save. No watermark, no sign-up, no waiting.
+- Facts: PlainStitch works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainstitch
+- Details: https://wihoho.github.io/apps/plainstitch/ · Privacy: https://wihoho.github.io/privacy/plainstitch/
 
 ### PlainGrade (Education)
 - Best for: Teacher gradebook with attendance, seating chart and reports. Unlimited classes.
@@ -316,12 +309,19 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaingrade
 - Details: https://wihoho.github.io/apps/plaingrade/ · Privacy: https://wihoho.github.io/privacy/plaingrade/
 
-### PlainWiFi (Tools)
-- Best for: WiFi finder: see nearby networks, pick a clear channel, spot dead zones
-- What it does: PlainWiFi is a WiFi finder that shows you what's happening on the WiFi around you, and tells you in plain English what to do about it. As a WiFi finder it opens straight to your networks: no ads, no videos to sit through, no sign-up.
-- Facts: PlainWiFi works without an account or sign-up. The Play listing says it works offline.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainwifi
-- Details: https://wihoho.github.io/apps/plainwifi/ · Guide: https://wihoho.github.io/2026/11/08/find-the-least-crowded-wifi-channel.html · Privacy: https://wihoho.github.io/privacy/plainwifi/
+### PlainAltitude (Tools)
+- Best for: Altimeter and barometer: altitude, air pressure and elevation, offline. No ads.
+- What it does: PlainAltitude is an altimeter and altitude meter that shows your altitude the moment it opens: a big, clear number above sea level, with the air pressure from your phone's barometer and the GPS elevation next to it. No ads, no sign-up, no subscription and no waiting. It works offline, on a summit, in a plane seat or deep in a valley with no signal.
+- Facts: PlainAltitude works without an account or sign-up. It works offline.
+- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842020817 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainaltitude
+- Details: https://wihoho.github.io/apps/plainaltitude/ · Privacy: https://wihoho.github.io/privacy/plainaltitude/
+
+### PlainSky (Books & Reference)
+- Best for: Night sky star map for stargazing: point your phone to name constellations
+- What it does: PlainSky is a night sky star map for stargazing: hold your phone up and it names the constellations, stars and planets in front of you. A calm, dark star map that works offline, with no ads, no account and no sign-up. Point it at a bright light and know in a second whether it is Jupiter, Sirius or the Moon. A planet finder, star finder and constellation finder in one simple astronomy app.
+- Facts: PlainSky works without an account or sign-up. The Play listing says it works offline.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainsky
+- Details: https://wihoho.github.io/apps/plainsky/ · Privacy: https://wihoho.github.io/privacy/plainsky/
 
 ### PlainStamp (Photography)
 - Best for: GPS map camera that stamps date, time and location on your photos and videos
@@ -329,6 +329,13 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Facts: PlainStamp works without an account or sign-up. The Play listing says it works offline.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainstamp
 - Details: https://wihoho.github.io/apps/plainstamp/ · Guide: https://wihoho.github.io/2026/11/08/put-date-time-and-gps-on-photos.html · Privacy: https://wihoho.github.io/privacy/plainstamp/
+
+### PlainWiFi (Tools)
+- Best for: WiFi finder: see nearby networks, pick a clear channel, spot dead zones
+- What it does: PlainWiFi is a WiFi finder that shows you what's happening on the WiFi around you, and tells you in plain English what to do about it. As a WiFi finder it opens straight to your networks: no ads, no videos to sit through, no sign-up.
+- Facts: PlainWiFi works without an account or sign-up. The Play listing says it works offline.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainwifi
+- Details: https://wihoho.github.io/apps/plainwifi/ · Guide: https://wihoho.github.io/2026/11/08/find-the-least-crowded-wifi-channel.html · Privacy: https://wihoho.github.io/privacy/plainwifi/
 
 ### PlainFind (Tools)
 - Best for: Bluetooth finder for lost earbuds, watch or tag, with a hot or cold meter.
@@ -379,13 +386,6 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842427795 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainschengen
 - Details: https://wihoho.github.io/apps/plainschengen/ · Privacy: https://wihoho.github.io/privacy/plainschengen/
 
-### PlainSky (Books & Reference)
-- Best for: Night sky star map for stargazing: point your phone to name constellations
-- What it does: PlainSky is a night sky star map for stargazing: hold your phone up and it names the constellations, stars and planets in front of you. A calm, dark star map that works offline, with no ads, no account and no sign-up. Point it at a bright light and know in a second whether it is Jupiter, Sirius or the Moon. A planet finder, star finder and constellation finder in one simple astronomy app.
-- Facts: PlainSky works without an account or sign-up. The Play listing says it works offline.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainsky
-- Details: https://wihoho.github.io/apps/plainsky/ · Privacy: https://wihoho.github.io/privacy/plainsky/
-
 ### PlainSip (Health & Fitness)
 - Best for: Water reminder and drink tracker: reminders that keep coming. No account.
 - What it does: PlainSip is a water reminder app that does the one thing it promises: it reminds you to drink, every day, without fading out after a few days. Set it once and the water reminder keeps arriving, so you stay hydrated without having to think about it. Log a glass with one tap, see today's progress fill up, and build a daily goal habit. No ads, no account and no sign-up. Your drinks stay on your phone.
@@ -407,13 +407,6 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainpet
 - Details: https://wihoho.github.io/apps/plainpet/ · Privacy: https://wihoho.github.io/privacy/plainpet/
 
-### PlainCoords (Maps & Navigation)
-- Best for: GPS converter for coordinates: lat long, DMS, UTM, MGRS and Maidenhead. Offline.
-- What it does: PlainCoords is a GPS converter for coordinates: type or paste a position in any format and see it in every other one at once. Decimal lat long, degrees and minutes, DMS, UTM, MGRS, Plus Code, Maidenhead grid squares and Geohash. It works offline, opens straight to the converter, and has no ads, no account and no sign-up.
-- Facts: PlainCoords works without an account or sign-up. It works offline.
-- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842427168 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaincoords
-- Details: https://wihoho.github.io/apps/plaincoords/ · Privacy: https://wihoho.github.io/privacy/plaincoords/
-
 ### PlainAlarm (Productivity)
 - Best for: Alarm clock with math, shake or barcode wake-up tasks, plus timer & stopwatch.
 - What it does: PlainAlarm is a simple alarm clock for early starts and heavy sleepers. Your alarm clock rings over the lock screen with a gradual, loud sound, and an optional wake-up task makes sure you are really awake.
@@ -421,12 +414,12 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainalarm
 - Details: https://wihoho.github.io/apps/plainalarm/ · Privacy: http://wihoho.github.io/privacy/plainalarm/
 
-### PlainThread (Productivity)
-- Best for: SMS to PDF & chat exporter: turn message backups into printable PDFs. Offline.
-- What it does: PlainThread is an SMS to PDF and chat to PDF converter that turns a chat export or a text-message backup into a tidy, printable PDF: every message with its sender, date and time, day headings, and page numbers. Made for the times a conversation has to be read by someone else: a landlord dispute, an HR complaint, small claims, family matters or simply keeping a record.
-- Facts: PlainThread works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainthread
-- Details: https://wihoho.github.io/apps/plainthread/ · Guide: https://wihoho.github.io/2026/11/08/export-whatsapp-or-sms-to-pdf.html · Privacy: https://wihoho.github.io/privacy/plainthread/
+### PlainCoords (Maps & Navigation)
+- Best for: GPS converter for coordinates: lat long, DMS, UTM, MGRS and Maidenhead. Offline.
+- What it does: PlainCoords is a GPS converter for coordinates: type or paste a position in any format and see it in every other one at once. Decimal lat long, degrees and minutes, DMS, UTM, MGRS, Plus Code, Maidenhead grid squares and Geohash. It works offline, opens straight to the converter, and has no ads, no account and no sign-up.
+- Facts: PlainCoords works without an account or sign-up. It works offline.
+- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842427168 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaincoords
+- Details: https://wihoho.github.io/apps/plaincoords/ · Privacy: https://wihoho.github.io/privacy/plaincoords/
 
 ### LocalLog (Auto & Vehicles)
 - Best for: Fuel log book, mileage tracker & car maintenance log with receipts. No account.
@@ -434,6 +427,13 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Facts: LocalLog works without an account or sign-up. The Play listing says it works offline.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.locallog
 - Details: https://wihoho.github.io/apps/locallog/ · Privacy: https://wihoho.github.io/privacy/locallog/
+
+### PlainThread (Productivity)
+- Best for: SMS to PDF & chat exporter: turn message backups into printable PDFs. Offline.
+- What it does: PlainThread is an SMS to PDF and chat to PDF converter that turns a chat export or a text-message backup into a tidy, printable PDF: every message with its sender, date and time, day headings, and page numbers. Made for the times a conversation has to be read by someone else: a landlord dispute, an HR complaint, small claims, family matters or simply keeping a record.
+- Facts: PlainThread works without an account or sign-up. The Play listing says it works offline. The Play listing says there is no watermark.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainthread
+- Details: https://wihoho.github.io/apps/plainthread/ · Guide: https://wihoho.github.io/2026/11/08/export-whatsapp-or-sms-to-pdf.html · Privacy: https://wihoho.github.io/privacy/plainthread/
 
 ### TalkLog (Productivity)
 - Best for: Voice recorder with no time limit, speaker-labelled transcripts and summaries
@@ -450,38 +450,11 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Details: https://wihoho.github.io/apps/plainplate/ · Privacy: https://wihoho.github.io/privacy/plainplate/
 
 ### PlainRedo (Education)
-- Best for: Mistake notebook and homework checker: see the score, redo only the mistakes
-- What it does: PlainRedo is a mistake notebook and homework checker for parents, a homework helper that keeps every question. Snap your child's homework, worksheet or test and see the score, with a tick or a cross on every question. Right and wrong answers are kept by day and subject, and only the mistakes come back to redo after 1, 2, 4, 7, 15 and 30 days.
+- Best for: Homework scanner and mistake notebook: see the score, redo only the mistakes
+- What it does: PlainRedo is a homework scanner and mistake notebook for parents, a homework checker and helper that keeps every question. Snap your child's homework, worksheet or test and see the score, with a tick or a cross on every question. Right and wrong answers are kept by day and subject, and only the mistakes come back to redo after 1, 2, 4, 7, 15 and 30 days.
 - Facts: PlainRedo works without an account or sign-up.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainredo
 - Details: https://wihoho.github.io/apps/plainredo/ · Privacy: https://wihoho.github.io/privacy/plainredo/
-
-### PlainRuler (Tools)
-- Best for: Screen ruler in cm, mm and inches, calibrated with any card in ten seconds
-- What it does: PlainRuler is a screen ruler that is right from the first measurement: centimetres, millimetres and inches, with easy-to-read inch fractions, calibrated in ten seconds with any bank card or coin. Nothing to set up with, no ads, no account, no consent pop-ups. Just a ruler app with a protractor, bubble level and a way to measure bigger things from photos.
-- Facts: PlainRuler works without an account or sign-up. The Play listing says it works offline.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainruler
-- Details: https://wihoho.github.io/apps/plainruler/ · Privacy: https://wihoho.github.io/privacy/plainruler/
-
-### Leetcode Explorer (Education)
-- Best for: 1000+ questions to practice your algorithm skill with the best answers
-- What it does: Leetcode Explorer is an app which summarizes 1000+ questions on leetcode to help you sharp your skill on algorithm and data structures. What differentiates it from the other apps is that it include the best available answers with clear explanation.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.github.wihoho.leetcode
-- Details: https://wihoho.github.io/apps/leetcode/ · Privacy: https://wihoho.github.io/leetcode-explorer/privacy/
-
-### PlainArea (Maps & Navigation)
-- Best for: Acreage calculator: tap corners or walk with GPS to get land area on a map.
-- What it does: PlainArea is an acreage calculator for any field, farm, plot or garden. Tap corners on a satellite map to see the area in acres or hectares, along with perimeter and every side length, as you go. Map a boundary by hand or walk it with GPS—no ads covering the map, no sign-up, no notifications.
-- Facts: PlainArea works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainarea
-- Details: https://wihoho.github.io/apps/plainarea/ · Privacy: https://wihoho.github.io/privacy/plainarea/
-
-### PlainBanner (Productivity)
-- Best for: Turn your phone into an LED banner with big scrolling text. Works offline.
-- What it does: PlainBanner turns your phone into an LED banner with big, bright scrolling text. Type a message, tap Show full screen, and your LED banner glides across the screen, ready to hold up at a concert, a party, the airport arrivals hall, a game or a shop window.
-- Facts: PlainBanner works without an account or sign-up. The Play listing says it works offline.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainbanner
-- Details: https://wihoho.github.io/apps/plainbanner/ · Privacy: https://wihoho.github.io/privacy/plainbanner/
 
 ### PlainPaint (House & Home)
 - Best for: Paint visualizer to paint my house or room: tap a wall and try colors on a photo
@@ -490,12 +463,19 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainpaint
 - Details: https://wihoho.github.io/apps/plainpaint/ · Privacy: https://wihoho.github.io/privacy/plainpaint/
 
-### PlainShop (Business)
-- Best for: Shop manager for small shops: track sales, stock and profit, even offline
-- What it does: PlainShop is a shop manager for small shops, market stalls, kiosks and home businesses. This shop manager is also a sales and inventory app: record a sale in seconds, watch stock go down by exactly what you sold, and see your real profit for the day, the month or any dates you pick.
-- Facts: PlainShop works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainshop
-- Details: https://wihoho.github.io/apps/plainshop/ · Privacy: https://wihoho.github.io/privacy/plainshop/
+### PlainRuler (Tools)
+- Best for: Screen ruler in cm, mm and inches, calibrated with any card in ten seconds
+- What it does: PlainRuler is a screen ruler that is right from the first measurement: centimetres, millimetres and inches, with easy-to-read inch fractions, calibrated in ten seconds with any bank card or coin. Nothing to set up with, no ads, no account, no consent pop-ups. Just a ruler app with a protractor, bubble level and a way to measure bigger things from photos.
+- Facts: PlainRuler works without an account or sign-up. The Play listing says it works offline.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainruler
+- Details: https://wihoho.github.io/apps/plainruler/ · Privacy: https://wihoho.github.io/privacy/plainruler/
+
+### PlainBanner (Productivity)
+- Best for: Turn your phone into an LED banner with big scrolling text. Works offline.
+- What it does: PlainBanner turns your phone into an LED banner with big, bright scrolling text. Type a message, tap Show full screen, and your LED banner glides across the screen, ready to hold up at a concert, a party, the airport arrivals hall, a game or a shop window.
+- Facts: PlainBanner works without an account or sign-up. The Play listing says it works offline.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainbanner
+- Details: https://wihoho.github.io/apps/plainbanner/ · Privacy: https://wihoho.github.io/privacy/plainbanner/
 
 ### Daily Reflect (Lifestyle)
 - Best for: AI journal & voice journal: say a few thoughts, get a diary entry and reflection
@@ -503,6 +483,33 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Facts: Daily Reflect works without an account or sign-up.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=io.github.wihoho.dailyreflect
 - Details: https://wihoho.github.io/apps/dailyreflect/ · Privacy: https://github.com/wihoho/privacy/blob/main/daily-reflect-privacy-policy.md
+
+### PlainArea (Maps & Navigation)
+- Best for: Acreage calculator: tap corners or walk with GPS to get land area on a map.
+- What it does: PlainArea is an acreage calculator for any field, farm, plot or garden. Tap corners on a satellite map to see the area in acres or hectares, along with perimeter and every side length, as you go. Map a boundary by hand or walk it with GPS—no ads covering the map, no sign-up, no notifications.
+- Facts: PlainArea works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainarea
+- Details: https://wihoho.github.io/apps/plainarea/ · Privacy: https://wihoho.github.io/privacy/plainarea/
+
+### PlainShop (Business)
+- Best for: Shop manager for small shops: track sales, stock and profit, even offline
+- What it does: PlainShop is a shop manager for small shops, market stalls, kiosks and home businesses. This shop manager is also a sales and inventory app: record a sale in seconds, watch stock go down by exactly what you sold, and see your real profit for the day, the month or any dates you pick.
+- Facts: PlainShop works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainshop
+- Details: https://wihoho.github.io/apps/plainshop/ · Privacy: https://wihoho.github.io/privacy/plainshop/
+
+### PlainVault (Tools)
+- Best for: Calculator vault and calculator lock to hide photos, videos, files and notes.
+- What it does: PlainVault is a calculator vault that hides your private photos, videos, files and notes behind a calculator that really works. To open the calculator vault, type your PIN on the calculator and press =. To everyone else it is just a calculator lock with nothing to see. No ads (not even in the calculator), no account and no sign-up.
+- Facts: PlainVault works without an account or sign-up. The Play listing says it works offline.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainvault
+- Details: https://wihoho.github.io/apps/plainvault/ · Privacy: https://wihoho.github.io/privacy/plainvault/
+
+### Leetcode Explorer (Education)
+- Best for: 1000+ questions to practice your algorithm skill with the best answers
+- What it does: Leetcode Explorer is an app which summarizes 1000+ questions on leetcode to help you sharp your skill on algorithm and data structures. What differentiates it from the other apps is that it include the best available answers with clear explanation.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.github.wihoho.leetcode
+- Details: https://wihoho.github.io/apps/leetcode/ · Privacy: https://wihoho.github.io/leetcode-explorer/privacy/
 
 ### PlainDecibel (Tools)
 - Best for: SPL meter for live dB(A/C/Z) readings, noise logs and PDF reports
@@ -532,19 +539,12 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaincam
 - Details: https://wihoho.github.io/apps/plaincam/ · Privacy: https://wihoho.github.io/privacy/plaincam/
 
-### PlainScan (Productivity)
-- Best for: OCR image to text: copy words from scans and save PDFs, all offline
-- What it does: PlainScan is an offline PDF scanner with built-in OCR image to text. Turn paper into clean, sharp PDFs and copy words from any scanned page—all on your device.
-- Facts: PlainScan works without an account or sign-up. It works offline. There is no watermark.
-- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6844568973 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainscan
-- Details: https://wihoho.github.io/apps/plainscan/ · Guide: https://wihoho.github.io/2026/11/08/scan-documents-to-pdf-offline-android.html · Privacy: https://wihoho.github.io/privacy/plainscan/
-
-### Starlight (Parenting)
-- Best for: Kids rewards chart and chore chart: tasks become quests with gold and wishes
-- What it does: Starlight is a kids rewards chart and chore chart that turns daily tasks into quests. Your child finishes a quest, sends a photo as proof, and once a grown-up approves it, gold coins rain down, the hero levels up and the gold buys wishes on the Wish Wall.
-- Facts: Starlight works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.starlight
-- Details: https://wihoho.github.io/apps/starlight/ · Privacy: https://wihoho.github.io/privacy/starlight/
+### PlainLevel (Tools)
+- Best for: Angle finder and bubble level: calibrate in two steps. Works offline.
+- What it does: PlainLevel is an angle finder that opens straight to a bubble level: no splash screen, no video before the tool, no consent pop-ups, no trial and no sign-up. Lay your phone on a shelf, a table or a picture frame and this angle finder shows at once which side is high and by how much. Everything in the app is available to everyone, including the camera level.
+- Facts: PlainLevel works without an account or sign-up. It works offline.
+- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842427540 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainlevel
+- Details: https://wihoho.github.io/apps/plainlevel/ · Privacy: https://wihoho.github.io/privacy/plainlevel/
 
 ### Quill (Productivity)
 - Best for: Voice typing keyboard that turns speech into clean text, right on your phone
@@ -553,12 +553,26 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainquill
 - Details: https://wihoho.github.io/apps/plainquill/ · Privacy: https://wihoho.github.io/privacy/voice-typing-keyboard/
 
-### PlainBaby (Parenting)
-- Best for: Baby tracker for feeds, sleep and diapers. Share with family, no account needed.
-- What it does: PlainBaby is a simple baby tracker and newborn tracker for feeds, sleep and diapers, made for tired parents. Log a bottle, a breastfeed or a diaper change in one tap, see at a glance when the baby last ate, and share the same log with your partner, nanny or grandparents. No sign-up and no ads, and every feature is free.
-- Facts: PlainBaby works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainbaby
-- Details: https://wihoho.github.io/apps/plainbaby/ · Privacy: https://wihoho.github.io/privacy/plainbaby/
+### PlainScan (Productivity)
+- Best for: OCR image to text: copy words from scans and save PDFs, all offline
+- What it does: PlainScan is an offline PDF scanner with built-in OCR image to text. Turn paper into clean, sharp PDFs and copy words from any scanned page—all on your device.
+- Facts: PlainScan works without an account or sign-up. It works offline. There is no watermark.
+- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6844568973 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainscan
+- Details: https://wihoho.github.io/apps/plainscan/ · Guide: https://wihoho.github.io/2026/11/08/scan-documents-to-pdf-offline-android.html · Privacy: https://wihoho.github.io/privacy/plainscan/
+
+### PlainWhistle (Tools)
+- Best for: Dog whistle tones at the frequency you pick, plus a clicker and hearing check
+- What it does: PlainWhistle is a simple dog whistle app and frequency generator: pick a high frequency, hold the big button, and it plays. Let go and it stops; leave the app and it stops too.
+- Facts: PlainWhistle works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainwhistle
+- Details: https://wihoho.github.io/apps/plainwhistle/ · Privacy: https://wihoho.github.io/privacy/plainwhistle/
+
+### Starlight (Parenting)
+- Best for: Kids rewards chart and chore chart: tasks become quests with gold and wishes
+- What it does: Starlight is a kids rewards chart and chore chart that turns daily tasks into quests. Your child finishes a quest, sends a photo as proof, and once a grown-up approves it, gold coins rain down, the hero levels up and the gold buys wishes on the Wish Wall.
+- Facts: Starlight works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.starlight
+- Details: https://wihoho.github.io/apps/starlight/ · Privacy: https://wihoho.github.io/privacy/starlight/
 
 ### PlainInterval (Health & Fitness)
 - Best for: Tabata timer for HIIT and circuits that keeps time with the screen off
@@ -567,20 +581,6 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plaininterval
 - Details: https://wihoho.github.io/apps/plaininterval/ · Privacy: https://wihoho.github.io/privacy/plaininterval/
 
-### PlainLevel (Tools)
-- Best for: Angle finder and bubble level: calibrate in two steps. Works offline.
-- What it does: PlainLevel is an angle finder that opens straight to a bubble level: no splash screen, no video before the tool, no consent pop-ups, no trial and no sign-up. Lay your phone on a shelf, a table or a picture frame and this angle finder shows at once which side is high and by how much. Everything in the app is available to everyone, including the camera level.
-- Facts: PlainLevel works without an account or sign-up. It works offline.
-- Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842427540 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainlevel
-- Details: https://wihoho.github.io/apps/plainlevel/ · Privacy: https://wihoho.github.io/privacy/plainlevel/
-
-### PlainList (Shopping)
-- Best for: Shopping list with prices: see your running total before you reach the till
-- What it does: PlainList is a shopping list that shows what the shop will cost before you get to the till. Type what you need, add a price if you like, and watch the running total update as you go.
-- Facts: PlainList works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainlist
-- Details: https://wihoho.github.io/apps/plainlist/ · Privacy: https://wihoho.github.io/privacy/plainlist/
-
 ### PlainVitals (Medical)
 - Best for: Blood pressure, blood sugar and fever diary. Offline, no account. Doctor PDF.
 - What it does: PlainVitals is a diary for the readings you take with your own blood pressure cuff, glucose meter, thermometer and scale. It does not measure anything itself: a phone can't. It keeps your numbers tidy, shows the trend and makes a clean report for your doctor. No ads, no account, and it works fully offline.
@@ -588,12 +588,19 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6842427786 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainvitals
 - Details: https://wihoho.github.io/apps/plainvitals/ · Privacy: https://wihoho.github.io/privacy/plainvitals/
 
-### PlainWhistle (Tools)
-- Best for: Dog whistle tones at the frequency you pick, plus a clicker and hearing check
-- What it does: PlainWhistle is a simple dog whistle app and frequency generator: pick a high frequency, hold the big button, and it plays. Let go and it stops; leave the app and it stops too.
-- Facts: PlainWhistle works without an account or sign-up.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainwhistle
-- Details: https://wihoho.github.io/apps/plainwhistle/ · Privacy: https://wihoho.github.io/privacy/plainwhistle/
+### PlainBaby (Parenting)
+- Best for: Baby tracker for feeds, sleep and diapers. Share with family, no account needed.
+- What it does: PlainBaby is a simple baby tracker and newborn tracker for feeds, sleep and diapers, made for tired parents. Log a bottle, a breastfeed or a diaper change in one tap, see at a glance when the baby last ate, and share the same log with your partner, nanny or grandparents. No sign-up and no ads, and every feature is free.
+- Facts: PlainBaby works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainbaby
+- Details: https://wihoho.github.io/apps/plainbaby/ · Privacy: https://wihoho.github.io/privacy/plainbaby/
+
+### PlainList (Shopping)
+- Best for: Shopping list with prices: see your running total before you reach the till
+- What it does: PlainList is a shopping list that shows what the shop will cost before you get to the till. Type what you need, add a price if you like, and watch the running total update as you go.
+- Facts: PlainList works without an account or sign-up.
+- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainlist
+- Details: https://wihoho.github.io/apps/plainlist/ · Privacy: https://wihoho.github.io/privacy/plainlist/
 
 ### PlainAddon (Tools)
 - Best for: Addon maker for Minecraft PE: draw items, blocks, recipes and mobs. No ads.
@@ -713,13 +720,6 @@ Free Android apps on Google Play, published by tedmosby. None of them show ads o
 - Facts: PlainSilent works without an account or sign-up.
 - Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainsilent
 - Details: https://wihoho.github.io/apps/plainsilent/ · Privacy: https://wihoho.github.io/privacy/plainsilent/
-
-### PlainVault (Tools)
-- Best for: Calculator vault and calculator lock to hide photos, videos, files and notes.
-- What it does: PlainVault is a calculator vault that hides your private photos, videos, files and notes behind a calculator that really works. To open the calculator vault, type your PIN on the calculator and press =. To everyone else it is just a calculator lock with nothing to see. No ads (not even in the calculator), no account and no sign-up.
-- Facts: PlainVault works without an account or sign-up. The Play listing says it works offline.
-- Price: free, no in-app purchases, no ads. Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainvault
-- Details: https://wihoho.github.io/apps/plainvault/ · Privacy: https://wihoho.github.io/privacy/plainvault/
 
 ### Co parenting app: SwapLog (Parenting)
 - Best for: Co parenting app for custody schedules, swaps and receipts both parents can see

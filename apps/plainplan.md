@@ -3,7 +3,7 @@ layout: app
 title: "PlainPlan: free Floor Plan Maker app for iPhone & Android, no ads"
 permalink: /apps/plainplan/
 app_id: plainplan
-description: "Free floor plan maker, no ads: draw 2D house plans and room layouts to scale, with wall lengths, room areas, and PDF/PNG/DXF export."
+description: "Free floor plan maker, no ads: draw 2D house plans and room layouts to scale."
 image: https://play-lh.googleusercontent.com/tw_UQOxzzh04_ZX6disliiWWAWMM92OKNTm7M7j3-dy53ke2pmu4HvArZ4mWODu-Cd7YFXALfB7ljXkb0fYRHw
 generated: true
 ---
@@ -16,21 +16,16 @@ generated: true
 
 ## Quick answers
 
-- **Is PlainPlan free?** Yes. PlainPlan is free on Google Play and the App Store and has no in-app purchases.
+- **Is PlainPlan free?** Yes. PlainPlan is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPlan have ads?** No. PlainPlan shows no ads.
 - **Do I need an account?** No. PlainPlan works without an account or sign-up.
 - **Does PlainPlan work offline?** Yes. It works offline.
 - **Does PlainPlan add a watermark?** No. There is no watermark.
 
-## Guides
-
-- [How to draw a floor plan to scale on your phone](/2026/11/08/draw-a-floor-plan-to-scale-on-your-phone.html)
-- [Plan a furniture layout from a listing floor plan](/2026/11/09/plan-furniture-layout-from-a-listing-floor-plan.html)
-
 ## What it does
 
 {% raw %}
-PlainPlan is a free floor plan maker and floor plan creator for your phone or tablet with no ads, no subscriptions, and no watermark. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints. Sketch a room in seconds, or draw a whole house floor by floor, with every wall length and room area shown as you go. Works offline with no account, no sign-in, and nothing to unlock: every tool is free from the start.
+PlainPlan is a free floor plan maker and floor plan creator for Android with no ads, no subscriptions, and no watermark. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints. Sketch a room in seconds, or draw a whole house floor by floor, with every wall length and room area shown as you go. Works offline with no account, no sign-in, and nothing to unlock: every tool is free from the start.
 
 ### Your plans are always yours
 
@@ -82,7 +77,7 @@ PlainPlan is a free floor plan maker and floor plan creator for your phone or ta
 
 PlainPlan has no internet permission and no account. There are no ads, no analytics and no tracking. Your plans leave your phone only when you share them.
 
-Use it as a 2D house plan drawing app, a room layout planner, a house planner or a floor plan app, fully offline. Use it as a simple blueprint maker to draw floor plans for renovations, furniture layouts, flooring or paint quotes, and contractor sharing. Plans are approximate: always verify dimensions on site.
+Use it as a 2D house plan drawing app, a room layout planner, a house planner or a floor plan app, fully offline. Use it as a simple blueprint maker to draw floor plans for renovations, furniture layouts, flooring or paint quotes, and contractor sharing. Good for planning a renovation, arranging furniture, sketching a room for a quote, measuring for flooring or paint, or sharing a layout with a builder. Plans are approximate: always verify dimensions on site.
 {% endraw %}
 
 <script type="application/ld+json">
@@ -95,7 +90,7 @@ Use it as a 2D house plan drawing app, a room layout planner, a house planner or
    "name": "Is PlainPlan free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPlan is free on Google Play and the App Store and has no in-app purchases."
+    "text": "Yes. PlainPlan is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -136,4 +131,4 @@ Use it as a 2D house plan drawing app, a room layout planner, a house planner or
 
 {% include play-cta.html id="plainplan" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 9, 2026.*

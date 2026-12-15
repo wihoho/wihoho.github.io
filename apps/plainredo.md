@@ -1,15 +1,15 @@
 ---
 layout: app
-title: "PlainRedo: free Mistake Notebook app for Android, no ads"
+title: "PlainRedo: free Homework Scanner app for Android, no ads"
 permalink: /apps/plainredo/
 app_id: plainredo
-description: "Mistake notebook and homework checker: see the score, redo only the mistakes"
+description: "Homework scanner and mistake notebook: see the score, redo only the mistakes"
 image: https://play-lh.googleusercontent.com/pcsb/AEecphbo19d8lQE-0jO6MgQ1RS0wG3KqSY9UqSMjqvbI8sd86v2MSRw_jOCh6RMLmS_AoTZlVC5I6m1r4M4xHNpWwhx0A9ijWQ
 generated: true
 ---
 
 {% raw %}
-**Mistake Notebook: PlainRedo** is a free Android app with no ads. Mistake notebook and homework checker: see the score, redo only the mistakes.
+**Homework Scanner: PlainRedo** is a free Android app with no ads. Homework scanner and mistake notebook: see the score, redo only the mistakes.
 {% endraw %}
 
 {% include play-cta.html id="plainredo" content="app-top" %}
@@ -23,7 +23,7 @@ generated: true
 ## What it does
 
 {% raw %}
-PlainRedo is a mistake notebook and homework checker for parents, a homework helper that keeps every question. Snap your child's homework, worksheet or test and see the score, with a tick or a cross on every question. Right and wrong answers are kept by day and subject, and only the mistakes come back to redo after 1, 2, 4, 7, 15 and 30 days.
+PlainRedo is a homework scanner and mistake notebook for parents, a homework checker and helper that keeps every question. Snap your child's homework, worksheet or test and see the score, with a tick or a cross on every question. Right and wrong answers are kept by day and subject, and only the mistakes come back to redo after 1, 2, 4, 7, 15 and 30 days.
 
 It works for every school subject and language: maths, English, Chinese, other languages, science, history and geography. Scan homework and the app keeps an error notebook behind it: spaced repetition app, math practice for kids, revision and test corrections all start from what your child really got wrong.
 

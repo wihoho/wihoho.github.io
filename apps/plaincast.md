@@ -88,4 +88,4 @@ No account, no ads, no analytics. Your files go straight from your phone to your
 
 {% include play-cta.html id="plaincast" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 15, 2026.*
