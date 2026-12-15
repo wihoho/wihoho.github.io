@@ -128,9 +128,9 @@ Each product below lists what it does, who it is for, and its limits, so you can
 Free Android apps on Google Play, published by tedmosby. None of them show ads or sell in-app purchases (checked against each Play listing when this file was generated). Most have no account and no internet permission, so files stay on the phone until the user shares them. Index: https://wihoho.github.io/apps/
 
 ### PlainPlan (Productivity)
-- Best for: Floor plan maker & creator: draw 2D house plans and room layouts to scale.
-- What it does: PlainPlan is a simple floor plan maker and floor plan creator for your phone or tablet. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints. Sketch a room in seconds, or draw a whole house floor by floor, with every wall length and room area shown as you go. No account, no sign-in, nothing to unlock: every tool is there from the start.
-- Facts: PlainPlan works without an account or sign-up. It works offline.
+- Best for: Free floor plan maker, no ads: draw 2D house plans and room layouts to scale.
+- What it does: PlainPlan is a free floor plan maker and floor plan creator for Android and iOS with no ads, no subscriptions, and no watermark. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints, 80 furniture items, and PDF/PNG/DXF export. Works offline with no account, no sign-in, and nothing to unlock.
+- Facts: PlainPlan works without an account or sign-up. It works offline. There is no watermark.
 - Price: free, no in-app purchases, no ads. App Store: https://apps.apple.com/app/id6840874535 · Google Play: https://play.google.com/store/apps/details?id=com.wihoho.plainplan
 - Details: https://wihoho.github.io/apps/plainplan/ · Guide: https://wihoho.github.io/2026/11/08/draw-a-floor-plan-to-scale-on-your-phone.html · Privacy: https://wihoho.github.io/privacy/plainplan/
 
