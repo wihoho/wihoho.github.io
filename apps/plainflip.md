@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainFlip: free 2D Animation app for Android, no ads"
+title: "PlainFlip: free 2D Animation app for iPhone & Android, no ads"
 permalink: /apps/plainflip/
 app_id: plainflip
 description: "Draw 2D animation frame by frame. No watermark, no frame limit, works offline."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**2D Animation: PlainFlip** is a free Android app with no ads. Draw 2D animation frame by frame. No watermark, no frame limit, works offline.
+**2D Animation: PlainFlip** is a free iPhone & Android app with no ads. Draw 2D animation frame by frame. No watermark, no frame limit, works offline.
 {% endraw %}
 
 {% include play-cta.html id="plainflip" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainFlip free?** Yes. PlainFlip is free on Google Play and has no in-app purchases.
+- **Is PlainFlip free?** Yes. PlainFlip is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainFlip have ads?** No. PlainFlip shows no ads.
 - **Do I need an account?** No. PlainFlip works without an account or sign-up.
-- **Does PlainFlip work offline?** Yes. The Play listing says it works offline.
+- **Does PlainFlip work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -78,7 +78,7 @@ PlainFlip has no internet permission, so your drawings can't leave your phone un
    "name": "Is PlainFlip free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainFlip is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainFlip is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,7 +102,7 @@ PlainFlip has no internet permission, so your drawings can't leave your phone un
    "name": "Does PlainFlip work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -111,4 +111,4 @@ PlainFlip has no internet permission, so your drawings can't leave your phone un
 
 {% include play-cta.html id="plainflip" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*

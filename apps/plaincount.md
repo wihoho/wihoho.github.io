@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCount: free Days Left Widget app for Android, no ads"
+title: "PlainCount: free Days Left Widget app for iPhone & Android, no ads"
 permalink: /apps/plaincount/
 app_id: plaincount
 description: "Days left widget: a calm countdown to any event, right on your home screen."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**PlainCount: Days Left Widget** is a free Android app with no ads. Days left widget: a calm countdown to any event, right on your home screen.
+**PlainCount: Days Left Widget** is a free iPhone & Android app with no ads. Days left widget: a calm countdown to any event, right on your home screen.
 {% endraw %}
 
 {% include play-cta.html id="plaincount" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCount free?** Yes. PlainCount is free on Google Play and has no in-app purchases.
+- **Is PlainCount free?** Yes. PlainCount is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCount have ads?** No. PlainCount shows no ads.
 - **Do I need an account?** No. PlainCount works without an account or sign-up.
 
@@ -80,7 +80,7 @@ Everything is included. No subscription, no ads.
    "name": "Is PlainCount free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainCount is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainCount is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -105,4 +105,4 @@ Everything is included. No subscription, no ads.
 
 {% include play-cta.html id="plaincount" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 3, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 3, 2026.*

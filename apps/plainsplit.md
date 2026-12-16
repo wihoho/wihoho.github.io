@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSplit: free Split Video app for Android, no ads"
+title: "PlainSplit: free Split Video app for iPhone & Android, no ads"
 permalink: /apps/plainsplit/
 app_id: plainsplit
 description: "Split a long video into 15, 30 or 60 s parts for stories, saved in order."
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Split Video: PlainSplit** is a free Android app with no ads. Split a long video into 15, 30 or 60 s parts for stories, saved in order.
+**Split Video: PlainSplit** is a free iPhone & Android app with no ads. Split a long video into 15, 30 or 60 s parts for stories, saved in order.
 {% endraw %}
 
 {% include play-cta.html id="plainsplit" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSplit free?** Yes. PlainSplit is free on Google Play and has no in-app purchases.
+- **Is PlainSplit free?** Yes. PlainSplit is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSplit have ads?** No. PlainSplit shows no ads.
 - **Do I need an account?** No. PlainSplit works without an account or sign-up.
-- **Does PlainSplit work offline?** Yes. The Play listing says it works offline.
-- **Does PlainSplit add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainSplit work offline?** Yes. It works offline.
+- **Does PlainSplit add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -78,7 +78,7 @@ PlainSplit is an independent app and is not affiliated with any social network.
    "name": "Is PlainSplit free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSplit is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSplit is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,7 +102,7 @@ PlainSplit is an independent app and is not affiliated with any social network.
    "name": "Does PlainSplit work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -110,7 +110,7 @@ PlainSplit is an independent app and is not affiliated with any social network.
    "name": "Does PlainSplit add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -119,4 +119,4 @@ PlainSplit is an independent app and is not affiliated with any social network.
 
 {% include play-cta.html id="plainsplit" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 2, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 2, 2026.*

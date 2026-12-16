@@ -29,7 +29,7 @@ PlainGrade is a teacher gradebook for your phone: grades, attendance, a seating 
 
 - Assignments with points possible, a date and a category
 - Weighted categories (Homework 30%, Quizzes 30%, Tests 40%, or your own), or plain total points
-- Running averages for every student and the whole class, with letter grades from your own scale
+- Built-in grade calculator for teachers: running averages for every student and the whole class, with letter grades from your own scale
 - Type scores down the list in seconds; leave a box empty when work isn't in yet
 - Excuse a student from an assignment so it doesn't count against them
 - Missing work counted for each student
@@ -43,7 +43,7 @@ PlainGrade is a teacher gradebook for your phone: grades, attendance, a seating 
 
 ### Attendance
 
-- One-tap daily roll: present, absent, late or excused
+- One-tap daily roll call: present, absent, late or excused
 - Mark everyone present, then tap the few who aren't
 - Go back to any day to fix a mark
 - Month summary with each student's attendance rate, exported to CSV
@@ -110,4 +110,4 @@ Made for teachers at every level: elementary, middle and high school, tutors, co
 
 {% include play-cta.html id="plaingrade" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 21, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 16, 2026.*

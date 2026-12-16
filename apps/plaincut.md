@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCut: free MP3 Cutter & Editor app for Android, no ads"
+title: "PlainCut: free MP3 Cutter & Editor app for iPhone & Android, no ads"
 permalink: /apps/plaincut/
 app_id: plaincut
 description: "MP3 cutter, audio editor & ringtone maker: trim, split, merge, mix, video to MP3"
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**MP3 Cutter & Editor: PlainCut** is a free Android app with no ads. MP3 cutter, audio editor & ringtone maker: trim, split, merge, mix, video to MP3.
+**MP3 Cutter & Editor: PlainCut** is a free iPhone & Android app with no ads. MP3 cutter, audio editor & ringtone maker: trim, split, merge, mix, video to MP3.
 {% endraw %}
 
 {% include play-cta.html id="plaincut" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCut free?** Yes. PlainCut is free on Google Play and has no in-app purchases.
+- **Is PlainCut free?** Yes. PlainCut is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCut have ads?** No. PlainCut shows no ads.
 - **Do I need an account?** No. PlainCut works without an account or sign-up.
-- **Does PlainCut work offline?** Yes. The Play listing says it works offline.
-- **Does PlainCut add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainCut work offline?** Yes. It works offline.
+- **Does PlainCut add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -79,7 +79,7 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
    "name": "Is PlainCut free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainCut is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainCut is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -103,7 +103,7 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
    "name": "Does PlainCut work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -111,7 +111,7 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
    "name": "Does PlainCut add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -120,4 +120,4 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
 
 {% include play-cta.html id="plaincut" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*

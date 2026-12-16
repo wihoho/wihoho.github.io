@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPitch: free Pitch Changer app for Android, no ads"
+title: "PlainPitch: free Pitch Changer app for iPhone & Android, no ads"
 permalink: /apps/plainpitch/
 app_id: plainpitch
 description: "Pitch changer for songs and video: change key, adjust speed, loop to practice"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Pitch Changer: PlainPitch** is a free Android app with no ads. Pitch changer for songs and video: change key, adjust speed, loop to practice.
+**Pitch Changer: PlainPitch** is a free iPhone & Android app with no ads. Pitch changer for songs and video: change key, adjust speed, loop to practice.
 {% endraw %}
 
 {% include play-cta.html id="plainpitch" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPitch free?** Yes. PlainPitch is free on Google Play and has no in-app purchases.
+- **Is PlainPitch free?** Yes. PlainPitch is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPitch have ads?** No. PlainPitch shows no ads.
 - **Do I need an account?** No. PlainPitch works without an account or sign-up.
-- **Does PlainPitch work offline?** Yes. The Play listing says it works offline.
+- **Does PlainPitch work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -84,7 +84,7 @@ Use PlainPitch as a key changer for music, a pitch shifter with an A-B looper, o
    "name": "Is PlainPitch free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPitch is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainPitch is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -108,7 +108,7 @@ Use PlainPitch as a key changer for music, a pitch shifter with an A-B looper, o
    "name": "Does PlainPitch work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -117,4 +117,4 @@ Use PlainPitch as a key changer for music, a pitch shifter with an A-B looper, o
 
 {% include play-cta.html id="plainpitch" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 2, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 2, 2026.*

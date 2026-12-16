@@ -44,6 +44,8 @@ Every note saves itself while you type. Close the app, switch away or turn off t
 - Drawing notes: a blank page just for sketches and handwriting
 - Works with Android styluses paired in your phone's settings, including pressure, eraser end and side button
 - Choose PlainNotes as your Notes app on Android 14+ to open a new note from your pen button or lock screen, plus a New note Quick Settings tile. From the lock screen you can only start a new note; your other notes stay locked
+- Pinch to zoom the page for comfortable pen writing
+- Shapes: straight lines, underlines, rectangles, circles and arrows; hold your pen at the end of a stroke to make it straight
 
 ### Cute to-do lists
 
@@ -72,6 +74,7 @@ Every note saves itself while you type. Close the app, switch away or turn off t
 - Add photos from your gallery to a note through the system photo picker
 - Turn a note into a PDF with its paper colour and fonts
 - Share a note as text with any app
+- Import a PDF or picture and write or draw on its pages
 
 ### Backup
 
@@ -120,4 +123,4 @@ Made for students, planners, journal lovers and anyone who wants a notepad that 
 
 {% include play-cta.html id="cutenotes" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 17, 2026.*

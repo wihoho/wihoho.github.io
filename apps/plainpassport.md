@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPassport: free ID Photo Maker app for Android, no ads"
+title: "PlainPassport: free ID Photo Maker app for iPhone & Android, no ads"
 permalink: /apps/plainpassport/
 app_id: plainpassport
 description: "ID, passport & visa photo maker (2x2 in, 35x45 mm) with print sheets. Offline."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**ID Photo Maker: PlainPassport** is a free Android app with no ads. ID, passport & visa photo maker (2x2 in, 35x45 mm) with print sheets. Offline.
+**ID Photo Maker: PlainPassport** is a free iPhone & Android app with no ads. ID, passport & visa photo maker (2x2 in, 35x45 mm) with print sheets. Offline.
 {% endraw %}
 
 {% include play-cta.html id="plainpassport" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPassport free?** Yes. PlainPassport is free on Google Play and has no in-app purchases.
+- **Is PlainPassport free?** Yes. PlainPassport is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPassport have ads?** No. PlainPassport shows no ads.
 - **Do I need an account?** No. PlainPassport works without an account or sign-up.
-- **Does PlainPassport work offline?** Yes. The Play listing says it works offline.
+- **Does PlainPassport work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -78,7 +78,7 @@ PlainPassport is not affiliated with any government. Specs were reviewed in Nove
    "name": "Is PlainPassport free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPassport is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainPassport is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,7 +102,7 @@ PlainPassport is not affiliated with any government. Specs were reviewed in Nove
    "name": "Does PlainPassport work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -111,4 +111,4 @@ PlainPassport is not affiliated with any government. Specs were reviewed in Nove
 
 {% include play-cta.html id="plainpassport" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 3, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 3, 2026.*

@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainShrink: free Video Compressor app for Android, no ads"
+title: "PlainShrink: free Video Compressor app for iPhone & Android, no ads"
 permalink: /apps/plainshrink/
 app_id: plainshrink
 description: "Video compressor to reduce video size. Pick a size, trim, batch, save the sound."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Video Compressor: PlainShrink** is a free Android app with no ads. Video compressor to reduce video size. Pick a size, trim, batch, save the sound.
+**Video Compressor: PlainShrink** is a free iPhone & Android app with no ads. Video compressor to reduce video size. Pick a size, trim, batch, save the sound.
 {% endraw %}
 
 {% include play-cta.html id="plainshrink" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainShrink free?** Yes. PlainShrink is free on Google Play and has no in-app purchases.
+- **Is PlainShrink free?** Yes. PlainShrink is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainShrink have ads?** No. PlainShrink shows no ads.
 - **Do I need an account?** No. PlainShrink works without an account or sign-up.
-- **Does PlainShrink add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainShrink add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -76,7 +76,7 @@ Everything happens on your phone with its own video encoder. Nothing is uploaded
    "name": "Is PlainShrink free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainShrink is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainShrink is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -100,7 +100,7 @@ Everything happens on your phone with its own video encoder. Nothing is uploaded
    "name": "Does PlainShrink add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -109,4 +109,4 @@ Everything happens on your phone with its own video encoder. Nothing is uploaded
 
 {% include play-cta.html id="plainshrink" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 22, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 22, 2026.*

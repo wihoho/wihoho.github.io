@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCutout: free Cut Paste Photos app for Android, no ads"
+title: "PlainCutout: free Cut Paste Photos app for iPhone & Android, no ads"
 permalink: /apps/plaincutout/
 app_id: plaincutout
 description: "Cut paste photos: trace by hand or auto cut out, then paste on any picture."
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Cut Paste Photos: PlainCutout** is a free Android app with no ads. Cut paste photos: trace by hand or auto cut out, then paste on any picture.
+**Cut Paste Photos: PlainCutout** is a free iPhone & Android app with no ads. Cut paste photos: trace by hand or auto cut out, then paste on any picture.
 {% endraw %}
 
 {% include play-cta.html id="plaincutout" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCutout free?** Yes. PlainCutout is free on Google Play and has no in-app purchases.
+- **Is PlainCutout free?** Yes. PlainCutout is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCutout have ads?** No. PlainCutout shows no ads.
 - **Do I need an account?** No. PlainCutout works without an account or sign-up.
-- **Does PlainCutout work offline?** Yes. The Play listing says it works offline.
-- **Does PlainCutout add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainCutout work offline?** Yes. It works offline.
+- **Does PlainCutout add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -83,7 +83,7 @@ PlainCutout has no internet permission and asks for no photo or storage permissi
    "name": "Is PlainCutout free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainCutout is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainCutout is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -107,7 +107,7 @@ PlainCutout has no internet permission and asks for no photo or storage permissi
    "name": "Does PlainCutout work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -115,7 +115,7 @@ PlainCutout has no internet permission and asks for no photo or storage permissi
    "name": "Does PlainCutout add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -124,4 +124,4 @@ PlainCutout has no internet permission and asks for no photo or storage permissi
 
 {% include play-cta.html id="plaincutout" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 28, 2026.*
