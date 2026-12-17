@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainBorder: free JB Traffic app for Android, no ads"
+title: "PlainBorder: free JB Traffic app for iPhone & Android, no ads"
 permalink: /apps/plainborder/
 app_id: plainborder
 description: "JB traffic crossing time at Woodlands & Tuas, live cams and daily curves"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**JB Traffic: PlainBorder** is a free Android app with no ads. JB traffic crossing time at Woodlands & Tuas, live cams and daily curves.
+**JB Traffic: PlainBorder** is a free iPhone & Android app with no ads. JB traffic crossing time at Woodlands & Tuas, live cams and daily curves.
 {% endraw %}
 
 {% include play-cta.html id="plainborder" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainBorder free?** Yes. PlainBorder is free on Google Play and has no in-app purchases.
+- **Is PlainBorder free?** Yes. PlainBorder is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainBorder have ads?** No. PlainBorder shows no ads.
 - **Do I need an account?** No. PlainBorder works without an account or sign-up.
 
@@ -74,7 +74,7 @@ JB traffic at a glance: PlainBorder shows how many minutes the crossing at Woodl
    "name": "Is PlainBorder free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainBorder is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainBorder is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -99,4 +99,4 @@ JB traffic at a glance: PlainBorder shows how many minutes the crossing at Woodl
 
 {% include play-cta.html id="plainborder" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*

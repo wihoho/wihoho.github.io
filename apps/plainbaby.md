@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainBaby: free Baby Tracker app for Android, no ads"
+title: "PlainBaby: free Baby Tracker app for iPhone & Android, no ads"
 permalink: /apps/plainbaby/
 app_id: plainbaby
 description: "Baby tracker for feeds, sleep and diapers. Share with family, no account needed."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Baby Tracker: PlainBaby** is a free Android app with no ads. Baby tracker for feeds, sleep and diapers. Share with family, no account needed.
+**Baby Tracker: PlainBaby** is a free iPhone & Android app with no ads. Baby tracker for feeds, sleep and diapers. Share with family, no account needed.
 {% endraw %}
 
 {% include play-cta.html id="plainbaby" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainBaby free?** Yes. PlainBaby is free on Google Play and has no in-app purchases.
+- **Is PlainBaby free?** Yes. PlainBaby is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainBaby have ads?** No. PlainBaby shows no ads.
 - **Do I need an account?** No. PlainBaby works without an account or sign-up.
 
@@ -82,7 +82,7 @@ Family sharing is optional. When it's on, your encrypted log is stored on the de
    "name": "Is PlainBaby free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainBaby is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainBaby is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -107,4 +107,4 @@ Family sharing is optional. When it's on, your encrypted log is stored on the de
 
 {% include play-cta.html id="plainbaby" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainLease: free Deposit Tracker app for Android, no ads"
+title: "PlainLease: free Deposit Tracker app for iPhone & Android, no ads"
 permalink: /apps/plainlease/
 app_id: plainlease
 description: "Deposit tracker with photo proof, a deposit ledger and a signed PDF statement"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Deposit Tracker: PlainLease** is a free Android app with no ads. Deposit tracker with photo proof, a deposit ledger and a signed PDF statement.
+**Deposit Tracker: PlainLease** is a free iPhone & Android app with no ads. Deposit tracker with photo proof, a deposit ledger and a signed PDF statement.
 {% endraw %}
 
 {% include play-cta.html id="plainlease" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainLease free?** Yes. PlainLease is free on Google Play and has no in-app purchases.
+- **Is PlainLease free?** Yes. PlainLease is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainLease have ads?** No. PlainLease shows no ads.
 - **Do I need an account?** No. PlainLease works without an account or sign-up.
-- **Does PlainLease work offline?** Yes. The Play listing says it works offline.
+- **Does PlainLease work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -92,7 +92,7 @@ Use PlainLease as your apartment checklist, your move in checklist and your move
    "name": "Is PlainLease free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainLease is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainLease is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -116,7 +116,7 @@ Use PlainLease as your apartment checklist, your move in checklist and your move
    "name": "Does PlainLease work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -125,4 +125,4 @@ Use PlainLease as your apartment checklist, your move in checklist and your move
 
 {% include play-cta.html id="plainlease" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

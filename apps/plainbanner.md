@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainBanner: free LED Banner app for Android, no ads"
+title: "PlainBanner: free LED Banner app for iPhone & Android, no ads"
 permalink: /apps/plainbanner/
 app_id: plainbanner
 description: "Turn your phone into an LED banner with big scrolling text. Works offline."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**LED Banner: PlainBanner** is a free Android app with no ads. Turn your phone into an LED banner with big scrolling text. Works offline.
+**LED Banner: PlainBanner** is a free iPhone & Android app with no ads. Turn your phone into an LED banner with big scrolling text. Works offline.
 {% endraw %}
 
 {% include play-cta.html id="plainbanner" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainBanner free?** Yes. PlainBanner is free on Google Play and has no in-app purchases.
+- **Is PlainBanner free?** Yes. PlainBanner is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainBanner have ads?** No. PlainBanner shows no ads.
 - **Do I need an account?** No. PlainBanner works without an account or sign-up.
-- **Does PlainBanner work offline?** Yes. The Play listing says it works offline.
+- **Does PlainBanner work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -78,7 +78,7 @@ Made for concerts, birthday parties, sports games, airport pickups, weddings, sh
    "name": "Is PlainBanner free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainBanner is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainBanner is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,7 +102,7 @@ Made for concerts, birthday parties, sports games, airport pickups, weddings, sh
    "name": "Does PlainBanner work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -111,4 +111,4 @@ Made for concerts, birthday parties, sports games, airport pickups, weddings, sh
 
 {% include play-cta.html id="plainbanner" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 28, 2026.*

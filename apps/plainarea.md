@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainArea: free Acreage Calculator app for Android, no ads"
+title: "PlainArea: free Acreage Calculator app for iPhone & Android, no ads"
 permalink: /apps/plainarea/
 app_id: plainarea
 description: "Acreage calculator: tap corners or walk with GPS to get land area on a map."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Acreage Calculator: PlainArea** is a free Android app with no ads. Acreage calculator: tap corners or walk with GPS to get land area on a map.
+**Acreage Calculator: PlainArea** is a free iPhone & Android app with no ads. Acreage calculator: tap corners or walk with GPS to get land area on a map.
 {% endraw %}
 
 {% include play-cta.html id="plainarea" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainArea free?** Yes. PlainArea is free on Google Play and has no in-app purchases.
+- **Is PlainArea free?** Yes. PlainArea is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainArea have ads?** No. PlainArea shows no ads.
 - **Do I need an account?** No. PlainArea works without an account or sign-up.
 
@@ -86,7 +86,7 @@ Map data © OpenStreetMap contributors. Imagery © Esri, Maxar, Earthstar Geogra
    "name": "Is PlainArea free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainArea is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainArea is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -111,4 +111,4 @@ Map data © OpenStreetMap contributors. Imagery © Esri, Maxar, Earthstar Geogra
 
 {% include play-cta.html id="plainarea" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 14, 2026.*

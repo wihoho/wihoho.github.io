@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainRuler: free Ruler & Protractor app for Android, no ads"
+title: "PlainRuler: free Ruler & Protractor app for iPhone & Android, no ads"
 permalink: /apps/plainruler/
 app_id: plainruler
 description: "Screen ruler in cm, mm and inches, calibrated with any card in ten seconds"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Ruler & Protractor: PlainRuler** is a free Android app with no ads. Screen ruler in cm, mm and inches, calibrated with any card in ten seconds.
+**Ruler & Protractor: PlainRuler** is a free iPhone & Android app with no ads. Screen ruler in cm, mm and inches, calibrated with any card in ten seconds.
 {% endraw %}
 
 {% include play-cta.html id="plainruler" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainRuler free?** Yes. PlainRuler is free on Google Play and has no in-app purchases.
+- **Is PlainRuler free?** Yes. PlainRuler is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainRuler have ads?** No. PlainRuler shows no ads.
 - **Do I need an account?** No. PlainRuler works without an account or sign-up.
-- **Does PlainRuler work offline?** Yes. The Play listing says it works offline.
+- **Does PlainRuler work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -84,7 +84,7 @@ Screens and photos differ: calibrate once for best results. It is made for every
    "name": "Is PlainRuler free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainRuler is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainRuler is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -108,7 +108,7 @@ Screens and photos differ: calibrate once for best results. It is made for every
    "name": "Does PlainRuler work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -117,4 +117,4 @@ Screens and photos differ: calibrate once for best results. It is made for every
 
 {% include play-cta.html id="plainruler" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 28, 2026.*

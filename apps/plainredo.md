@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainRedo: free Homework Scanner app for Android, no ads"
+title: "PlainRedo: free Homework Scanner app for iPhone & Android, no ads"
 permalink: /apps/plainredo/
 app_id: plainredo
 description: "Homework scanner and mistake notebook: see the score, redo only the mistakes"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Homework Scanner: PlainRedo** is a free Android app with no ads. Homework scanner and mistake notebook: see the score, redo only the mistakes.
+**Homework Scanner: PlainRedo** is a free iPhone & Android app with no ads. Homework scanner and mistake notebook: see the score, redo only the mistakes.
 {% endraw %}
 
 {% include play-cta.html id="plainredo" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainRedo free?** Yes. PlainRedo is free on Google Play and has no in-app purchases.
+- **Is PlainRedo free?** Yes. PlainRedo is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainRedo have ads?** No. PlainRedo shows no ads.
 - **Do I need an account?** No. PlainRedo works without an account or sign-up.
 
@@ -82,7 +82,7 @@ The notebook stays on your phone unless you turn on sync between phones; then yo
    "name": "Is PlainRedo free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainRedo is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainRedo is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -107,4 +107,4 @@ The notebook stays on your phone unless you turn on sync between phones; then yo
 
 {% include play-cta.html id="plainredo" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*

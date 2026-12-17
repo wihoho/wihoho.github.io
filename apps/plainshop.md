@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainShop: free Shop Manager app for Android, no ads"
+title: "PlainShop: free Shop Manager app for iPhone & Android, no ads"
 permalink: /apps/plainshop/
 app_id: plainshop
 description: "Shop manager for small shops: track sales, stock and profit, even offline"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Shop Manager: PlainShop** is a free Android app with no ads. Shop manager for small shops: track sales, stock and profit, even offline.
+**Shop Manager: PlainShop** is a free iPhone & Android app with no ads. Shop manager for small shops: track sales, stock and profit, even offline.
 {% endraw %}
 
 {% include play-cta.html id="plainshop" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainShop free?** Yes. PlainShop is free on Google Play and has no in-app purchases.
+- **Is PlainShop free?** Yes. PlainShop is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainShop have ads?** No. PlainShop shows no ads.
 - **Do I need an account?** No. PlainShop works without an account or sign-up.
 
@@ -86,7 +86,7 @@ PlainShop suits grocery and general stores, kiosks, pharmacies, hardware and spa
    "name": "Is PlainShop free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainShop is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainShop is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -111,4 +111,4 @@ PlainShop suits grocery and general stores, kiosks, pharmacies, hardware and spa
 
 {% include play-cta.html id="plainshop" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 23, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 23, 2026.*

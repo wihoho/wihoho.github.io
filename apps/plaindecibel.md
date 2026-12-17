@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainDecibel: free SPL Meter app for Android, no ads"
+title: "PlainDecibel: free SPL Meter app for iPhone & Android, no ads"
 permalink: /apps/plaindecibel/
 app_id: plaindecibel
 description: "SPL meter for live dB(A/C/Z) readings, noise logs and PDF reports"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**SPL Meter: PlainDecibel** is a free Android app with no ads. SPL meter for live dB(A/C/Z) readings, noise logs and PDF reports.
+**SPL Meter: PlainDecibel** is a free iPhone & Android app with no ads. SPL meter for live dB(A/C/Z) readings, noise logs and PDF reports.
 {% endraw %}
 
 {% include play-cta.html id="plaindecibel" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainDecibel free?** Yes. PlainDecibel is free on Google Play and has no in-app purchases.
+- **Is PlainDecibel free?** Yes. PlainDecibel is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainDecibel have ads?** No. PlainDecibel shows no ads.
 - **Do I need an account?** No. PlainDecibel works without an account or sign-up.
-- **Does PlainDecibel work offline?** Yes. The Play listing says it works offline.
+- **Does PlainDecibel work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -80,7 +80,7 @@ Phone microphones are not calibrated instruments, so readings are estimates for 
    "name": "Is PlainDecibel free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainDecibel is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainDecibel is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -104,7 +104,7 @@ Phone microphones are not calibrated instruments, so readings are estimates for 
    "name": "Does PlainDecibel work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -113,4 +113,4 @@ Phone microphones are not calibrated instruments, so readings are estimates for 
 
 {% include play-cta.html id="plaindecibel" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 15, 2026.*

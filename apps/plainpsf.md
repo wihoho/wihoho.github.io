@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPSF: free SG Property PSF app for Android, no ads"
+title: "PlainPSF: free SG Property PSF app for iPhone & Android, no ads"
 permalink: /apps/plainpsf/
 app_id: plainpsf
 description: "SG property PSF near you from URA caveats and HDB resale records. No account."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**SG Property PSF: PlainPSF** is a free Android app with no ads. SG property PSF near you from URA caveats and HDB resale records. No account.
+**SG Property PSF: PlainPSF** is a free iPhone & Android app with no ads. SG property PSF near you from URA caveats and HDB resale records. No account.
 {% endraw %}
 
 {% include play-cta.html id="plainpsf" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPSF free?** Yes. PlainPSF is free on Google Play and has no in-app purchases.
+- **Is PlainPSF free?** Yes. PlainPSF is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPSF have ads?** No. PlainPSF shows no ads.
 - **Do I need an account?** No. PlainPSF works without an account or sign-up.
 
@@ -74,7 +74,7 @@ SG Property PSF by PlainPSF is a simple HDB price checker and condo PSF lookup: 
    "name": "Is PlainPSF free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPSF is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainPSF is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -99,4 +99,4 @@ SG Property PSF by PlainPSF is a simple HDB price checker and condo PSF lookup: 
 
 {% include play-cta.html id="plainpsf" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

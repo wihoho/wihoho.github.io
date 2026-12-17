@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainAddon: free Addon Maker app for Android, no ads"
+title: "PlainAddon: free Addon Maker app for iPhone & Android, no ads"
 permalink: /apps/plainaddon/
 app_id: plainaddon
 description: "Addon maker for Minecraft PE: draw items, blocks, recipes and mobs. No ads."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Addon Maker: PlainAddon** is a free Android app with no ads. Addon maker for Minecraft PE: draw items, blocks, recipes and mobs. No ads.
+**Addon Maker: PlainAddon** is a free iPhone & Android app with no ads. Addon maker for Minecraft PE: draw items, blocks, recipes and mobs. No ads.
 {% endraw %}
 
 {% include play-cta.html id="plainaddon" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainAddon free?** Yes. PlainAddon is free on Google Play and has no in-app purchases.
+- **Is PlainAddon free?** Yes. PlainAddon is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainAddon have ads?** No. PlainAddon shows no ads.
 - **Do I need an account?** No. PlainAddon works without an account or sign-up.
-- **Does PlainAddon work offline?** Yes. The Play listing says it works offline.
+- **Does PlainAddon work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -82,7 +82,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang.
    "name": "Is PlainAddon free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainAddon is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainAddon is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -106,7 +106,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang.
    "name": "Does PlainAddon work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -115,4 +115,4 @@ Not an official Minecraft product. Not approved by or associated with Mojang.
 
 {% include play-cta.html id="plainaddon" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

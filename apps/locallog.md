@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "LocalLog: free Fuel Log & Mileage app for Android, no ads"
+title: "LocalLog: free Fuel Log & Mileage app for iPhone & Android, no ads"
 permalink: /apps/locallog/
 app_id: locallog
 description: "Fuel log book, mileage tracker & car maintenance log with receipts. No account."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Fuel Log & Mileage: LocalLog** is a free Android app with no ads. Fuel log book, mileage tracker & car maintenance log with receipts. No account.
+**Fuel Log & Mileage: LocalLog** is a free iPhone & Android app with no ads. Fuel log book, mileage tracker & car maintenance log with receipts. No account.
 {% endraw %}
 
 {% include play-cta.html id="locallog" content="app-top" %}
 
 ## Quick answers
 
-- **Is LocalLog free?** Yes. LocalLog is free on Google Play and has no in-app purchases.
+- **Is LocalLog free?** Yes. LocalLog is free on the App Store and Google Play and has no in-app purchases.
 - **Does LocalLog have ads?** No. LocalLog shows no ads.
 - **Do I need an account?** No. LocalLog works without an account or sign-up.
-- **Does LocalLog work offline?** Yes. The Play listing says it works offline.
+- **Does LocalLog work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -79,7 +79,7 @@ Use it as a mileage tracker for every car you drive: gas mileage, vehicle expens
    "name": "Is LocalLog free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. LocalLog is free on Google Play and has no in-app purchases."
+    "text": "Yes. LocalLog is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -103,7 +103,7 @@ Use it as a mileage tracker for every car you drive: gas mileage, vehicle expens
    "name": "Does LocalLog work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -112,4 +112,4 @@ Use it as a mileage tracker for every car you drive: gas mileage, vehicle expens
 
 {% include play-cta.html id="locallog" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 15, 2026.*

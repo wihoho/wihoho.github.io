@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPet: free Dog Weight Tracker app for Android, no ads"
+title: "PlainPet: free Dog Weight Tracker app for iPhone & Android, no ads"
 permalink: /apps/plainpet/
 app_id: plainpet
 description: "Dog weight tracker that keeps weigh-ins, vaccines and vet visits in one place"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Dog Weight Tracker: PlainPet** is a free Android app with no ads. Dog weight tracker that keeps weigh-ins, vaccines and vet visits in one place.
+**Dog Weight Tracker: PlainPet** is a free iPhone & Android app with no ads. Dog weight tracker that keeps weigh-ins, vaccines and vet visits in one place.
 {% endraw %}
 
 {% include play-cta.html id="plainpet" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPet free?** Yes. PlainPet is free on Google Play and has no in-app purchases.
+- **Is PlainPet free?** Yes. PlainPet is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPet have ads?** No. PlainPet shows no ads.
 - **Do I need an account?** No. PlainPet works without an account or sign-up.
-- **Does PlainPet work offline?** Yes. The Play listing says it works offline.
+- **Does PlainPet work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -94,7 +94,7 @@ PlainPet is a record-keeping tool for animals. It is not veterinary advice.
    "name": "Is PlainPet free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPet is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainPet is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -118,7 +118,7 @@ PlainPet is a record-keeping tool for animals. It is not veterinary advice.
    "name": "Does PlainPet work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -127,4 +127,4 @@ PlainPet is a record-keeping tool for animals. It is not veterinary advice.
 
 {% include play-cta.html id="plainpet" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 14, 2026.*

@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainHush: free Fan Noise for Baby app for Android, no ads"
+title: "PlainHush: free Fan Noise for Baby app for iPhone & Android, no ads"
 permalink: /apps/plainhush/
 app_id: plainhush
 description: "Fan noise, white noise and lullabies for babies. No ads, no account, no card."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Fan Noise for Baby: PlainHush** is a free Android app with no ads. Fan noise, white noise and lullabies for babies. No ads, no account, no card.
+**Fan Noise for Baby: PlainHush** is a free iPhone & Android app with no ads. Fan noise, white noise and lullabies for babies. No ads, no account, no card.
 {% endraw %}
 
 {% include play-cta.html id="plainhush" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainHush free?** Yes. PlainHush is free on Google Play and has no in-app purchases.
+- **Is PlainHush free?** Yes. PlainHush is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainHush have ads?** No. PlainHush shows no ads.
 - **Do I need an account?** No. PlainHush works without an account or sign-up.
-- **Does PlainHush work offline?** Yes. The Play listing says it works offline.
+- **Does PlainHush work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -88,7 +88,7 @@ No sound works for every baby. PlainHush is not a medical app: please ask your d
    "name": "Is PlainHush free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainHush is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainHush is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -112,7 +112,7 @@ No sound works for every baby. PlainHush is not a medical app: please ask your d
    "name": "Does PlainHush work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -121,4 +121,4 @@ No sound works for every baby. PlainHush is not a medical app: please ask your d
 
 {% include play-cta.html id="plainhush" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

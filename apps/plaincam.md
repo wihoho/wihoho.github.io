@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCam: free Pet Camera app for Android, no ads"
+title: "PlainCam: free Pet Camera app for iPhone & Android, no ads"
 permalink: /apps/plaincam/
 app_id: plaincam
 description: "Pet camera from a spare handset: watch your pet live, with sound, anywhere."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Pet Camera: PlainCam** is a free Android app with no ads. Pet camera from a spare handset: watch your pet live, with sound, anywhere.
+**Pet Camera: PlainCam** is a free iPhone & Android app with no ads. Pet camera from a spare handset: watch your pet live, with sound, anywhere.
 {% endraw %}
 
 {% include play-cta.html id="plaincam" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCam free?** Yes. PlainCam is free on Google Play and has no in-app purchases.
+- **Is PlainCam free?** Yes. PlainCam is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCam have ads?** No. PlainCam shows no ads.
 - **Do I need an account?** No. PlainCam works without an account or sign-up.
 
@@ -83,7 +83,7 @@ Free, with no ads, no account and no in-app purchases.
    "name": "Is PlainCam free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainCam is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainCam is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -108,4 +108,4 @@ Free, with no ads, no account and no in-app purchases.
 
 {% include play-cta.html id="plaincam" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*

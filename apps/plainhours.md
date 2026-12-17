@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainHours: free Overtime Calculator app for Android, no ads"
+title: "PlainHours: free Overtime Calculator app for iPhone & Android, no ads"
 permalink: /apps/plainhours/
 app_id: plainhours
 description: "Overtime calculator and time clock that shows what each shift earns."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**PlainHours Overtime Calculator** is a free Android app with no ads. Overtime calculator and time clock that shows what each shift earns.
+**PlainHours Overtime Calculator** is a free iPhone & Android app with no ads. Overtime calculator and time clock that shows what each shift earns.
 {% endraw %}
 
 {% include play-cta.html id="plainhours" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainHours free?** Yes. PlainHours is free on Google Play and has no in-app purchases.
+- **Is PlainHours free?** Yes. PlainHours is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainHours have ads?** No. PlainHours shows no ads.
 - **Do I need an account?** No. PlainHours works without an account or sign-up.
-- **Does PlainHours work offline?** Yes. The Play listing says it works offline.
+- **Does PlainHours work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -86,7 +86,7 @@ Pay and overtime are estimates worked out from what you enter. They are not payr
    "name": "Is PlainHours free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainHours is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainHours is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -110,7 +110,7 @@ Pay and overtime are estimates worked out from what you enter. They are not payr
    "name": "Does PlainHours work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -119,4 +119,4 @@ Pay and overtime are estimates worked out from what you enter. They are not payr
 
 {% include play-cta.html id="plainhours" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 15, 2026.*

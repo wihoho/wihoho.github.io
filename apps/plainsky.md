@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSky: free Night Sky Star Map app for Android, no ads"
+title: "PlainSky: free Night Sky Star Map app for iPhone & Android, no ads"
 permalink: /apps/plainsky/
 app_id: plainsky
 description: "Night sky star map for stargazing: point your phone to name constellations"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Night Sky Star Map: PlainSky** is a free Android app with no ads. Night sky star map for stargazing: point your phone to name constellations.
+**Night Sky Star Map: PlainSky** is a free iPhone & Android app with no ads. Night sky star map for stargazing: point your phone to name constellations.
 {% endraw %}
 
 {% include play-cta.html id="plainsky" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSky free?** Yes. PlainSky is free on Google Play and has no in-app purchases.
+- **Is PlainSky free?** Yes. PlainSky is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSky have ads?** No. PlainSky shows no ads.
 - **Do I need an account?** No. PlainSky works without an account or sign-up.
-- **Does PlainSky work offline?** Yes. The Play listing says it works offline.
+- **Does PlainSky work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -83,7 +83,7 @@ Positions are computed on the phone and are accurate to a fraction of a degree. 
    "name": "Is PlainSky free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSky is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSky is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -107,7 +107,7 @@ Positions are computed on the phone and are accurate to a fraction of a degree. 
    "name": "Does PlainSky work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -116,4 +116,4 @@ Positions are computed on the phone and are accurate to a fraction of a degree. 
 
 {% include play-cta.html id="plainsky" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 28, 2026.*

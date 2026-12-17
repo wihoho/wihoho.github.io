@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainList: free Shopping List app for Android, no ads"
+title: "PlainList: free Shopping List app for iPhone & Android, no ads"
 permalink: /apps/plainlist/
 app_id: plainlist
 description: "Shopping list with prices: see your running total before you reach the till"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Shopping List: PlainList** is a free Android app with no ads. Shopping list with prices: see your running total before you reach the till.
+**Shopping List: PlainList** is a free iPhone & Android app with no ads. Shopping list with prices: see your running total before you reach the till.
 {% endraw %}
 
 {% include play-cta.html id="plainlist" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainList free?** Yes. PlainList is free on Google Play and has no in-app purchases.
+- **Is PlainList free?** Yes. PlainList is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainList have ads?** No. PlainList shows no ads.
 - **Do I need an account?** No. PlainList works without an account or sign-up.
 
@@ -92,7 +92,7 @@ PlainList is a grocery list app for everyday shopping, a weekly shop, and anyone
    "name": "Is PlainList free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainList is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainList is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -117,4 +117,4 @@ PlainList is a grocery list app for everyday shopping, a weekly shop, and anyone
 
 {% include play-cta.html id="plainlist" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

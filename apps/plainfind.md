@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainFind: free Bluetooth Finder app for Android, no ads"
+title: "PlainFind: free Bluetooth Finder app for iPhone & Android, no ads"
 permalink: /apps/plainfind/
 app_id: plainfind
 description: "Bluetooth finder for lost earbuds, watch or tag, with a hot or cold meter."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Bluetooth Finder: PlainFind** is a free Android app with no ads. Bluetooth finder for lost earbuds, watch or tag, with a hot or cold meter.
+**Bluetooth Finder: PlainFind** is a free iPhone & Android app with no ads. Bluetooth finder for lost earbuds, watch or tag, with a hot or cold meter.
 {% endraw %}
 
 {% include play-cta.html id="plainfind" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainFind free?** Yes. PlainFind is free on Google Play and has no in-app purchases.
+- **Is PlainFind free?** Yes. PlainFind is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainFind have ads?** No. PlainFind shows no ads.
 - **Do I need an account?** No. PlainFind works without an account or sign-up.
-- **Does PlainFind work offline?** Yes. The Play listing says it works offline.
+- **Does PlainFind work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -72,7 +72,7 @@ Need to find my Bluetooth device in a hurry? PlainFind is a Bluetooth device fin
    "name": "Is PlainFind free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainFind is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainFind is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -96,7 +96,7 @@ Need to find my Bluetooth device in a hurry? PlainFind is a Bluetooth device fin
    "name": "Does PlainFind work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -105,4 +105,4 @@ Need to find my Bluetooth device in a hurry? PlainFind is a Bluetooth device fin
 
 {% include play-cta.html id="plainfind" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 29, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 29, 2026.*

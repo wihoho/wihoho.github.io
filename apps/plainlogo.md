@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainLogo: free AI Logo Generator app for Android, no ads"
+title: "PlainLogo: free AI Logo Generator app for iPhone & Android, no ads"
 permalink: /apps/plainlogo/
 app_id: plainlogo
 description: "AI logo generator: type your brand name, get logo concepts, edit, export PNG"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**AI Logo Generator: PlainLogo** is a free Android app with no ads. AI logo generator: type your brand name, get logo concepts, edit, export PNG.
+**AI Logo Generator: PlainLogo** is a free iPhone & Android app with no ads. AI logo generator: type your brand name, get logo concepts, edit, export PNG.
 {% endraw %}
 
 {% include play-cta.html id="plainlogo" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainLogo free?** Yes. PlainLogo is free on Google Play and has no in-app purchases.
+- **Is PlainLogo free?** Yes. PlainLogo is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainLogo have ads?** No. PlainLogo shows no ads.
 - **Do I need an account?** No. PlainLogo works without an account or sign-up.
-- **Does PlainLogo work offline?** Yes. The Play listing says it works offline.
+- **Does PlainLogo work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -87,7 +87,7 @@ Want to create logo ideas for a small business, shop, video channel, band, team 
    "name": "Is PlainLogo free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainLogo is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainLogo is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -111,7 +111,7 @@ Want to create logo ideas for a small business, shop, video channel, band, team 
    "name": "Does PlainLogo work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -120,4 +120,4 @@ Want to create logo ideas for a small business, shop, video channel, band, team 
 
 {% include play-cta.html id="plainlogo" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*

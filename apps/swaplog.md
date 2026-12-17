@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Co parenting app: SwapLog: free app for Android, no ads"
+title: "Co parenting app: SwapLog: free app for iPhone & Android, no ads"
 permalink: /apps/swaplog/
 app_id: swaplog
 description: "Co parenting app for custody schedules, swaps and receipts both parents can see"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Co parenting app: SwapLog** is a free Android app with no ads. Co parenting app for custody schedules, swaps and receipts both parents can see.
+**Co parenting app: SwapLog** is a free iPhone & Android app with no ads. Co parenting app for custody schedules, swaps and receipts both parents can see.
 {% endraw %}
 
 {% include play-cta.html id="swaplog" content="app-top" %}
 
 ## Quick answers
 
-- **Is Co parenting app: SwapLog free?** Yes. Co parenting app: SwapLog is free on Google Play and has no in-app purchases.
+- **Is Co parenting app: SwapLog free?** Yes. Co parenting app: SwapLog is free on the App Store and Google Play and has no in-app purchases.
 - **Does Co parenting app: SwapLog have ads?** No. Co parenting app: SwapLog shows no ads.
 - **Do I need an account?** No. Co parenting app: SwapLog works without an account or sign-up.
 
@@ -85,7 +85,7 @@ SwapLog is a record-keeping tool. It is not legal advice and it does not replace
    "name": "Is Co parenting app: SwapLog free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Co parenting app: SwapLog is free on Google Play and has no in-app purchases."
+    "text": "Yes. Co parenting app: SwapLog is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -110,4 +110,4 @@ SwapLog is a record-keeping tool. It is not legal advice and it does not replace
 
 {% include play-cta.html id="swaplog" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

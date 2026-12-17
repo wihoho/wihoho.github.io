@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSpin: free Rotation Control app for Android, no ads"
+title: "PlainSpin: free Rotation Control app for iPhone & Android, no ads"
 permalink: /apps/plainspin/
 app_id: plainspin
 description: "Rotation control for every app: force landscape, upside down, per-app rules"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Rotation Control: PlainSpin** is a free Android app with no ads. Rotation control for every app: force landscape, upside down, per-app rules.
+**Rotation Control: PlainSpin** is a free iPhone & Android app with no ads. Rotation control for every app: force landscape, upside down, per-app rules.
 {% endraw %}
 
 {% include play-cta.html id="plainspin" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSpin free?** Yes. PlainSpin is free on Google Play and has no in-app purchases.
+- **Is PlainSpin free?** Yes. PlainSpin is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSpin have ads?** No. PlainSpin shows no ads.
 - **Do I need an account?** No. PlainSpin works without an account or sign-up.
-- **Does PlainSpin work offline?** Yes. The Play listing says it works offline.
+- **Does PlainSpin work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -83,7 +83,7 @@ PlainSpin has no internet permission. Your rules and the apps you use never leav
    "name": "Is PlainSpin free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSpin is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSpin is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -107,7 +107,7 @@ PlainSpin has no internet permission. Your rules and the apps you use never leav
    "name": "Does PlainSpin work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -116,4 +116,4 @@ PlainSpin has no internet permission. Your rules and the apps you use never leav
 
 {% include play-cta.html id="plainspin" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 15, 2026.*

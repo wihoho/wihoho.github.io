@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainNotes: free Cute Notes app for Android, no ads"
+title: "PlainNotes: free Cute Notes app for iPhone & Android, no ads"
 permalink: /apps/cutenotes/
 app_id: cutenotes
 description: "Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Cute Notes App: PlainNotes** is a free Android app with no ads. Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock.
+**Cute Notes App: PlainNotes** is a free iPhone & Android app with no ads. Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock.
 {% endraw %}
 
 {% include play-cta.html id="cutenotes" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainNotes free?** Yes. PlainNotes is free on Google Play and has no in-app purchases.
+- **Is PlainNotes free?** Yes. PlainNotes is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainNotes have ads?** No. PlainNotes shows no ads.
 - **Do I need an account?** No. PlainNotes works without an account or sign-up.
 
@@ -98,7 +98,7 @@ Made for students, planners, journal lovers and anyone who wants a notepad that 
    "name": "Is PlainNotes free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainNotes is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainNotes is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -123,4 +123,4 @@ Made for students, planners, journal lovers and anyone who wants a notepad that 
 
 {% include play-cta.html id="cutenotes" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 17, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 17, 2026.*

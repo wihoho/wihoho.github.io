@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainP1: free SG School Guide 2027 app for Android, no ads"
+title: "PlainP1: free SG School Guide 2027 app for iPhone & Android, no ads"
 permalink: /apps/plainp1/
 app_id: plainp1
 description: "School guide for SG P1 registration: ballot odds and past results"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**SG School Guide 2027: PlainP1** is a free Android app with no ads. School guide for SG P1 registration: ballot odds and past results.
+**SG School Guide 2027: PlainP1** is a free iPhone & Android app with no ads. School guide for SG P1 registration: ballot odds and past results.
 {% endraw %}
 
 {% include play-cta.html id="plainp1" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainP1 free?** Yes. PlainP1 is free on Google Play and has no in-app purchases.
+- **Is PlainP1 free?** Yes. PlainP1 is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainP1 have ads?** No. PlainP1 shows no ads.
 - **Do I need an account?** No. PlainP1 works without an account or sign-up.
-- **Does PlainP1 work offline?** Yes. The Play listing says it works offline.
+- **Does PlainP1 work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -91,7 +91,7 @@ The app projects each school's places and applicants for 2027 from past results,
    "name": "Is PlainP1 free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainP1 is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainP1 is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -115,7 +115,7 @@ The app projects each school's places and applicants for 2027 from past results,
    "name": "Does PlainP1 work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -124,4 +124,4 @@ The app projects each school's places and applicants for 2027 from past results,
 
 {% include play-cta.html id="plainp1" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

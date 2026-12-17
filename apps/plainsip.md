@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSip: free Water Reminder app for Android, no ads"
+title: "PlainSip: free Water Reminder app for iPhone & Android, no ads"
 permalink: /apps/plainsip/
 app_id: plainsip
 description: "Water reminder and drink tracker: reminders that keep coming. No account."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Water Reminder: PlainSip** is a free Android app with no ads. Water reminder and drink tracker: reminders that keep coming. No account.
+**Water Reminder: PlainSip** is a free iPhone & Android app with no ads. Water reminder and drink tracker: reminders that keep coming. No account.
 {% endraw %}
 
 {% include play-cta.html id="plainsip" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSip free?** Yes. PlainSip is free on Google Play and has no in-app purchases.
+- **Is PlainSip free?** Yes. PlainSip is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSip have ads?** No. PlainSip shows no ads.
 - **Do I need an account?** No. PlainSip works without an account or sign-up.
 
@@ -77,7 +77,7 @@ PlainSip is a general wellness tool for keeping a drinking habit. It is not medi
    "name": "Is PlainSip free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSip is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSip is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,4 +102,4 @@ PlainSip is a general wellness tool for keeping a drinking habit. It is not medi
 
 {% include play-cta.html id="plainsip" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 28, 2026.*

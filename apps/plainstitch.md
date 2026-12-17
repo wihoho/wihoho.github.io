@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainStitch: free Before and After app for Android, no ads"
+title: "PlainStitch: free Before and After app for iPhone & Android, no ads"
 permalink: /apps/plainstitch/
 app_id: plainstitch
 description: "Before and after photo app: stitch photos side by side, full resolution."
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**PlainStitch: Before and After** is a free Android app with no ads. Before and after photo app: stitch photos side by side, full resolution.
+**PlainStitch: Before and After** is a free iPhone & Android app with no ads. Before and after photo app: stitch photos side by side, full resolution.
 {% endraw %}
 
 {% include play-cta.html id="plainstitch" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainStitch free?** Yes. PlainStitch is free on Google Play and has no in-app purchases.
+- **Is PlainStitch free?** Yes. PlainStitch is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainStitch have ads?** No. PlainStitch shows no ads.
 - **Do I need an account?** No. PlainStitch works without an account or sign-up.
-- **Does PlainStitch work offline?** Yes. The Play listing says it works offline.
-- **Does PlainStitch add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainStitch work offline?** Yes. It works offline.
+- **Does PlainStitch add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -76,7 +76,7 @@ PlainStitch has no internet permission, so your pictures can't leave your phone 
    "name": "Is PlainStitch free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainStitch is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainStitch is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -100,7 +100,7 @@ PlainStitch has no internet permission, so your pictures can't leave your phone 
    "name": "Does PlainStitch work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -108,7 +108,7 @@ PlainStitch has no internet permission, so your pictures can't leave your phone 
    "name": "Does PlainStitch add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -117,4 +117,4 @@ PlainStitch has no internet permission, so your pictures can't leave your phone 
 
 {% include play-cta.html id="plainstitch" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 2, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 2, 2026.*

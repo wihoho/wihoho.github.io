@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainGrade: free Teacher Gradebook app for Android, no ads"
+title: "PlainGrade: free Teacher Gradebook app for iPhone & Android, no ads"
 permalink: /apps/plaingrade/
 app_id: plaingrade
 description: "Teacher gradebook with attendance, seating chart and reports. Unlimited classes."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Teacher Gradebook: PlainGrade** is a free Android app with no ads. Teacher gradebook with attendance, seating chart and reports. Unlimited classes.
+**Teacher Gradebook: PlainGrade** is a free iPhone & Android app with no ads. Teacher gradebook with attendance, seating chart and reports. Unlimited classes.
 {% endraw %}
 
 {% include play-cta.html id="plaingrade" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainGrade free?** Yes. PlainGrade is free on Google Play and has no in-app purchases.
+- **Is PlainGrade free?** Yes. PlainGrade is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainGrade have ads?** No. PlainGrade shows no ads.
 - **Do I need an account?** No. PlainGrade works without an account or sign-up.
 
@@ -85,7 +85,7 @@ Made for teachers at every level: elementary, middle and high school, tutors, co
    "name": "Is PlainGrade free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainGrade is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainGrade is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -110,4 +110,4 @@ Made for teachers at every level: elementary, middle and high school, tutors, co
 
 {% include play-cta.html id="plaingrade" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 16, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 16, 2026.*

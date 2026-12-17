@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainRec: free Screen Recorder app for Android, no ads"
+title: "PlainRec: free Screen Recorder app for iPhone & Android, no ads"
 permalink: /apps/plainrec/
 app_id: plainrec
 description: "Screen recorder with sound: phone audio, mic or both. Saved to your gallery."
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Screen Recorder: PlainRec** is a free Android app with no ads. Screen recorder with sound: phone audio, mic or both. Saved to your gallery.
+**Screen Recorder: PlainRec** is a free iPhone & Android app with no ads. Screen recorder with sound: phone audio, mic or both. Saved to your gallery.
 {% endraw %}
 
 {% include play-cta.html id="plainrec" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainRec free?** Yes. PlainRec is free on Google Play and has no in-app purchases.
+- **Is PlainRec free?** Yes. PlainRec is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainRec have ads?** No. PlainRec shows no ads.
 - **Do I need an account?** No. PlainRec works without an account or sign-up.
-- **Does PlainRec work offline?** Yes. The Play listing says it works offline.
-- **Does PlainRec add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainRec work offline?** Yes. It works offline.
+- **Does PlainRec add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -78,7 +78,7 @@ PlainRec is an independent app.
    "name": "Is PlainRec free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainRec is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainRec is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -102,7 +102,7 @@ PlainRec is an independent app.
    "name": "Does PlainRec work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -110,7 +110,7 @@ PlainRec is an independent app.
    "name": "Does PlainRec add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -119,4 +119,4 @@ PlainRec is an independent app.
 
 {% include play-cta.html id="plainrec" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 29, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 29, 2026.*

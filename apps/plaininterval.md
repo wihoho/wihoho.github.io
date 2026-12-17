@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainInterval: free Tabata Timer app for Android, no ads"
+title: "PlainInterval: free Tabata Timer app for iPhone & Android, no ads"
 permalink: /apps/plaininterval/
 app_id: plaininterval
 description: "Tabata timer for HIIT and circuits that keeps time with the screen off"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Tabata Timer: PlainInterval** is a free Android app with no ads. Tabata timer for HIIT and circuits that keeps time with the screen off.
+**Tabata Timer: PlainInterval** is a free iPhone & Android app with no ads. Tabata timer for HIIT and circuits that keeps time with the screen off.
 {% endraw %}
 
 {% include play-cta.html id="plaininterval" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainInterval free?** Yes. PlainInterval is free on Google Play and has no in-app purchases.
+- **Is PlainInterval free?** Yes. PlainInterval is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainInterval have ads?** No. PlainInterval shows no ads.
 - **Do I need an account?** No. PlainInterval works without an account or sign-up.
-- **Does PlainInterval work offline?** Yes. The Play listing says it works offline.
+- **Does PlainInterval work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -90,7 +90,7 @@ Use PlainInterval as your everyday exercise timer for HIIT, Tabata, EMOM, boxing
    "name": "Is PlainInterval free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainInterval is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainInterval is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -114,7 +114,7 @@ Use PlainInterval as your everyday exercise timer for HIIT, Tabata, EMOM, boxing
    "name": "Does PlainInterval work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -123,4 +123,4 @@ Use PlainInterval as your everyday exercise timer for HIIT, Tabata, EMOM, boxing
 
 {% include play-cta.html id="plaininterval" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

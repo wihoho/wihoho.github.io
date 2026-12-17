@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Starlight: free Kids Rewards Chart app for Android, no ads"
+title: "Starlight: free Kids Rewards Chart app for iPhone & Android, no ads"
 permalink: /apps/starlight/
 app_id: starlight
 description: "Kids rewards chart and chore chart: tasks become quests with gold and wishes"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Kids Rewards Chart: Starlight** is a free Android app with no ads. Kids rewards chart and chore chart: tasks become quests with gold and wishes.
+**Kids Rewards Chart: Starlight** is a free iPhone & Android app with no ads. Kids rewards chart and chore chart: tasks become quests with gold and wishes.
 {% endraw %}
 
 {% include play-cta.html id="starlight" content="app-top" %}
 
 ## Quick answers
 
-- **Is Starlight free?** Yes. Starlight is free on Google Play and has no in-app purchases.
+- **Is Starlight free?** Yes. Starlight is free on the App Store and Google Play and has no in-app purchases.
 - **Does Starlight have ads?** No. Starlight shows no ads.
 - **Do I need an account?** No. Starlight works without an account or sign-up.
 
@@ -86,7 +86,7 @@ It suits families who want motivation for homework and practice, an allowance an
    "name": "Is Starlight free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Starlight is free on Google Play and has no in-app purchases."
+    "text": "Yes. Starlight is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -111,4 +111,4 @@ It suits families who want motivation for homework and practice, an allowance an
 
 {% include play-cta.html id="starlight" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 7, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 7, 2026.*
