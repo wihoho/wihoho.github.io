@@ -3,13 +3,13 @@ layout: app
 title: "PlainPassport: free ID Photo Maker app for iPhone & Android, no ads"
 permalink: /apps/plainpassport/
 app_id: plainpassport
-description: "ID, passport & visa photo maker (2x2 in, 35x45 mm) with print sheets. Offline."
+description: "ID photo maker: passport, visa & OCI photos in any size. Free, offline"
 image: https://play-lh.googleusercontent.com/Awjzat5WORAA5ayKIK6rmZo3eGOPBRtILtvrVolrK7hHqOoLegZBB521iI6bp92r7Jz74yrU7RpYoqinxxV0
 generated: true
 ---
 
 {% raw %}
-**ID Photo Maker: PlainPassport** is a free iPhone & Android app with no ads. ID, passport & visa photo maker (2x2 in, 35x45 mm) with print sheets. Offline.
+**ID Photo Maker: PlainPassport** is a free iPhone & Android app with no ads. ID photo maker: passport, visa & OCI photos in any size. Free, offline.
 {% endraw %}
 
 {% include play-cta.html id="plainpassport" content="app-top" %}
@@ -24,33 +24,35 @@ generated: true
 ## What it does
 
 {% raw %}
-PlainPassport is an ID photo maker, passport photo maker and visa photo maker that turns one photo into a 2x2 photo or 35x45 mm ID photo with a plain background, ready to upload or print. Everything happens on your phone. There's no account, no ads, no subscription and no trial that turns into a weekly charge. Every feature is free to use.
+PlainPassport is a free ID photo maker for passport and visa photos: a UK passport photo, a US visa photo, a China visa photo, an OCI photo, a green card or DV lottery photo and 50+ more sizes. No ads, no account, no subscription, and it works offline.
+
+PlainPassport is not a government app and is not affiliated with any government or passport office. It helps you make a photo that follows published size rules; the office that issues your document decides whether to accept it.
 
 ### How it works
 
-- Take a photo with your camera app, or choose one from your gallery
-- PlainPassport finds your face, levels your eyes and sizes your head to the document's rules
+- Take a picture with your camera app, or choose one from your gallery
+- The passport photo maker finds your face, levels your eyes and sizes your head to the document's rules
 - The background becomes plain white, light grey, blue, red or another backdrop colour
 - Fine-tune it yourself: drag, pinch to zoom, twist or use the slider to rotate, with guides for the head and eye line
-- Save the photo, share it, or print a sheet of copies
+- Save it, share it, or print a sheet of copies
 
-### 70+ documents
+### Documents
 
-Passports, visas and ID cards for the United States, Canada, the UK, the Schengen area, India, China, Japan, South Korea, the Philippines, Australia and many more, plus common sizes such as 2x2 in, 35x45 mm, 3x4 cm and 4x6 cm. Need something else? Add a custom size in mm, inches or pixels.
+- United States: passport, visa, DV lottery and green card, 2x2 in
+- United Kingdom: passport photo for print or for the online application, plus visa
+- India: passport, visa and OCI card
+- China: passport and visa
+- Canada, Japan, South Korea, Australia, Brazil, much of Europe and more
+- Common sizes with no country named: 2x2 in, 35x45 mm, 3x4 cm, 4x6 cm, 5x7 cm and others. Need something else? Add a custom size in mm, inches or pixels.
 
 ### Checks before you save
 
-Plain hints that catch common problems: head too small or too large, eye line, tilt, face turned away, eyes closed, big smile, blur, dark or uneven lighting, glare around the eyes, and shoulders cut off. They are hints, not a guarantee: always check the issuing authority's current requirements.
+Plain hints that catch common problems: head too small or too large, eye line, tilt, face turned away, eyes closed, big smile, blur, dark or uneven lighting, glare around the eyes, and shoulders cut off. They are hints, not a guarantee.
 
-### Ready for online forms
+### Ready for online forms and print
 
-- Exact pixel size at 300 dpi
-- Shrink to a file-size limit such as 240 KB, keeping as much quality as possible
-
-### Ready to print
-
-- Print sheets for 4×6 in, 5×7 in, A4 and Letter photo paper
-- Fits as many copies as possible, with optional cut lines and borders
+- Exact pixel size at 300 dpi, or shrink to a file-size limit such as 240 KB
+- Print sheets for 4×6 in, 5×7 in, A4 and Letter paper, with optional cut lines
 - Save as JPEG or PDF, or print directly
 
 ### Touch-up brush
@@ -59,13 +61,27 @@ Hair edges not quite right? Erase or restore the outline with a brush, then undo
 
 ### No beauty filters
 
-Only brightness and contrast. Passport offices reject retouched photos, so PlainPassport doesn't add AI edits.
+Only brightness and contrast. Passport offices reject retouched pictures, so PlainPassport doesn't add AI edits.
 
 ### Private by design
 
-PlainPassport has no internet permission, so your photo can't leave your phone unless you share it yourself. Face finding and background removal run on the device. No account, no analytics, no tracking.
+PlainPassport has no internet permission, so your picture can't leave your phone unless you share it yourself. Face finding and background removal run on the device. No account, no analytics, no tracking. Every feature is free.
 
-PlainPassport is not affiliated with any government. Specs were reviewed in November 2026; rules change, so check the issuing authority before you submit.
+### Official sources
+
+PlainPassport is not a government app and is not affiliated with any government. Rules change, so check the issuing authority before you submit. Official photo pages:
+
+- United States: https://travel.state.gov/content/travel/en/passports/how-apply/photos.html
+- United Kingdom: https://www.gov.uk/photos-for-passports
+- India (passport): https://www.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf
+- India (OCI): https://www.cgivancouver.gov.in/public_files/assets/pdf/OCI-Photo-Specification.pdf
+- China: https://us.china-embassy.gov.cn/lsfw/zj/hzlxz/201903/t20190309_5098803.htm
+- Canada: https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html
+- Japan: https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html
+- South Korea: https://www.passport.go.kr/home/kor/contents.do?menuPos=32
+- Australia: https://www.passports.gov.au/help/passport-photos
+- Brazil: https://www.gov.br/pf/pt-br/assuntos/passaporte/legislacao/instrucao-normativa-173
+The source for every other document is shown in the app.
 {% endraw %}
 
 <script type="application/ld+json">
@@ -111,4 +127,4 @@ PlainPassport is not affiliated with any government. Specs were reviewed in Nove
 
 {% include play-cta.html id="plainpassport" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 3, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*
