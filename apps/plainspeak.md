@@ -29,10 +29,10 @@ PlainSpeak is an AAC app (augmentative and alternative communication) for anyone
 ### Talk with picture cards
 
 - Over 260 ready words: core words like I, want, more, help, stop, yes and no, plus folders for feelings, food, drinks, people, places, actions, body, clothes, animals, time, questions and chat
-- Tap cards to build a sentence, then press Speak. Each word can be spoken as you tap it
+- A simple sentence builder: tap cards to build a sentence, then press Speak. Each word can be spoken as you tap it
 - Cards are coloured by the kind of word: people, doing, describing, things, social and questions
 - Cards respond on release, so scrolling the board never says a word by accident
-- A starter board for children, and one for teens and adults with work and errands
+- Two starter boards: one for children, for families looking for AAC apps for kids, and one for teens and adults with work and errands
 
 ### Type to talk
 
@@ -111,4 +111,4 @@ PlainSpeak is a communication tool. It is not medical advice and does not replac
 
 {% include play-cta.html id="plainspeak" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Nov 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 16, 2026.*

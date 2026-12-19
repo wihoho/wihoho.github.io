@@ -50,6 +50,7 @@ Video Live Wallpaper Maker turns any video on your phone into a video wallpaper 
 - Double-tap the wallpaper to pause or resume it.
 - Sound is off by default; turn it on if you want it.
 - A calm lock screen: save a still frame of your clip as the lock screen picture.
+- The home screen shows if your wallpaper is playing or paused, and why, with a one-tap fix.
 
 ### Change it back any time
 
@@ -60,7 +61,7 @@ Video Live Wallpaper Maker turns any video on your phone into a video wallpaper 
 
 ### If the wallpaper stops
 
-Some phones stop live wallpapers to save power. Settings has a shortcut to your phone's battery settings.
+Some phones stop live wallpapers to save power. The home screen shows if the wallpaper is playing or paused, and why (battery saver, double-tap, or stopped by your phone), with one tap to fix it. Playback restarts by itself after your phone stops it. Settings has a shortcut to your phone's battery settings, with phone-specific help for Infinix, Tecno, itel and other phones. If a clip is too heavy for your phone, make a lighter copy in one tap.
 
 ### Your own clips, on your phone
 
@@ -125,4 +126,4 @@ Privacy policy: https://wihoho.github.io/privacy/plainloop/
 
 {% include play-cta.html id="plainloop" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 15, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
