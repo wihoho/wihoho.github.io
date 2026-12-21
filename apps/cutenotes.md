@@ -62,6 +62,8 @@ Every note saves itself while you type. Close the app, switch away or turn off t
 ### Reminders
 
 - Set a reminder on any note and get a notification around that time
+- Repeat it every day, every week on the days you choose, every month or every year
+- Repeating to-do lists can untick themselves so each day or week starts fresh
 - Tap the notification to open the note
 
 ### A private diary
@@ -80,6 +82,13 @@ Every note saves itself while you type. Close the app, switch away or turn off t
 
 - Save all your notes, folders and photos in one backup file wherever you choose
 - Restore it later on this phone or a new one
+
+### Home screen widgets
+
+- Put any note or to-do list on your home screen, on its own pretty paper, with your progress count
+- It updates as you write and tick items off
+- A one-tap New note / To-do widget to start writing straight away
+- With the PIN lock on, widgets hide your notes and show a lock instead
 
 ### Your notes stay on your phone
 
@@ -123,4 +132,4 @@ Made for students, planners, journal lovers and anyone who wants a notepad that 
 
 {% include play-cta.html id="cutenotes" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 17, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 21, 2026.*

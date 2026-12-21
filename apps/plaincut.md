@@ -120,4 +120,4 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
 
 {% include play-cta.html id="plaincut" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 21, 2026.*

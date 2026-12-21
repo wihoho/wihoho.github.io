@@ -55,6 +55,13 @@ Every feature of this addon maker for Minecraft is free: no ads between taps, no
 - Peaceful, fights back or hostile; health, speed, attack, drops
 - Pick the spawn egg colours
 
+### Potions
+
+- Drinkable potions: pick a bottle colour or draw your own bottle pixel by pixel
+- Add up to 3 effects like Speed, Night Vision or Regeneration, and set each one's level and duration
+- You get the glass bottle back when you drink a potion in Minecraft
+- Use potions as results or ingredients in your crafting recipes
+
 ### Export and share
 
 - Export one .mcaddon with both behavior pack and resource pack
@@ -115,4 +122,4 @@ Not an official Minecraft product. Not approved by or associated with Mojang.
 
 {% include play-cta.html id="plainaddon" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 21, 2026.*

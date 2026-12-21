@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainTrace: free Trace Drawing app for iPhone & Android, no ads"
+title: "PlainTrace: Trace Drawing app for iPhone & Android, no ads"
 permalink: /apps/plaintrace/
 app_id: plaintrace
 description: "Trace drawing made easy: lock a picture over your camera and copy it on paper"
@@ -9,14 +9,13 @@ generated: true
 ---
 
 {% raw %}
-**Trace Drawing: PlainTrace** is a free iPhone & Android app with no ads. Trace drawing made easy: lock a picture over your camera and copy it on paper.
+**Trace Drawing: PlainTrace** is a iPhone & Android app with no ads. Trace drawing made easy: lock a picture over your camera and copy it on paper.
 {% endraw %}
 
 {% include play-cta.html id="plaintrace" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainTrace free?** Yes. PlainTrace is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainTrace have ads?** No. PlainTrace shows no ads.
 - **Do I need an account?** No. PlainTrace works without an account or sign-up.
 - **Does PlainTrace work offline?** Yes. It works offline.
@@ -92,14 +91,6 @@ PlainTrace is not affiliated with any other drawing app.
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Is PlainTrace free?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. PlainTrace is free on the App Store and Google Play and has no in-app purchases."
-   }
-  },
   {
    "@type": "Question",
    "name": "Does PlainTrace have ads?",
