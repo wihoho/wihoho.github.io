@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPlan: free Floor Plan Maker app for iPhone & Android, no ads"
+title: "PlainPlan: Floor Plan Maker app for iPhone & Android, no ads"
 permalink: /apps/plainplan/
 app_id: plainplan
 description: "Free floor plan maker, no ads: draw 2D house plans and room layouts to scale."
@@ -9,14 +9,13 @@ generated: true
 ---
 
 {% raw %}
-**Floor Plan Maker: PlainPlan** is a free iPhone & Android app with no ads. Free floor plan maker, no ads: draw 2D house plans and room layouts to scale.
+**Floor Plan Maker: PlainPlan** is a iPhone & Android app with no ads. Free floor plan maker, no ads: draw 2D house plans and room layouts to scale.
 {% endraw %}
 
 {% include play-cta.html id="plainplan" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPlan free?** Yes. PlainPlan is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPlan have ads?** No. PlainPlan shows no ads.
 - **Do I need an account?** No. PlainPlan works without an account or sign-up.
 - **Does PlainPlan work offline?** Yes. It works offline.
@@ -25,7 +24,7 @@ generated: true
 ## What it does
 
 {% raw %}
-PlainPlan is a free floor plan maker and floor plan creator for Android with no ads, no subscriptions, and no watermark. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints. Sketch a room in seconds, or draw a whole house floor by floor, with every wall length and room area shown as you go. Works offline with no account, no sign-in, and nothing to unlock: every tool is free from the start.
+PlainPlan is a free 2D floor plan maker and floor plan creator for Android with no ads, no subscriptions, and no watermark. Draw a floor plan or room layout in minutes with accurate room measurement and clean 2D blueprints. Sketch a room in seconds, or draw a whole house floor by floor, with every wall length and room area shown as you go. Works offline with no account and no sign-in: the core 2D editor is completely free forever, with an optional one-time PlainPlan Pro unlock for interactive 3D Dollhouse & Walkthrough view and 3D PNG exports.
 
 ### Your plans are always yours
 
@@ -87,14 +86,6 @@ Use it as a 2D house plan drawing app, a room layout planner, a house planner or
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "Is PlainPlan free?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. PlainPlan is free on the App Store and Google Play and has no in-app purchases."
-   }
-  },
-  {
-   "@type": "Question",
    "name": "Does PlainPlan have ads?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -131,4 +122,4 @@ Use it as a 2D house plan drawing app, a room layout planner, a house planner or
 
 {% include play-cta.html id="plainplan" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 9, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 22, 2026.*

@@ -107,4 +107,4 @@ Event Creator uses AI, so check the details before you save.
 
 {% include play-cta.html id="event-creator" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 2, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 22, 2026.*

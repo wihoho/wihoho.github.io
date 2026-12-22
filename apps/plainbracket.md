@@ -113,4 +113,4 @@ Made for football and futsal, basketball, volleyball, tennis and padel, table te
 
 {% include play-cta.html id="plainbracket" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 22, 2026.*

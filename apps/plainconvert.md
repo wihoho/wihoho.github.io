@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainConvert: free HEIC to JPG app for Android, no ads"
+title: "PlainConvert: free HEIC to JPG app for iPhone & Android, no ads"
 permalink: /apps/plainconvert/
 app_id: plainconvert
 description: "Offline HEIC to JPG converter. Batch convert images to PNG, WebP, TIFF & PDF."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**HEIC to JPG: PlainConvert** is a free Android app with no ads. Offline HEIC to JPG converter. Batch convert images to PNG, WebP, TIFF & PDF.
+**HEIC to JPG: PlainConvert** is a free iPhone & Android app with no ads. Offline HEIC to JPG converter. Batch convert images to PNG, WebP, TIFF & PDF.
 {% endraw %}
 
 {% include play-cta.html id="plainconvert" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainConvert free?** Yes. PlainConvert is free on Google Play and has no in-app purchases.
+- **Is PlainConvert free?** Yes. PlainConvert is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainConvert have ads?** No. PlainConvert shows no ads.
 - **Do I need an account?** No. PlainConvert works without an account or sign-up.
-- **Does PlainConvert work offline?** Yes. The Play listing says it works offline.
+- **Does PlainConvert work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -92,7 +92,7 @@ What PlainConvert doesn't do: camera RAW files, PSD, and turning photos into vec
    "name": "Is PlainConvert free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainConvert is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainConvert is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -116,7 +116,7 @@ What PlainConvert doesn't do: camera RAW files, PSD, and turning photos into vec
    "name": "Does PlainConvert work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -125,4 +125,4 @@ What PlainConvert doesn't do: camera RAW files, PSD, and turning photos into vec
 
 {% include play-cta.html id="plainconvert" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 14, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 14, 2026.*
