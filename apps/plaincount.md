@@ -105,4 +105,4 @@ Everything is included. No subscription, no ads.
 
 {% include play-cta.html id="plaincount" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 3, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 23, 2026.*

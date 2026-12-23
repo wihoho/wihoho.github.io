@@ -122,4 +122,4 @@ Use it as a 2D house plan drawing app, a room layout planner, a house planner or
 
 {% include play-cta.html id="plainplan" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 22, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 23, 2026.*

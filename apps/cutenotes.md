@@ -3,13 +3,13 @@ layout: app
 title: "PlainNotes: free Cute Notes app for iPhone & Android, no ads"
 permalink: /apps/cutenotes/
 app_id: cutenotes
-description: "Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock"
+description: "Cute notes app: free, no ads. Stickers, pen drawing, pretty papers, PIN lock"
 image: https://play-lh.googleusercontent.com/pcsb/AEecphaWKKMZ3w7DIDzR9IUrD_lbXIoNArtnQs5SmAV0MTYsG0VZ9nQunI0eF3DZYmqI7QRqWu6Uifs8Sy2t1Qddm3lG2_ErdmY
 generated: true
 ---
 
 {% raw %}
-**Cute Notes App: PlainNotes** is a free iPhone & Android app with no ads. Cute notes app: stickers, pen drawing, pretty papers, to-do lists and a PIN lock.
+**Cute Notes App: PlainNotes** is a free iPhone & Android app with no ads. Cute notes app: free, no ads. Stickers, pen drawing, pretty papers, PIN lock.
 {% endraw %}
 
 {% include play-cta.html id="cutenotes" content="app-top" %}
