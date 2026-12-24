@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainBlur: free Face blur app for Android, no ads"
+title: "PlainBlur: free Face blur app for iPhone & Android, no ads"
 permalink: /apps/plainblur/
 app_id: plainblur
 description: "Blur every face in a photo and save a clean copy, all offline"
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Face blur: PlainBlur** is a free Android app with no ads. Blur every face in a photo and save a clean copy, all offline.
+**Face blur: PlainBlur** is a free iPhone & Android app with no ads. Blur every face in a photo and save a clean copy, all offline.
 {% endraw %}
 
 {% include play-cta.html id="plainblur" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainBlur free?** Yes. PlainBlur is free on Google Play and has no in-app purchases.
+- **Is PlainBlur free?** Yes. PlainBlur is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainBlur have ads?** No. PlainBlur shows no ads.
 - **Do I need an account?** No. PlainBlur works without an account or sign-up.
-- **Does PlainBlur work offline?** Yes. The Play listing says it works offline.
-- **Does PlainBlur add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainBlur work offline?** Yes. It works offline.
+- **Does PlainBlur add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -89,7 +89,7 @@ Questions or ideas? Write to us from the Settings screen.
    "name": "Is PlainBlur free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainBlur is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainBlur is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -113,7 +113,7 @@ Questions or ideas? Write to us from the Settings screen.
    "name": "Does PlainBlur work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -121,7 +121,7 @@ Questions or ideas? Write to us from the Settings screen.
    "name": "Does PlainBlur add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -130,4 +130,4 @@ Questions or ideas? Write to us from the Settings screen.
 
 {% include play-cta.html id="plainblur" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

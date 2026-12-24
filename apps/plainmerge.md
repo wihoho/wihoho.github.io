@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainMerge: free Merge PDF Files app for Android, no ads"
+title: "PlainMerge: free Merge PDF Files app for iPhone & Android, no ads"
 permalink: /apps/plainmerge/
 app_id: plainmerge
 description: "Merge PDF files in your order: combine PDF, fix pages, compress, no upload"
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Merge PDF Files: PlainMerge** is a free Android app with no ads. Merge PDF files in your order: combine PDF, fix pages, compress, no upload.
+**Merge PDF Files: PlainMerge** is a free iPhone & Android app with no ads. Merge PDF files in your order: combine PDF, fix pages, compress, no upload.
 {% endraw %}
 
 {% include play-cta.html id="plainmerge" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainMerge free?** Yes. PlainMerge is free on Google Play and has no in-app purchases.
+- **Is PlainMerge free?** Yes. PlainMerge is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainMerge have ads?** No. PlainMerge shows no ads.
 - **Do I need an account?** No. PlainMerge works without an account or sign-up.
-- **Does PlainMerge work offline?** Yes. The Play listing says it works offline.
-- **Does PlainMerge add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainMerge work offline?** Yes. It works offline.
+- **Does PlainMerge add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -82,7 +82,7 @@ Good for joining bank statements, payslips and contracts for a visa or rental ap
    "name": "Is PlainMerge free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainMerge is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainMerge is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -106,7 +106,7 @@ Good for joining bank statements, payslips and contracts for a visa or rental ap
    "name": "Does PlainMerge work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -114,7 +114,7 @@ Good for joining bank statements, payslips and contracts for a visa or rental ap
    "name": "Does PlainMerge add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -123,4 +123,4 @@ Good for joining bank statements, payslips and contracts for a visa or rental ap
 
 {% include play-cta.html id="plainmerge" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*

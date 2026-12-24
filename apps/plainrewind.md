@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainRewind: free Reverse Audio app for Android, no ads"
+title: "PlainRewind: free Reverse Audio app for iPhone & Android, no ads"
 permalink: /apps/plainrewind/
 app_id: plainrewind
 description: "Reverse voice, audio & HD video backwards. Slow-mo, loops, no ads or watermark."
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Reverse Audio: PlainRewind** is a free Android app with no ads. Reverse voice, audio & HD video backwards. Slow-mo, loops, no ads or watermark.
+**Reverse Audio: PlainRewind** is a free iPhone & Android app with no ads. Reverse voice, audio & HD video backwards. Slow-mo, loops, no ads or watermark.
 {% endraw %}
 
 {% include play-cta.html id="plainrewind" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainRewind free?** Yes. PlainRewind is free on Google Play and has no in-app purchases.
+- **Is PlainRewind free?** Yes. PlainRewind is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainRewind have ads?** No. PlainRewind shows no ads.
 - **Do I need an account?** No. PlainRewind works without an account or sign-up.
-- **Does PlainRewind work offline?** Yes. The Play listing says it works offline.
-- **Does PlainRewind add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainRewind work offline?** Yes. It works offline.
+- **Does PlainRewind add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -76,7 +76,7 @@ Everything happens on your phone. PlainRewind has no internet access, no ads, no
    "name": "Is PlainRewind free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainRewind is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainRewind is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -100,7 +100,7 @@ Everything happens on your phone. PlainRewind has no internet access, no ads, no
    "name": "Does PlainRewind work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -108,7 +108,7 @@ Everything happens on your phone. PlainRewind has no internet access, no ads, no
    "name": "Does PlainRewind add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -117,4 +117,4 @@ Everything happens on your phone. PlainRewind has no internet access, no ads, no
 
 {% include play-cta.html id="plainrewind" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*

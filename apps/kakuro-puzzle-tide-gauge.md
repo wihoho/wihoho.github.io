@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Kakuro Puzzle: Tide Gauge: free app for Android, no ads"
+title: "Kakuro Puzzle: Tide Gauge: free app for iPhone & Android, no ads"
 permalink: /apps/kakuro-puzzle-tide-gauge/
 app_id: kakuro-puzzle-tide-gauge
 description: "Cozy kakuro puzzle: every sum is a tide tube. Free, offline, no ads, no timers."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Kakuro Puzzle: Tide Gauge** is a free Android app with no ads. Cozy kakuro puzzle: every sum is a tide tube. Free, offline, no ads, no timers.
+**Kakuro Puzzle: Tide Gauge** is a free iPhone & Android app with no ads. Cozy kakuro puzzle: every sum is a tide tube. Free, offline, no ads, no timers.
 {% endraw %}
 
 {% include play-cta.html id="kakuro-puzzle-tide-gauge" content="app-top" %}
 
 ## Quick answers
 
-- **Is Kakuro Puzzle: Tide Gauge free?** Yes. Kakuro Puzzle: Tide Gauge is free on Google Play and has no in-app purchases.
+- **Is Kakuro Puzzle: Tide Gauge free?** Yes. Kakuro Puzzle: Tide Gauge is free on the App Store and Google Play and has no in-app purchases.
 - **Does Kakuro Puzzle: Tide Gauge have ads?** No. Kakuro Puzzle: Tide Gauge shows no ads.
 - **Do I need an account?** No. Kakuro Puzzle: Tide Gauge works without an account or sign-up.
 
@@ -70,7 +70,7 @@ No ads. No timers. No energy, no lives, no purchases. Portrait-locked one-hand p
    "name": "Is Kakuro Puzzle: Tide Gauge free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Kakuro Puzzle: Tide Gauge is free on Google Play and has no in-app purchases."
+    "text": "Yes. Kakuro Puzzle: Tide Gauge is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -95,4 +95,4 @@ No ads. No timers. No energy, no lives, no purchases. Portrait-locked one-hand p
 
 {% include play-cta.html id="kakuro-puzzle-tide-gauge" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*

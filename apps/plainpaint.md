@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainPaint: free Paint Visualizer app for Android, no ads"
+title: "PlainPaint: free Paint Visualizer app for iPhone & Android, no ads"
 permalink: /apps/plainpaint/
 app_id: plainpaint
 description: "Paint visualizer to paint my house or room: tap a wall and try colors on a photo"
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Paint Visualizer: PlainPaint** is a free Android app with no ads. Paint visualizer to paint my house or room: tap a wall and try colors on a photo.
+**Paint Visualizer: PlainPaint** is a free iPhone & Android app with no ads. Paint visualizer to paint my house or room: tap a wall and try colors on a photo.
 {% endraw %}
 
 {% include play-cta.html id="plainpaint" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainPaint free?** Yes. PlainPaint is free on Google Play and has no in-app purchases.
+- **Is PlainPaint free?** Yes. PlainPaint is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainPaint have ads?** No. PlainPaint shows no ads.
 - **Do I need an account?** No. PlainPaint works without an account or sign-up.
-- **Does PlainPaint work offline?** Yes. The Play listing says it works offline.
-- **Does PlainPaint add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainPaint work offline?** Yes. It works offline.
+- **Does PlainPaint add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -84,7 +84,7 @@ Colors on a screen are only a guide. Screens, light and the paint finish all cha
    "name": "Is PlainPaint free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainPaint is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainPaint is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -108,7 +108,7 @@ Colors on a screen are only a guide. Screens, light and the paint finish all cha
    "name": "Does PlainPaint work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -116,7 +116,7 @@ Colors on a screen are only a guide. Screens, light and the paint finish all cha
    "name": "Does PlainPaint add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -125,4 +125,4 @@ Colors on a screen are only a guide. Screens, light and the paint finish all cha
 
 {% include play-cta.html id="plainpaint" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

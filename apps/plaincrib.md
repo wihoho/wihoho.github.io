@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCrib: free Old Phone Camera app for Android, no ads"
+title: "PlainCrib: free Old Phone Camera app for iPhone & Android, no ads"
 permalink: /apps/plaincrib/
 app_id: plaincrib
 description: "Use an old phone camera as a private baby monitor with live video and sound"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Old Phone Camera: PlainCrib** is a free Android app with no ads. Use an old phone camera as a private baby monitor with live video and sound.
+**Old Phone Camera: PlainCrib** is a free iPhone & Android app with no ads. Use an old phone camera as a private baby monitor with live video and sound.
 {% endraw %}
 
 {% include play-cta.html id="plaincrib" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCrib free?** Yes. PlainCrib is free on Google Play and has no in-app purchases.
+- **Is PlainCrib free?** Yes. PlainCrib is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCrib have ads?** No. PlainCrib shows no ads.
 - **Do I need an account?** No. PlainCrib works without an account or sign-up.
 
@@ -90,7 +90,7 @@ https://wihoho.github.io/privacy/plaincrib/
    "name": "Is PlainCrib free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainCrib is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainCrib is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -115,4 +115,4 @@ https://wihoho.github.io/privacy/plaincrib/
 
 {% include play-cta.html id="plaincrib" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

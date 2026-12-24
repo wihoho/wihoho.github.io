@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Tactical RPG: Windhollow Kites: free app for Android, no ads"
+title: "Tactical RPG: Windhollow Kites: free app for iPhone & Android, no ads"
 permalink: /apps/tactical-kites-windhollow/
 app_id: tactical-kites-windhollow
 description: "Free cozy tactical RPG: no ads, no timers. Read the wind, climb high ground."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Tactical RPG: Windhollow Kites** is a free Android app with no ads. Free cozy tactical RPG: no ads, no timers. Read the wind, climb high ground.
+**Tactical RPG: Windhollow Kites** is a free iPhone & Android app with no ads. Free cozy tactical RPG: no ads, no timers. Read the wind, climb high ground.
 {% endraw %}
 
 {% include play-cta.html id="tactical-kites-windhollow" content="app-top" %}
 
 ## Quick answers
 
-- **Is Tactical RPG: Windhollow Kites free?** Yes. Tactical RPG: Windhollow Kites is free on Google Play and has no in-app purchases.
+- **Is Tactical RPG: Windhollow Kites free?** Yes. Tactical RPG: Windhollow Kites is free on the App Store and Google Play and has no in-app purchases.
 - **Does Tactical RPG: Windhollow Kites have ads?** No. Tactical RPG: Windhollow Kites shows no ads.
 
 ## What it does
@@ -48,7 +48,7 @@ Four animal friends fly kites over the hills to cheer up grumpy clouds. Bramble 
    "name": "Is Tactical RPG: Windhollow Kites free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Tactical RPG: Windhollow Kites is free on Google Play and has no in-app purchases."
+    "text": "Yes. Tactical RPG: Windhollow Kites is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -65,4 +65,4 @@ Four animal friends fly kites over the hills to cheer up grumpy clouds. Bramble 
 
 {% include play-cta.html id="tactical-kites-windhollow" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*

@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Dewglass: Terrarium Games: free app for Android, no ads"
+title: "Dewglass: Terrarium Games: free app for iPhone & Android, no ads"
 permalink: /apps/terrarium-dewglass-garden/
 app_id: terrarium-dewglass-garden
 description: "Crash-free terrarium games: autosaves every move. No ads, no timers."
@@ -9,16 +9,16 @@ generated: true
 ---
 
 {% raw %}
-**Dewglass: Terrarium Games** is a free Android app with no ads. Crash-free terrarium games: autosaves every move. No ads, no timers.
+**Dewglass: Terrarium Games** is a free iPhone & Android app with no ads. Crash-free terrarium games: autosaves every move. No ads, no timers.
 {% endraw %}
 
 {% include play-cta.html id="terrarium-dewglass-garden" content="app-top" %}
 
 ## Quick answers
 
-- **Is Dewglass: Terrarium Games free?** Yes. Dewglass: Terrarium Games is free on Google Play and has no in-app purchases.
+- **Is Dewglass: Terrarium Games free?** Yes. Dewglass: Terrarium Games is free on the App Store and Google Play and has no in-app purchases.
 - **Does Dewglass: Terrarium Games have ads?** No. Dewglass: Terrarium Games shows no ads.
-- **Does Dewglass: Terrarium Games work offline?** Yes. The Play listing says it works offline.
+- **Does Dewglass: Terrarium Games work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -66,7 +66,7 @@ Available in English, Japanese, Korean, Chinese, German and Spanish.
    "name": "Is Dewglass: Terrarium Games free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Dewglass: Terrarium Games is free on Google Play and has no in-app purchases."
+    "text": "Yes. Dewglass: Terrarium Games is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -82,7 +82,7 @@ Available in English, Japanese, Korean, Chinese, German and Spanish.
    "name": "Does Dewglass: Terrarium Games work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -91,4 +91,4 @@ Available in English, Japanese, Korean, Chinese, German and Spanish.
 
 {% include play-cta.html id="terrarium-dewglass-garden" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*

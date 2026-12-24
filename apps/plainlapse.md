@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainLapse: free Timelapse Camera app for Android, no ads"
+title: "PlainLapse: free Timelapse Camera app for iPhone & Android, no ads"
 permalink: /apps/plainlapse/
 app_id: plainlapse
 description: "Manual intervalometer & timelapse camera. MP4 video, star trails, no ads."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Timelapse Camera: PlainLapse** is a free Android app with no ads. Manual intervalometer & timelapse camera. MP4 video, star trails, no ads.
+**Timelapse Camera: PlainLapse** is a free iPhone & Android app with no ads. Manual intervalometer & timelapse camera. MP4 video, star trails, no ads.
 {% endraw %}
 
 {% include play-cta.html id="plainlapse" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainLapse free?** Yes. PlainLapse is free on Google Play and has no in-app purchases.
+- **Is PlainLapse free?** Yes. PlainLapse is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainLapse have ads?** No. PlainLapse shows no ads.
 - **Do I need an account?** No. PlainLapse works without an account or sign-up.
-- **Does PlainLapse add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainLapse add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -82,7 +82,7 @@ Your photos and videos stay on your phone. PlainLapse has no ads, no tracking an
    "name": "Is PlainLapse free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainLapse is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainLapse is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -106,7 +106,7 @@ Your photos and videos stay on your phone. PlainLapse has no ads, no tracking an
    "name": "Does PlainLapse add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -115,4 +115,4 @@ Your photos and videos stay on your phone. PlainLapse has no ads, no tracking an
 
 {% include play-cta.html id="plainlapse" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*

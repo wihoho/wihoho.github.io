@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Auto Battler RPG: Stitchlings: free app for Android, no ads"
+title: "Auto Battler RPG: Stitchlings: free app for iPhone & Android, no ads"
 permalink: /apps/auto-battler-rpg-stitchling-squad/
 app_id: auto-battler-rpg-stitchling-squad
 description: "Free auto battler RPG: no ads, no gems, no timers. Draft plushies, stitch seams."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Auto Battler RPG: Stitchlings** is a free Android app with no ads. Free auto battler RPG: no ads, no gems, no timers. Draft plushies, stitch seams.
+**Auto Battler RPG: Stitchlings** is a free iPhone & Android app with no ads. Free auto battler RPG: no ads, no gems, no timers. Draft plushies, stitch seams.
 {% endraw %}
 
 {% include play-cta.html id="auto-battler-rpg-stitchling-squad" content="app-top" %}
 
 ## Quick answers
 
-- **Is Auto Battler RPG: Stitchlings free?** Yes. Auto Battler RPG: Stitchlings is free on Google Play and has no in-app purchases.
+- **Is Auto Battler RPG: Stitchlings free?** Yes. Auto Battler RPG: Stitchlings is free on the App Store and Google Play and has no in-app purchases.
 - **Does Auto Battler RPG: Stitchlings have ads?** No. Auto Battler RPG: Stitchlings shows no ads.
 
 ## What it does
@@ -46,7 +46,7 @@ Draft plushies from the shop and drag them onto your quilt. Same-color neighbors
    "name": "Is Auto Battler RPG: Stitchlings free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Auto Battler RPG: Stitchlings is free on Google Play and has no in-app purchases."
+    "text": "Yes. Auto Battler RPG: Stitchlings is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -63,4 +63,4 @@ Draft plushies from the shop and drag them onto your quilt. Same-color neighbors
 
 {% include play-cta.html id="auto-battler-rpg-stitchling-squad" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*

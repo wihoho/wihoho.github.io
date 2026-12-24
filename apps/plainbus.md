@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainBus: free SG Bus Timing app for Android, no ads"
+title: "PlainBus: free SG Bus Timing app for iPhone & Android, no ads"
 permalink: /apps/plainbus/
 app_id: plainbus
 description: "SG bus timing with a live bus map, MRT map and offline EZ-Link reader"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**SG Bus Timing: PlainBus** is a free Android app with no ads. SG bus timing with a live bus map, MRT map and offline EZ-Link reader.
+**SG Bus Timing: PlainBus** is a free iPhone & Android app with no ads. SG bus timing with a live bus map, MRT map and offline EZ-Link reader.
 {% endraw %}
 
 {% include play-cta.html id="plainbus" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainBus free?** Yes. PlainBus is free on Google Play and has no in-app purchases.
+- **Is PlainBus free?** Yes. PlainBus is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainBus have ads?** No. PlainBus shows no ads.
 - **Do I need an account?** No. PlainBus works without an account or sign-up.
 
@@ -80,7 +80,7 @@ PlainBus gives you fast, ad-free SG bus timing for your daily Singapore commute 
    "name": "Is PlainBus free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainBus is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainBus is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -105,4 +105,4 @@ PlainBus gives you fast, ad-free SG bus timing for your daily Singapore commute 
 
 {% include play-cta.html id="plainbus" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

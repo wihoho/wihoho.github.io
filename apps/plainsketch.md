@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSketch: free Pencil Sketch app for Android, no ads"
+title: "PlainSketch: free Pencil Sketch app for iPhone & Android, no ads"
 permalink: /apps/plainsketch/
 app_id: plainsketch
 description: "Pencil sketch from any photo: 7 drawing styles, live sliders, works offline"
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Pencil Sketch: PlainSketch** is a free Android app with no ads. Pencil sketch from any photo: 7 drawing styles, live sliders, works offline.
+**Pencil Sketch: PlainSketch** is a free iPhone & Android app with no ads. Pencil sketch from any photo: 7 drawing styles, live sliders, works offline.
 {% endraw %}
 
 {% include play-cta.html id="plainsketch" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSketch free?** Yes. PlainSketch is free on Google Play and has no in-app purchases.
+- **Is PlainSketch free?** Yes. PlainSketch is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSketch have ads?** No. PlainSketch shows no ads.
 - **Do I need an account?** No. PlainSketch works without an account or sign-up.
-- **Does PlainSketch work offline?** Yes. The Play listing says it works offline.
-- **Does PlainSketch add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainSketch work offline?** Yes. It works offline.
+- **Does PlainSketch add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -68,7 +68,7 @@ A simple sketch maker for portraits, pets, buildings, travel photos and gifts: m
    "name": "Is PlainSketch free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSketch is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSketch is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -92,7 +92,7 @@ A simple sketch maker for portraits, pets, buildings, travel photos and gifts: m
    "name": "Does PlainSketch work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -100,7 +100,7 @@ A simple sketch maker for portraits, pets, buildings, travel photos and gifts: m
    "name": "Does PlainSketch add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -109,4 +109,4 @@ A simple sketch maker for portraits, pets, buildings, travel photos and gifts: m
 
 {% include play-cta.html id="plainsketch" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 24, 2026.*

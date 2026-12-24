@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainChord: free Chord Finder app for Android, no ads"
+title: "PlainChord: free Chord Finder app for iPhone & Android, no ads"
 permalink: /apps/plainchord/
 app_id: plainchord
 description: "Chord finder: tap piano keys to name a chord, then hear it in a progression"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Chord Finder: PlainChord** is a free Android app with no ads. Chord finder: tap piano keys to name a chord, then hear it in a progression.
+**Chord Finder: PlainChord** is a free iPhone & Android app with no ads. Chord finder: tap piano keys to name a chord, then hear it in a progression.
 {% endraw %}
 
 {% include play-cta.html id="plainchord" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainChord free?** Yes. PlainChord is free on Google Play and has no in-app purchases.
+- **Is PlainChord free?** Yes. PlainChord is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainChord have ads?** No. PlainChord shows no ads.
 - **Do I need an account?** No. PlainChord works without an account or sign-up.
-- **Does PlainChord work offline?** Yes. The Play listing says it works offline.
+- **Does PlainChord work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -83,7 +83,7 @@ Dark mode, large fonts and both screen orientations are supported.
    "name": "Is PlainChord free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainChord is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainChord is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -107,7 +107,7 @@ Dark mode, large fonts and both screen orientations are supported.
    "name": "Does PlainChord work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -116,4 +116,4 @@ Dark mode, large fonts and both screen orientations are supported.
 
 {% include play-cta.html id="plainchord" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*

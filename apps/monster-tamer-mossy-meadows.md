@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Monster Tamer: Mossy Meadows: free app for Android, no ads"
+title: "Monster Tamer: Mossy Meadows: free app for iPhone & Android, no ads"
 permalink: /apps/monster-tamer-mossy-meadows/
 app_id: monster-tamer-mossy-meadows
 description: "Cozy monster tamer RPG. Plays offline and autosaves. No ads, no timers."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Monster Tamer: Mossy Meadows** is a free Android app with no ads. Cozy monster tamer RPG. Plays offline and autosaves. No ads, no timers.
+**Monster Tamer: Mossy Meadows** is a free iPhone & Android app with no ads. Cozy monster tamer RPG. Plays offline and autosaves. No ads, no timers.
 {% endraw %}
 
 {% include play-cta.html id="monster-tamer-mossy-meadows" content="app-top" %}
 
 ## Quick answers
 
-- **Is Monster Tamer: Mossy Meadows free?** Yes. Monster Tamer: Mossy Meadows is free on Google Play and has no in-app purchases.
+- **Is Monster Tamer: Mossy Meadows free?** Yes. Monster Tamer: Mossy Meadows is free on the App Store and Google Play and has no in-app purchases.
 - **Does Monster Tamer: Mossy Meadows have ads?** No. Monster Tamer: Mossy Meadows shows no ads.
 
 ## What it does
@@ -47,7 +47,7 @@ Crash-free and 100% free. No ads. No timers. No paywall. Just you, a mossy meado
    "name": "Is Monster Tamer: Mossy Meadows free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Monster Tamer: Mossy Meadows is free on Google Play and has no in-app purchases."
+    "text": "Yes. Monster Tamer: Mossy Meadows is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -64,4 +64,4 @@ Crash-free and 100% free. No ads. No timers. No paywall. Just you, a mossy meado
 
 {% include play-cta.html id="monster-tamer-mossy-meadows" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*

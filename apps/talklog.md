@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "TalkLog: free Voice Recorder app for Android, no ads"
+title: "TalkLog: free Voice Recorder app for iPhone & Android, no ads"
 permalink: /apps/talklog/
 app_id: talklog
 description: "Voice recorder with no time limit, speaker-labelled transcripts and summaries"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Voice Recorder: TalkLog** is a free Android app with no ads. Voice recorder with no time limit, speaker-labelled transcripts and summaries.
+**Voice Recorder: TalkLog** is a free iPhone & Android app with no ads. Voice recorder with no time limit, speaker-labelled transcripts and summaries.
 {% endraw %}
 
 {% include play-cta.html id="talklog" content="app-top" %}
 
 ## Quick answers
 
-- **Is TalkLog free?** Yes. TalkLog is free on Google Play and has no in-app purchases.
+- **Is TalkLog free?** Yes. TalkLog is free on the App Store and Google Play and has no in-app purchases.
 - **Does TalkLog have ads?** No. TalkLog shows no ads.
 - **Do I need an account?** No. TalkLog works without an account or sign-up.
 
@@ -78,7 +78,7 @@ Please ask people before you record them. TalkLog does not record phone calls.
    "name": "Is TalkLog free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. TalkLog is free on Google Play and has no in-app purchases."
+    "text": "Yes. TalkLog is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -103,4 +103,4 @@ Please ask people before you record them. TalkLog does not record phone calls.
 
 {% include play-cta.html id="talklog" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

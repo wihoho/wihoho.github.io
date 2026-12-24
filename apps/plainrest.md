@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainRest: free Snore Recorder app for Android, no ads"
+title: "PlainRest: free Snore Recorder app for iPhone & Android, no ads"
 permalink: /apps/plainrest/
 app_id: plainrest
 description: "Snore recorder that keeps only the noisy moments, so you hear them by morning"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Snore Recorder: PlainRest** is a free Android app with no ads. Snore recorder that keeps only the noisy moments, so you hear them by morning.
+**Snore Recorder: PlainRest** is a free iPhone & Android app with no ads. Snore recorder that keeps only the noisy moments, so you hear them by morning.
 {% endraw %}
 
 {% include play-cta.html id="plainrest" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainRest free?** Yes. PlainRest is free on Google Play and has no in-app purchases.
+- **Is PlainRest free?** Yes. PlainRest is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainRest have ads?** No. PlainRest shows no ads.
 - **Do I need an account?** No. PlainRest works without an account or sign-up.
 
@@ -71,7 +71,7 @@ PlainRest is a snoring app for curiosity and fun, not a medical device. It does 
    "name": "Is PlainRest free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainRest is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainRest is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -96,4 +96,4 @@ PlainRest is a snoring app for curiosity and fun, not a medical device. It does 
 
 {% include play-cta.html id="plainrest" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*

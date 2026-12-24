@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainVault: free Calculator Vault app for Android, no ads"
+title: "PlainVault: free Calculator Vault app for iPhone & Android, no ads"
 permalink: /apps/plainvault/
 app_id: plainvault
 description: "Calculator vault and calculator lock to hide photos, videos, files and notes."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Calculator Vault: PlainVault** is a free Android app with no ads. Calculator vault and calculator lock to hide photos, videos, files and notes.
+**Calculator Vault: PlainVault** is a free iPhone & Android app with no ads. Calculator vault and calculator lock to hide photos, videos, files and notes.
 {% endraw %}
 
 {% include play-cta.html id="plainvault" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainVault free?** Yes. PlainVault is free on Google Play and has no in-app purchases.
+- **Is PlainVault free?** Yes. PlainVault is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainVault have ads?** No. PlainVault shows no ads.
 - **Do I need an account?** No. PlainVault works without an account or sign-up.
-- **Does PlainVault work offline?** Yes. The Play listing says it works offline.
+- **Does PlainVault work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -76,7 +76,7 @@ Use it to hide photos and hide videos, as a hide photos app, a photo vault, a pr
    "name": "Is PlainVault free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainVault is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainVault is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -100,7 +100,7 @@ Use it to hide photos and hide videos, as a hide photos app, a photo vault, a pr
    "name": "Does PlainVault work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -109,4 +109,4 @@ Use it to hide photos and hide videos, as a hide photos app, a photo vault, a pr
 
 {% include play-cta.html id="plainvault" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 28, 2026.*

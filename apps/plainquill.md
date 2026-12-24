@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Quill: free Voice Typing Keyboard app for Android, no ads"
+title: "Quill: free Voice Typing Keyboard app for iPhone & Android, no ads"
 permalink: /apps/plainquill/
 app_id: plainquill
 description: "Voice typing keyboard that turns speech into clean text, right on your phone"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Voice Typing Keyboard: Quill** is a free Android app with no ads. Voice typing keyboard that turns speech into clean text, right on your phone.
+**Voice Typing Keyboard: Quill** is a free iPhone & Android app with no ads. Voice typing keyboard that turns speech into clean text, right on your phone.
 {% endraw %}
 
 {% include play-cta.html id="plainquill" content="app-top" %}
 
 ## Quick answers
 
-- **Is Quill free?** Yes. Quill is free on Google Play and has no in-app purchases.
+- **Is Quill free?** Yes. Quill is free on the App Store and Google Play and has no in-app purchases.
 - **Does Quill have ads?** No. Quill shows no ads.
 - **Do I need an account?** No. Quill works without an account or sign-up.
-- **Does Quill work offline?** Yes. The Play listing says it works offline.
+- **Does Quill work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -84,7 +84,7 @@ Voice typing is faster than thumbs. Install Quill, switch the keyboard on, and j
    "name": "Is Quill free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Quill is free on Google Play and has no in-app purchases."
+    "text": "Yes. Quill is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -108,7 +108,7 @@ Voice typing is faster than thumbs. Install Quill, switch the keyboard on, and j
    "name": "Does Quill work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -117,4 +117,4 @@ Voice typing is faster than thumbs. Install Quill, switch the keyboard on, and j
 
 {% include play-cta.html id="plainquill" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 6, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 6, 2026.*

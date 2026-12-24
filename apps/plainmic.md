@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainMic: free Mic to Speaker app for Android, no ads"
+title: "PlainMic: free Mic to Speaker app for iPhone & Android, no ads"
 permalink: /apps/plainmic/
 app_id: plainmic
 description: "Send your mic to speaker live and hear TV, talks and quiet voices louder"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Mic to Speaker: PlainMic** is a free Android app with no ads. Send your mic to speaker live and hear TV, talks and quiet voices louder.
+**Mic to Speaker: PlainMic** is a free iPhone & Android app with no ads. Send your mic to speaker live and hear TV, talks and quiet voices louder.
 {% endraw %}
 
 {% include play-cta.html id="plainmic" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainMic free?** Yes. PlainMic is free on Google Play and has no in-app purchases.
+- **Is PlainMic free?** Yes. PlainMic is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainMic have ads?** No. PlainMic shows no ads.
 - **Do I need an account?** No. PlainMic works without an account or sign-up.
-- **Does PlainMic work offline?** Yes. The Play listing says it works offline.
+- **Does PlainMic work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -65,7 +65,7 @@ PlainMic is a personal sound amplifier for everyday listening, handy as a simple
    "name": "Is PlainMic free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainMic is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainMic is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -89,7 +89,7 @@ PlainMic is a personal sound amplifier for everyday listening, handy as a simple
    "name": "Does PlainMic work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -98,4 +98,4 @@ PlainMic is a personal sound amplifier for everyday listening, handy as a simple
 
 {% include play-cta.html id="plainmic" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*

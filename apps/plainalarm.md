@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainAlarm: free Alarm Clock app for Android, no ads"
+title: "PlainAlarm: free Alarm Clock app for iPhone & Android, no ads"
 permalink: /apps/plainalarm/
 app_id: plainalarm
 description: "Alarm clock with math, shake or barcode wake-up tasks, plus timer & stopwatch."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Alarm Clock: PlainAlarm** is a free Android app with no ads. Alarm clock with math, shake or barcode wake-up tasks, plus timer & stopwatch.
+**Alarm Clock: PlainAlarm** is a free iPhone & Android app with no ads. Alarm clock with math, shake or barcode wake-up tasks, plus timer & stopwatch.
 {% endraw %}
 
 {% include play-cta.html id="plainalarm" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainAlarm free?** Yes. PlainAlarm is free on Google Play and has no in-app purchases.
+- **Is PlainAlarm free?** Yes. PlainAlarm is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainAlarm have ads?** No. PlainAlarm shows no ads.
 - **Do I need an account?** No. PlainAlarm works without an account or sign-up.
-- **Does PlainAlarm work offline?** Yes. The Play listing says it works offline.
+- **Does PlainAlarm work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -90,7 +90,7 @@ PlainAlarm is a simple, private app: a loud alarm clock for heavy sleepers, plus
    "name": "Is PlainAlarm free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainAlarm is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainAlarm is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -114,7 +114,7 @@ PlainAlarm is a simple, private app: a loud alarm clock for heavy sleepers, plus
    "name": "Does PlainAlarm work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -123,4 +123,4 @@ PlainAlarm is a simple, private app: a loud alarm clock for heavy sleepers, plus
 
 {% include play-cta.html id="plainalarm" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Nov 29, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Nov 29, 2026.*

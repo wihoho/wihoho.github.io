@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainHue: free Eyedropper & Palette app for Android, no ads"
+title: "PlainHue: free Eyedropper & Palette app for iPhone & Android, no ads"
 permalink: /apps/plainhue/
 app_id: plainhue
 description: "Eyedropper for photos and camera: get a color palette with HEX codes."
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Eyedropper & Palette: PlainHue** is a free Android app with no ads. Eyedropper for photos and camera: get a color palette with HEX codes.
+**Eyedropper & Palette: PlainHue** is a free iPhone & Android app with no ads. Eyedropper for photos and camera: get a color palette with HEX codes.
 {% endraw %}
 
 {% include play-cta.html id="plainhue" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainHue free?** Yes. PlainHue is free on Google Play and has no in-app purchases.
+- **Is PlainHue free?** Yes. PlainHue is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainHue have ads?** No. PlainHue shows no ads.
 - **Do I need an account?** No. PlainHue works without an account or sign-up.
-- **Does PlainHue work offline?** Yes. The Play listing says it works offline.
+- **Does PlainHue work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -91,7 +91,7 @@ Colors on a screen are a guide. Screens, light and printing all change how a col
    "name": "Is PlainHue free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainHue is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainHue is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -115,7 +115,7 @@ Colors on a screen are a guide. Screens, light and printing all change how a col
    "name": "Does PlainHue work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -124,4 +124,4 @@ Colors on a screen are a guide. Screens, light and printing all change how a col
 
 {% include play-cta.html id="plainhue" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

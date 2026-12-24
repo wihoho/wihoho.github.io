@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainWhistle: free Dog Whistle app for Android, no ads"
+title: "PlainWhistle: free Dog Whistle app for iPhone & Android, no ads"
 permalink: /apps/plainwhistle/
 app_id: plainwhistle
 description: "Dog whistle tones at the frequency you pick, plus a clicker and hearing check"
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Dog Whistle: PlainWhistle** is a free Android app with no ads. Dog whistle tones at the frequency you pick, plus a clicker and hearing check.
+**Dog Whistle: PlainWhistle** is a free iPhone & Android app with no ads. Dog whistle tones at the frequency you pick, plus a clicker and hearing check.
 {% endraw %}
 
 {% include play-cta.html id="plainwhistle" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainWhistle free?** Yes. PlainWhistle is free on Google Play and has no in-app purchases.
+- **Is PlainWhistle free?** Yes. PlainWhistle is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainWhistle have ads?** No. PlainWhistle shows no ads.
 - **Do I need an account?** No. PlainWhistle works without an account or sign-up.
 
@@ -74,7 +74,7 @@ Sound stops at once when you press Home, lock the screen, open recents, get a ca
    "name": "Is PlainWhistle free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainWhistle is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainWhistle is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -99,4 +99,4 @@ Sound stops at once when you press Home, lock the screen, open recents, get a ca
 
 {% include play-cta.html id="plainwhistle" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*

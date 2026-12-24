@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSign: free Signature Maker app for Android, no ads"
+title: "PlainSign: free Signature Maker app for iPhone & Android, no ads"
 permalink: /apps/plainsign/
 app_id: plainsign
 description: "Signature maker: draw yours once, then put it on any PDF or photo"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Signature Maker: PlainSign** is a free Android app with no ads. Signature maker: draw yours once, then put it on any PDF or photo.
+**Signature Maker: PlainSign** is a free iPhone & Android app with no ads. Signature maker: draw yours once, then put it on any PDF or photo.
 {% endraw %}
 
 {% include play-cta.html id="plainsign" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainSign free?** Yes. PlainSign is free on Google Play and has no in-app purchases.
+- **Is PlainSign free?** Yes. PlainSign is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSign have ads?** No. PlainSign shows no ads.
 - **Do I need an account?** No. PlainSign works without an account or sign-up.
-- **Does PlainSign work offline?** Yes. The Play listing says it works offline.
+- **Does PlainSign work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -81,7 +81,7 @@ This is a drawing tool. It does not create legally certified electronic signatur
    "name": "Is PlainSign free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainSign is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainSign is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -105,7 +105,7 @@ This is a drawing tool. It does not create legally certified electronic signatur
    "name": "Does PlainSign work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -114,4 +114,4 @@ This is a drawing tool. It does not create legally certified electronic signatur
 
 {% include play-cta.html id="plainsign" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*

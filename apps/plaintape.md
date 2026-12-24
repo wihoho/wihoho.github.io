@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainTape: free Measure Photo app for Android, no ads"
+title: "PlainTape: free Measure Photo app for iPhone & Android, no ads"
 permalink: /apps/plaintape/
 app_id: plaintape
 description: "Measure photo dimensions with a photo ruler: set a scale, draw lines, share PDF"
@@ -9,17 +9,17 @@ generated: true
 ---
 
 {% raw %}
-**Measure Photo: PlainTape** is a free Android app with no ads. Measure photo dimensions with a photo ruler: set a scale, draw lines, share PDF.
+**Measure Photo: PlainTape** is a free iPhone & Android app with no ads. Measure photo dimensions with a photo ruler: set a scale, draw lines, share PDF.
 {% endraw %}
 
 {% include play-cta.html id="plaintape" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainTape free?** Yes. PlainTape is free on Google Play and has no in-app purchases.
+- **Is PlainTape free?** Yes. PlainTape is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainTape have ads?** No. PlainTape shows no ads.
 - **Do I need an account?** No. PlainTape works without an account or sign-up.
-- **Does PlainTape work offline?** Yes. The Play listing says it works offline.
+- **Does PlainTape work offline?** Yes. It works offline.
 
 ## What it does
 
@@ -84,7 +84,7 @@ Lengths taken from a photo are estimates. They are best when the reference lies 
    "name": "Is PlainTape free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainTape is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainTape is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -108,7 +108,7 @@ Lengths taken from a photo are estimates. They are best when the reference lies 
    "name": "Does PlainTape work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   }
  ]
@@ -117,4 +117,4 @@ Lengths taken from a photo are estimates. They are best when the reference lies 
 
 {% include play-cta.html id="plaintape" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*

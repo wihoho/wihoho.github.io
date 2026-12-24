@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "Idle Cafe: Cocoa Peak: free app for Android, no ads"
+title: "Idle Cafe: Cocoa Peak: free app for iPhone & Android, no ads"
 permalink: /apps/idle-cafe-cocoa-peak/
 app_id: idle-cafe-cocoa-peak
 description: "Cozy idle cafe in a snowy lodge. Brew cocoa, pair dishes. No ads, offline."
@@ -9,14 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Idle Cafe: Cocoa Peak** is a free Android app with no ads. Cozy idle cafe in a snowy lodge. Brew cocoa, pair dishes. No ads, offline.
+**Idle Cafe: Cocoa Peak** is a free iPhone & Android app with no ads. Cozy idle cafe in a snowy lodge. Brew cocoa, pair dishes. No ads, offline.
 {% endraw %}
 
 {% include play-cta.html id="idle-cafe-cocoa-peak" content="app-top" %}
 
 ## Quick answers
 
-- **Is Idle Cafe: Cocoa Peak free?** Yes. Idle Cafe: Cocoa Peak is free on Google Play and has no in-app purchases.
+- **Is Idle Cafe: Cocoa Peak free?** Yes. Idle Cafe: Cocoa Peak is free on the App Store and Google Play and has no in-app purchases.
 - **Does Idle Cafe: Cocoa Peak have ads?** No. Idle Cafe: Cocoa Peak shows no ads.
 - **Do I need an account?** No. Idle Cafe: Cocoa Peak works without an account or sign-up.
 
@@ -74,7 +74,7 @@ No ads. No popups. No in-app purchases. No timers. Just a warm idle cafe to come
    "name": "Is Idle Cafe: Cocoa Peak free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Idle Cafe: Cocoa Peak is free on Google Play and has no in-app purchases."
+    "text": "Yes. Idle Cafe: Cocoa Peak is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -99,4 +99,4 @@ No ads. No popups. No in-app purchases. No timers. Just a warm idle cafe to come
 
 {% include play-cta.html id="idle-cafe-cocoa-peak" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*

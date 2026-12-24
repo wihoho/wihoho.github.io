@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainIntro: free Intro Maker app for Android, no ads"
+title: "PlainIntro: free Intro Maker app for iPhone & Android, no ads"
 permalink: /apps/plainintro/
 app_id: plainintro
 description: "Intro maker for your channel: type a name, pick a template, save. No watermark."
@@ -9,18 +9,18 @@ generated: true
 ---
 
 {% raw %}
-**Intro Maker: PlainIntro** is a free Android app with no ads. Intro maker for your channel: type a name, pick a template, save. No watermark.
+**Intro Maker: PlainIntro** is a free iPhone & Android app with no ads. Intro maker for your channel: type a name, pick a template, save. No watermark.
 {% endraw %}
 
 {% include play-cta.html id="plainintro" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainIntro free?** Yes. PlainIntro is free on Google Play and has no in-app purchases.
+- **Is PlainIntro free?** Yes. PlainIntro is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainIntro have ads?** No. PlainIntro shows no ads.
 - **Do I need an account?** No. PlainIntro works without an account or sign-up.
-- **Does PlainIntro work offline?** Yes. The Play listing says it works offline.
-- **Does PlainIntro add a watermark?** No. The Play listing says there is no watermark.
+- **Does PlainIntro work offline?** Yes. It works offline.
+- **Does PlainIntro add a watermark?** No. There is no watermark.
 
 ## What it does
 
@@ -86,7 +86,7 @@ Looking for a video intro maker that lets you finish the job? Type your name and
    "name": "Is PlainIntro free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. PlainIntro is free on Google Play and has no in-app purchases."
+    "text": "Yes. PlainIntro is free on the App Store and Google Play and has no in-app purchases."
    }
   },
   {
@@ -110,7 +110,7 @@ Looking for a video intro maker that lets you finish the job? Type your name and
    "name": "Does PlainIntro work offline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. The Play listing says it works offline."
+    "text": "Yes. It works offline."
    }
   },
   {
@@ -118,7 +118,7 @@ Looking for a video intro maker that lets you finish the job? Type your name and
    "name": "Does PlainIntro add a watermark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The Play listing says there is no watermark."
+    "text": "No. There is no watermark."
    }
   }
  ]
@@ -127,4 +127,4 @@ Looking for a video intro maker that lets you finish the job? Type your name and
 
 {% include play-cta.html id="plainintro" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*
