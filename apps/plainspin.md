@@ -116,4 +116,4 @@ PlainSpin has no internet permission. Your rules and the apps you use never leav
 
 {% include play-cta.html id="plainspin" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 25, 2026.*

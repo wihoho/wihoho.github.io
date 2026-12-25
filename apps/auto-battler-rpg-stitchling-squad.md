@@ -4,7 +4,7 @@ title: "Auto Battler RPG: Stitchlings: free app for iPhone & Android, no ads"
 permalink: /apps/auto-battler-rpg-stitchling-squad/
 app_id: auto-battler-rpg-stitchling-squad
 description: "Free auto battler RPG: no ads, no gems, no timers. Draft plushies, stitch seams."
-image: https://play-lh.googleusercontent.com/pcsb/AEecphYIgLDSmsQwJZ62EUDlgUD9rWXdusE4uGcbXYEb30o5A2O8eec5BaOrTgE4Ho_Wljjl03PNlsCoVJHHISOBjMYPuSwWCUHW
+image: https://play-lh.googleusercontent.com/pcsb/AEecphZ85nmiOG4JdW4pnd6EQO5XEfH6fc2Z-4-q4uzQA74gkFiqeqJtfRyf6zKvKsikezRLQhjl4gGAE5CV3lXeqlvFzK7yFA
 generated: true
 ---
 
@@ -63,4 +63,4 @@ Draft plushies from the shop and drag them onto your quilt. Same-color neighbors
 
 {% include play-cta.html id="auto-battler-rpg-stitchling-squad" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 25, 2026.*

@@ -4,7 +4,7 @@ title: "Tactical RPG: Windhollow Kites: free app for iPhone & Android, no ads"
 permalink: /apps/tactical-kites-windhollow/
 app_id: tactical-kites-windhollow
 description: "Free cozy tactical RPG: no ads, no timers. Read the wind, climb high ground."
-image: https://play-lh.googleusercontent.com/pcsb/AEecphayd-eAwde5dINrcvxiHkJnAvP1v2cBOeimoX6Sul_iwqR1Bl0_NJYHepKq0v3GdYh9NYboSb44Lv7IXFfsC93w2EYwWOU
+image: https://play-lh.googleusercontent.com/pcsb/AEecphZk6hdALj1vPFJc385fr29UlxJRq2fWTvPqdyOQ9sNQ4Vc0B-5ESw_RE-UtjxF8vHnLW8eXx30U7pnzuQNzIkg3yCO0D3bc
 generated: true
 ---
 
@@ -65,4 +65,4 @@ Four animal friends fly kites over the hills to cheer up grumpy clouds. Bramble 
 
 {% include play-cta.html id="tactical-kites-windhollow" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 19, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 25, 2026.*

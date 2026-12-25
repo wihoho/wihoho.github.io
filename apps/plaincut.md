@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainCut: free MP3 Cutter & Editor app for iPhone & Android, no ads"
+title: "PlainCut: MP3 Cutter & Editor app for iPhone & Android, no ads"
 permalink: /apps/plaincut/
 app_id: plaincut
 description: "MP3 cutter, audio editor & ringtone maker: trim, split, merge, mix, video to MP3"
@@ -9,14 +9,13 @@ generated: true
 ---
 
 {% raw %}
-**MP3 Cutter & Editor: PlainCut** is a free iPhone & Android app with no ads. MP3 cutter, audio editor & ringtone maker: trim, split, merge, mix, video to MP3.
+**MP3 Cutter & Editor: PlainCut** is a iPhone & Android app with no ads. MP3 cutter, audio editor & ringtone maker: trim, split, merge, mix, video to MP3.
 {% endraw %}
 
 {% include play-cta.html id="plaincut" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainCut free?** Yes. PlainCut is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainCut have ads?** No. PlainCut shows no ads.
 - **Do I need an account?** No. PlainCut works without an account or sign-up.
 - **Does PlainCut work offline?** Yes. It works offline.
@@ -59,6 +58,14 @@ PlainCut is an MP3 cutter, audio cutter, audio editor and ringtone maker that wo
 - Ringtone maker: set a clip as your ringtone, notification sound or alarm in two taps.
 - Video to MP3: open a video and save just its sound.
 
+### Plaincut pro: one payment, no subscription
+
+Everything above stays free, with no ads and no limits. PlainCut Pro is an optional one-time purchase that adds three time-savers:
+
+- Batch edit: fade, even out loudness, trim silence and convert up to 50 files at once.
+- Split at silences: cut a long recording into parts wherever it goes quiet.
+- Trim silence: remove the quiet at the start and end in one tap.
+
 ### Your own files, on your phone
 
 PlainCut edits the songs, recordings and videos you already have. It is not a music store and doesn't download songs: use only audio you own or have the rights to. Everything happens on your phone. There are no ads, no analytics and no account, and PlainCut has no internet access at all. It asks for no storage permission either: you open files with Android's own file picker (or share them to PlainCut), and results are saved with Android's media library.
@@ -74,14 +81,6 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Is PlainCut free?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. PlainCut is free on the App Store and Google Play and has no in-app purchases."
-   }
-  },
   {
    "@type": "Question",
    "name": "Does PlainCut have ads?",
@@ -120,4 +119,4 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
 
 {% include play-cta.html id="plaincut" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 21, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 25, 2026.*
