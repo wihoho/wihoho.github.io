@@ -24,13 +24,13 @@ generated: true
 ## What it does
 
 {% raw %}
-PlainPassport is a free ID photo maker for passport and visa photos: a UK passport photo, a US visa photo, a China visa photo, an OCI photo, a green card or DV lottery photo and 50+ more sizes. No ads, no account, no subscription, and it works offline.
+PlainPassport is a free ID photo maker for passport and visa photos: a UK passport photo, a US visa photo, a China visa photo, an OCI photo, a green card or DV lottery photo and 60+ more sizes in 41 countries. No ads, no account, no subscription, and it works offline.
 
 PlainPassport is not a government app and is not affiliated with any government or passport office. It helps you make a photo that follows published size rules; the office that issues your document decides whether to accept it.
 
 ### How it works
 
-- Take a picture with your camera app, or choose one from your gallery
+- Take it with the in-app camera: a face outline sized for your document and live hints (too close, too far, tilted, not centred, too dark), front or back camera, self-timer, and several shots to pick from. Or choose a photo from your gallery
 - The passport photo maker finds your face, levels your eyes and sizes your head to the document's rules
 - The background becomes plain white, light grey, blue, red or another backdrop colour
 - Fine-tune it yourself: drag, pinch to zoom, twist or use the slider to rotate, with guides for the head and eye line
@@ -43,29 +43,26 @@ PlainPassport is not a government app and is not affiliated with any government 
 - India: passport, visa and OCI card
 - China: passport and visa
 - Canada, Japan, South Korea, Australia, Brazil, much of Europe and more
+- New: Spain ID card, Schengen visa, Malaysia, Vietnam e-visa, UAE, Egypt, Nigeria, Kenya, Ghana, Jamaica, Colombia and more
 - Common sizes with no country named: 2x2 in, 35x45 mm, 3x4 cm, 4x6 cm, 5x7 cm and others. Need something else? Add a custom size in mm, inches or pixels.
 
 ### Checks before you save
 
-Plain hints that catch common problems: head too small or too large, eye line, tilt, face turned away, eyes closed, big smile, blur, dark or uneven lighting, glare around the eyes, and shoulders cut off. They are hints, not a guarantee.
+Hints for head size, eye line, tilt, face turned away, closed eyes, big smile, blur, uneven light, glare and cut-off shoulders. They are hints, not a guarantee.
 
 ### Ready for online forms and print
 
-- Exact pixel size at 300 dpi, or shrink to a file-size limit such as 240 KB
-- Print sheets for 4×6 in, 5×7 in, A4 and Letter paper, with optional cut lines
-- Save as JPEG or PDF, or print directly
+- 300 dpi, 600 dpi or your own dpi, written into the file; exact pixel sizes and file-size limits such as 240 KB
+- Print sheets for 4×6 in, 5×7 in, A4 and Letter, with optional cut lines
+- Save as JPEG, PNG or PDF, or print directly
 
-### Touch-up brush
+### Touch-up, no beauty filters
 
-Hair edges not quite right? Erase or restore the outline with a brush, then undo if needed.
-
-### No beauty filters
-
-Only brightness and contrast. Passport offices reject retouched pictures, so PlainPassport doesn't add AI edits.
+Fix hair edges with a brush. Only brightness and contrast: offices reject retouched pictures.
 
 ### Private by design
 
-PlainPassport has no internet permission, so your picture can't leave your phone unless you share it yourself. Face finding and background removal run on the device. No account, no analytics, no tracking. Every feature is free.
+PlainPassport has no internet permission, so your picture can't leave your phone unless you share it yourself. The camera is used only while it is open, and face finding and background removal run on the device. No account, no analytics, no tracking. Every feature is free.
 
 ### Official sources
 
@@ -81,6 +78,8 @@ PlainPassport is not a government app and is not affiliated with any government.
 - South Korea: https://www.passport.go.kr/home/kor/contents.do?menuPos=32
 - Australia: https://www.passports.gov.au/help/passport-photos
 - Brazil: https://www.gov.br/pf/pt-br/assuntos/passaporte/legislacao/instrucao-normativa-173
+- Spain (ID card): https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/dni/documentacion-necesaria-para-su-tramitacion/
+- Colombia: https://tramitesmre.cancilleria.gov.co/tramites/enlinea/pasaporte/solicitar.xhtml
 The source for every other document is shown in the app.
 {% endraw %}
 
@@ -127,4 +126,4 @@ The source for every other document is shown in the app.
 
 {% include play-cta.html id="plainpassport" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 18, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 27, 2026.*

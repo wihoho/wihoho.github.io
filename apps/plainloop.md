@@ -126,4 +126,4 @@ Privacy policy: https://wihoho.github.io/privacy/plainloop/
 
 {% include play-cta.html id="plainloop" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 21, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 26, 2026.*

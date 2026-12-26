@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainSky: Night Sky Star Map app for iPhone & Android, no ads"
+title: "PlainSky: free Night Sky Star Map app for iPhone & Android, no ads"
 permalink: /apps/plainsky/
 app_id: plainsky
 description: "Night sky star map for stargazing: point your phone to name constellations"
@@ -9,13 +9,14 @@ generated: true
 ---
 
 {% raw %}
-**Night Sky Star Map: PlainSky** is a iPhone & Android app with no ads. Night sky star map for stargazing: point your phone to name constellations.
+**Night Sky Star Map: PlainSky** is a free iPhone & Android app with no ads. Night sky star map for stargazing: point your phone to name constellations.
 {% endraw %}
 
 {% include play-cta.html id="plainsky" content="app-top" %}
 
 ## Quick answers
 
+- **Is PlainSky free?** Yes. PlainSky is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainSky have ads?** No. PlainSky shows no ads.
 - **Do I need an account?** No. PlainSky works without an account or sign-up.
 - **Does PlainSky work offline?** Yes. It works offline.
@@ -77,6 +78,14 @@ Positions are computed on the phone and are accurate to a fraction of a degree. 
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is PlainSky free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. PlainSky is free on the App Store and Google Play and has no in-app purchases."
+   }
+  },
   {
    "@type": "Question",
    "name": "Does PlainSky have ads?",

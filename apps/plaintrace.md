@@ -3,13 +3,13 @@ layout: app
 title: "PlainTrace: Trace Drawing app for iPhone & Android, no ads"
 permalink: /apps/plaintrace/
 app_id: plaintrace
-description: "Trace drawing made easy: lock a picture over your camera and copy it on paper"
+description: "Trace drawing app: a drawing projector in your phone, picture over camera"
 image: https://play-lh.googleusercontent.com/pcsb/AEecphbldjYXWh1Mi-FawjV4SeJYVYjnCHgJyxmD1AVtUBGyeAhy277krusyjQaw_MEKR_pTOMimsOaiatWOFbk8AbthBUszSA
 generated: true
 ---
 
 {% raw %}
-**Trace Drawing: PlainTrace** is a iPhone & Android app with no ads. Trace drawing made easy: lock a picture over your camera and copy it on paper.
+**Trace Drawing: PlainTrace** is a iPhone & Android app with no ads. Trace drawing app: a drawing projector in your phone, picture over camera.
 {% endraw %}
 
 {% include play-cta.html id="plaintrace" content="app-top" %}
@@ -26,6 +26,8 @@ generated: true
 PlainTrace is a trace drawing app that turns your phone into a simple guide for real paper. Trace drawing starts when you lay a picture over the camera view, lock it in place and copy the lines with your pencil.
 
 Draw easy: trace to sketch any picture while you see where every line goes. It is a friendly way to learn to draw, and a simple drawing tracing app for anyone with paper and a pencil.
+
+Works like a drawing projector in your phone: see the picture over your paper through the camera, then trace it by hand. Tracing your own photos is free. No AI: outlines are made by on-device edge detection, nothing is uploaded, and it works offline.
 
 Every feature is free: no ads, no subscription, no trial, no account. Nothing pops up over your screen while you draw.
 
@@ -53,6 +55,7 @@ Every feature is free: no ads, no subscription, no trial, no account. Nothing po
 - Main buttons sit on the side away from your drawing hand: pick left or right, change it any time
 - Lines in gray, black, red or blue so they stand out on your paper
 - Double-tap with two fingers or tap Reset to fit the picture again
+- Zoom out to the ultra-wide camera on phones that support it
 
 ### Photo to outline
 
@@ -60,11 +63,15 @@ Every feature is free: no ads, no subscription, no trial, no account. Nothing po
 - Make a photo outline in outline or pencil style, with sliders for threshold and line thickness
 - Invert for light lines on dark paper or a chalkboard
 - Then start your sketch trace on paper
+- Take a photo right in the app and turn it into an outline
+- Share an image from any app into PlainTrace to trace it
 - It all runs on your phone: your photos never leave it
 
 ### Templates
 
-- 139 original line drawings: animals, flowers, food, objects, mandalas, letters, shapes and practice strokes
+- Over 250 free templates: people and faces, cartoon-style faces, vehicles, more animals, flowers, food, objects, mandalas, letters, shapes and practice strokes
+- Step-by-step drawings: tap Next and Back to build a picture one step at a time
+- Category chips on the Templates tab to find a picture fast
 - Search them offline and keep your favorites
 - Drawn for PlainTrace and free to use however you like
 
@@ -75,9 +82,7 @@ Every feature is free: no ads, no subscription, no trial, no account. Nothing po
 - Light-box mode: put thin paper on the screen and trace the bright picture underneath, with brightness turned up and the screen locked
 - Projects: recent drawings come back with the same picture, position, size and rotation
 - Capture your drawing and save or share a before/after picture
-- Time-lapse: save your drawing as an animated GIF, one frame every few seconds
-- Practice counter: see how many drawings you've finished
-- Light and dark mode
+- Time-lapse: saved as a sharp MP4 video in your gallery. A recording is kept even if you leave the screen or the app closes
 
 ### Private by design
 
@@ -121,4 +126,4 @@ PlainTrace is not affiliated with any other drawing app.
 
 {% include play-cta.html id="plaintrace" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 5, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 26, 2026.*
