@@ -37,7 +37,7 @@ Everything is free: no account, no ads, nothing to unlock.
 
 - Work: vibrate mode on your office Wi-Fi or during set hours (Mon–Fri, 9:00–18:00). It works as an auto silent scheduler for your week
 - Home: ring again as soon as you join your home Wi-Fi, or every evening from 19:00 to 08:00
-- Home and Work switch by Wi-Fi network or by hours. If you like, add a place too ("where I am now", 100 to 500 m); it is off until you turn it on. Pick "put my sound back after" or keep the new sound
+- Home and Work switch by Wi-Fi network or by hours. If you like, add a place too ("where I am now", 100 to 500 m); it is off until you turn it on. PlainSilent collects location data to switch your sound at your places and Wi-Fi networks, even when the app is closed or not in use; it stays on your phone. "Allow all the time" is optional and keeps places working after a restart. Pick "put my sound back after" or keep the new sound
 
 ### Exact volumes
 
@@ -103,4 +103,4 @@ Whether you want hands-free quiet in the car, a calm workday or an automatic ret
 
 {% include play-cta.html id="plainsilent" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 11, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 25, 2026.*

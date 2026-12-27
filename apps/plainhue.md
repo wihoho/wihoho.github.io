@@ -124,4 +124,4 @@ Colors on a screen are a guide. Screens, light and printing all change how a col
 
 {% include play-cta.html id="plainhue" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 11, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 28, 2026.*

@@ -1,22 +1,21 @@
 ---
 layout: app
-title: "PlainNotes: free Cute Notes app for iPhone & Android, no ads"
+title: "PlainNotes: Cute Notes app for iPhone & Android, no ads"
 permalink: /apps/cutenotes/
 app_id: cutenotes
-description: "Cute notes app: free, no ads. Stickers, pen drawing, pretty papers, PIN lock"
+description: "Cute notes app with no ads: stickers, pen drawing, pretty papers, PIN lock"
 image: https://play-lh.googleusercontent.com/pcsb/AEecphaWKKMZ3w7DIDzR9IUrD_lbXIoNArtnQs5SmAV0MTYsG0VZ9nQunI0eF3DZYmqI7QRqWu6Uifs8Sy2t1Qddm3lG2_ErdmY
 generated: true
 ---
 
 {% raw %}
-**Cute Notes App: PlainNotes** is a free iPhone & Android app with no ads. Cute notes app: free, no ads. Stickers, pen drawing, pretty papers, PIN lock.
+**Cute Notes App: PlainNotes** is a iPhone & Android app with no ads. Cute notes app with no ads: stickers, pen drawing, pretty papers, PIN lock.
 {% endraw %}
 
 {% include play-cta.html id="cutenotes" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainNotes free?** Yes. PlainNotes is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainNotes have ads?** No. PlainNotes shows no ads.
 - **Do I need an account?** No. PlainNotes works without an account or sign-up.
 
@@ -33,7 +32,7 @@ Every note saves itself while you type. Close the app, switch away or turn off t
 
 - 30 papers: plain pastels, lined, grid, dots, hearts, stars, gingham, stripes and more
 - 10 cute fonts, from neat print to handwriting
-- 49 hand-drawn stickers: hearts, flowers, animals, food, weather, stars and badges. Drag, resize and turn them on the page
+- 55 hand-drawn stickers: hearts, flowers, animals, food, weather, stars and badges. Drag, resize and turn them on the page
 - Place your own photos anywhere on the page, use a photo as your paper, and keep favourites in My stickers
 - Light and dark mode
 
@@ -90,11 +89,14 @@ Every note saves itself while you type. Close the app, switch away or turn off t
 - A one-tap New note / To-do widget to start writing straight away
 - With the PIN lock on, widgets hide your notes and show a lock instead
 
+### Plainnotes pro (optional, one payment)
+
+- 200 stickers in 11 packs (bunnies, puppies, kittens), 16 page templates, 24 papers, 8 fonts, 24 washi tapes, 12 stamps and a sticker maker
+- Pay once, no subscription. The rest stays free, with no ads
+
 ### Your notes stay on your phone
 
 PlainNotes works without an account and without internet. It does not have internet permission at all, so your notes are not uploaded anywhere. Backups only go where you put them.
-
-Made for students, planners, journal lovers and anyone who wants a notepad that feels like their own.
 {% endraw %}
 
 <script type="application/ld+json">
@@ -102,14 +104,6 @@ Made for students, planners, journal lovers and anyone who wants a notepad that 
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Is PlainNotes free?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. PlainNotes is free on the App Store and Google Play and has no in-app purchases."
-   }
-  },
   {
    "@type": "Question",
    "name": "Does PlainNotes have ads?",
@@ -132,4 +126,4 @@ Made for students, planners, journal lovers and anyone who wants a notepad that 
 
 {% include play-cta.html id="cutenotes" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 21, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 27, 2026.*

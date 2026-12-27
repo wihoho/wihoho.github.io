@@ -1,6 +1,6 @@
 ---
 layout: app
-title: "PlainFlip: free 2D Animation app for iPhone & Android, no ads"
+title: "PlainFlip: 2D Animation app for iPhone & Android, no ads"
 permalink: /apps/plainflip/
 app_id: plainflip
 description: "2D animation with layers and sound. No watermark, works offline."
@@ -9,14 +9,13 @@ generated: true
 ---
 
 {% raw %}
-**2D Animation: PlainFlip** is a free iPhone & Android app with no ads. 2D animation with layers and sound. No watermark, works offline.
+**2D Animation: PlainFlip** is a iPhone & Android app with no ads. 2D animation with layers and sound. No watermark, works offline.
 {% endraw %}
 
 {% include play-cta.html id="plainflip" content="app-top" %}
 
 ## Quick answers
 
-- **Is PlainFlip free?** Yes. PlainFlip is free on the App Store and Google Play and has no in-app purchases.
 - **Does PlainFlip have ads?** No. PlainFlip shows no ads.
 - **Do I need an account?** No. PlainFlip works without an account or sign-up.
 - **Does PlainFlip work offline?** Yes. It works offline.
@@ -88,14 +87,6 @@ PlainFlip has no internet permission, so your drawings can't leave your phone un
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Is PlainFlip free?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes. PlainFlip is free on the App Store and Google Play and has no in-app purchases."
-   }
-  },
   {
    "@type": "Question",
    "name": "Does PlainFlip have ads?",

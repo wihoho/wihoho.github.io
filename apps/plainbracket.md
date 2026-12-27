@@ -33,6 +33,7 @@ PlainBracket is a tournament maker for knockout brackets, leagues and round robi
 - Groups + knockout: group tables first, then the best go through to a bracket
 - Random draw, or keep your own order as the seeding
 - Third-place match, and your own points for a win, a draw and a loss
+- Change knockout pairings and group crossings before a round starts
 
 ### Scores and standings
 
@@ -40,12 +41,14 @@ PlainBracket is a tournament maker for knockout brackets, leagues and round robi
 - Penalty shootouts when a knockout match ends level
 - The bracket fills itself in as results come in; change an old score and everything after it updates
 - League table with played, won, drawn, lost, goal difference and points, sorted by points, goal difference, goals scored and head-to-head
-- Scorers for each match and a top-scorers list
-- Dates, times and venues for every match, or schedule all the rounds at once
+- Scorers and assists for each match, with top scorers, top assists and most goal contributions
+- Pick your Best Player, with a suggestion from the rankings
+- Dates, times and venues without entering a score, or schedule all the rounds at once
+- Drag matches into your own playing order
 
 ### Teams your way
 
-- Team logos from your own pictures (picked with the system photo picker, no storage permission)
+- Big, clear team logos from your own pictures (picked with the system photo picker, no storage permission)
 - Team colours and player lists
 - Duplicate a tournament for the next season with the same teams
 
@@ -64,7 +67,7 @@ PlainBracket is a tournament maker for knockout brackets, leagues and round robi
 
 ### Plainbracket pro: one payment, no subscription
 
-An optional one-time purchase adds Swiss system tournaments (no rematches, Buchholz and Sonneborn-Berger tie-breaks, byes and withdrawals), a big-screen event display for a TV or projector, and branded posters with your club logo. Pay once, keep it. Everything above stays free.
+An optional one-time purchase adds Swiss system tournaments (no rematches, Buchholz and Sonneborn-Berger tie-breaks, byes and withdrawals), a big-screen event display for a TV or projector, a fixture editor to choose who plays whom in leagues and group stages, and branded posters with your club logo. Pay once, keep it. Everything above stays free.
 
 ### Private by design
 
@@ -108,4 +111,4 @@ Made for football and futsal, basketball, volleyball, tennis and padel, table te
 
 {% include play-cta.html id="plainbracket" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 25, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 27, 2026.*

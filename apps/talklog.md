@@ -23,36 +23,36 @@ generated: true
 ## What it does
 
 {% raw %}
-TalkLog is a voice recorder unlimited by time or count, made so you never lose a recording. Use this voice recorder app for two-hour talks, lectures, interviews or bedtime chats with your child: there is no length cap, audio is written to your phone as you go, and it keeps recording with your screen off or the app in the background.
+TalkLog is a voice recorder made so you never lose a recording, with no limit on length or on how many you keep. Use it for two-hour talks, lectures, interviews or bedtime chats with your child: audio is written to your phone as you go, and it keeps recording with your screen off or the app in the background.
 
-Every recording can also be transcribed: an audio recorder with speech to text built in, giving a speaker-labelled transcript and a summary card.
+Unlike a plain audio recorder, TalkLog also turns speech to text. Every recording can be transcribed into a speaker-labelled transcript with a summary card, so think of each one as a voice memo that comes with its own transcript and summary.
 
 ### A long voice recorder that doesn't lose things
 
 - No time limit per recording, no cap on how many you keep
 - Saved to your phone as you go, in small pieces: if the phone runs out of battery or the app is closed, everything up to that moment is kept and recovered on the next start
-- Keeps recording with the screen off, with a notification showing the timer, Pause and Stop
+- Record audio with the screen off, with a notification showing the timer, Pause and Stop
 - Warns you if the phone is almost full or another app takes the microphone, and saves what you have
 - One-tap Record widget for your home screen, plus a Record shortcut on the app icon
 - Import audio files (m4a, mp3, wav, ogg, flac and more) or share them to TalkLog from other apps
 
 ### Transcripts with speaker labels
 
-TalkLog is a conversation recorder with transcript: every voice gets a label, so you can see who spoke and when. Voice to text works on what you record or import.
+Every voice gets a label, so you can see who spoke and when. Quick voice notes and long talks are treated the same way: transcription works on what you record or import.
 
 - Rename voices (Speaker 1 → Dad, Speaker 2 → Duoduo)
 - Tap any line to play audio from that moment
 - Search inside one transcript or across all your recordings
 - Add "names & words" (a child's name, course terms, a client's name) so they are spelled right
-- As an audio to text converter it also works on long recordings: it runs 10 minutes at a time in the background, and a part that fails waits and tries again by itself. Audio is never deleted when transcription fails
+- Long recordings work too: transcription runs 10 minutes at a time in the background, and a part that fails waits and tries again by itself. Audio is never deleted when transcription fails
 
 ### A summary card for every recording
 
-- What you talked about in a few sentences, topics, memorable quotes and follow-ups
-- Pick a mode for each card:
+Each card gives you what you talked about in a few sentences, topics, memorable quotes and follow-ups. Pick a mode for each card, whether you use TalkLog as a lecture recorder or for a chat at home:
+
 - Conversation mode: ideas and decisions
-- Lecture mode: key points, handy if TalkLog is your lecture recorder
-- Interview mode: key answers, for when you use it as an interview recorder
+- Lecture mode: key points
+- Interview mode: key answers
 - Bedtime chat mode: how your child felt, their best lines and what to pick up tomorrow
 
 ### Export everything
@@ -63,7 +63,7 @@ TalkLog is a conversation recorder with transcript: every voice gets a label, so
 
 ### Private by default
 
-Your recordings are stored only on your phone. No account, no ads. When you transcribe, the audio (10 minutes at a time) and your names & words hint are sent to our AI service, which uses Google Gemini. To fix problems and improve results, our server keeps what you send, including the audio, and the answer for 14 days, then deletes it automatically. Only the developer can see it. Transcription can be switched off in Settings; recording, playback, import and audio export work without a connection. Each phone gets a daily allowance of AI parts (one per 10 minutes of audio, plus one per summary); recording itself has no limit.
+Your recordings are stored only on your phone. No account, no ads. When you transcribe, the audio (10 minutes at a time) and your names & words hint are sent to our AI service, which uses Google Gemini. To fix problems and improve results, our server keeps what you send, including the audio, and the answer for 14 days, then deletes it automatically. Only the developer can see it. Transcription can be switched off in Settings; as a sound recorder, TalkLog keeps recording, playback, import and audio export working without a connection. Each phone gets a daily allowance of AI parts (one per 10 minutes of audio, plus one per summary); recording itself has no limit.
 
 Please ask people before you record them. TalkLog does not record phone calls.
 {% endraw %}
