@@ -44,6 +44,7 @@ PlainPlan is a free 2D floor plan maker and floor plan creator for Android with 
 - Select several walls, rooms and furniture with a long-press drag, then move, duplicate or delete them together
 - Drag corners, walls, doors and furniture; pinch to zoom, two fingers to pan
 - Undo and redo, one step at a time. Eraser tool. Split a wall in two
+- Tap an object for a compact options bar that keeps your plan in view; drag exactly what you touch, never its neighbours
 
 ### Doors, windows and 80 furniture items
 
@@ -122,4 +123,4 @@ Use it as a 2D house plan drawing app, a room layout planner, a house planner or
 
 {% include play-cta.html id="plainplan" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 24, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 28, 2026.*

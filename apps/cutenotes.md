@@ -126,4 +126,4 @@ PlainNotes works without an account and without internet. It does not have inter
 
 {% include play-cta.html id="cutenotes" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 27, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 28, 2026.*

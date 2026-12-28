@@ -67,7 +67,7 @@ PlainBracket is a tournament maker for knockout brackets, leagues and round robi
 
 ### Plainbracket pro: one payment, no subscription
 
-An optional one-time purchase adds Swiss system tournaments (no rematches, Buchholz and Sonneborn-Berger tie-breaks, byes and withdrawals), a big-screen event display for a TV or projector, a fixture editor to choose who plays whom in leagues and group stages, and branded posters with your club logo. Pay once, keep it. Everything above stays free.
+An optional one-time purchase adds result and champion cards to post (square or story), winner certificates to print as a PDF, all-time records across every season you've played, Swiss system tournaments (Buchholz and Sonneborn-Berger tie-breaks), a big-screen event display for a TV or projector, and a fixture editor for leagues and group stages. Pay once, keep it. Everything above stays free.
 
 ### Private by design
 
@@ -111,4 +111,4 @@ Made for football and futsal, basketball, volleyball, tennis and padel, table te
 
 {% include play-cta.html id="plainbracket" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 27, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 28, 2026.*

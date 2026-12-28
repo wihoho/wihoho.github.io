@@ -1,15 +1,15 @@
 ---
 layout: app
-title: "Event Creator: free AI Calendar app for Android, no ads"
+title: "Event Creator: free Photo Calendar app for Android, no ads"
 permalink: /apps/event-creator/
 app_id: event-creator
-description: "Event creator that turns screenshots, photos and text into calendar events"
+description: "Photo to calendar: turn screenshots, flyers & schedules into Google Calendar"
 image: https://play-lh.googleusercontent.com/QCh7H-Ndb5jKozLA2Gy35--C8oyV_l1DyU6DljlJ_3Hx5jP_jBunksHkmmk-N4ECDr7vg6Mm1LGz8pZ1cJDk
 generated: true
 ---
 
 {% raw %}
-**AI Calendar: Event Creator** is a free Android app with no ads. Event creator that turns screenshots, photos and text into calendar events.
+**Photo Calendar: Event Creator** is a free Android app with no ads. Photo to calendar: turn screenshots, flyers & schedules into Google Calendar.
 {% endraw %}
 
 {% include play-cta.html id="event-creator" content="app-top" %}
@@ -23,11 +23,11 @@ generated: true
 ## What it does
 
 {% raw %}
-Event Creator turns a screenshot or photo into a calendar event in one tap. Saw something in a chat, an email, on a flyer or a ticket? Share it and the title, date, time and place are filled in for you. No retyping.
+Turn any photo to calendar in one tap with Event Creator. Use this fast screenshot to calendar tool for flyers, posters, group chats, tickets and confirmation emails—the title, date, time and place are filled in for you with no retyping.
 
-Use it as a calendar scanner for anything: a poster, an image from a group chat, a booking confirmation or a few lines of text.
+Whether you need an image to calendar helper, a flyer to calendar tool, or a calendar scanner for printed posters and booking confirmations, Event Creator reads the details and builds a clean, editable card before anything is saved.
 
-Prefer talking or pasting? Hold the mic and say your plan, and Event Creator builds an editable card. Or paste a few lines of text and get the same result.
+Prefer speaking or pasting text? Use it as a voice calendar app by holding the mic to say your plan, or share a message for quick AI text to calendar extraction. As an AI event creator, it pulls out titles, times, locations and notes without manual typing.
 
 ### How it works
 
@@ -107,4 +107,4 @@ Event Creator uses AI, so check the details before you save.
 
 {% include play-cta.html id="event-creator" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 22, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 28, 2026.*

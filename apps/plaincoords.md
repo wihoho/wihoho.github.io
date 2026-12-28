@@ -1,15 +1,15 @@
 ---
 layout: app
-title: "PlainCoords: free GPS Converter app for iPhone & Android, no ads"
+title: "PlainCoords: free MGRS Converter app for iPhone & Android, no ads"
 permalink: /apps/plaincoords/
 app_id: plaincoords
-description: "GPS converter for coordinates: lat long, DMS, UTM, MGRS and Maidenhead. Offline."
+description: "Convert MGRS, UTM, lat long and DMS coordinates at once. Works offline."
 image: https://play-lh.googleusercontent.com/1qqhtWhTtQHZAeJuWpKOf4BKzj1BQfdt7I_YdnOd4VSUAf5jJJSbzDpI6F5tYqyFWXSO6glA6ZI2CVCMlsOf
 generated: true
 ---
 
 {% raw %}
-**GPS Converter: PlainCoords** is a free iPhone & Android app with no ads. GPS converter for coordinates: lat long, DMS, UTM, MGRS and Maidenhead. Offline.
+**MGRS Converter: PlainCoords** is a free iPhone & Android app with no ads. Convert MGRS, UTM, lat long and DMS coordinates at once. Works offline.
 {% endraw %}
 
 {% include play-cta.html id="plaincoords" content="app-top" %}
@@ -24,7 +24,9 @@ generated: true
 ## What it does
 
 {% raw %}
-PlainCoords is a GPS converter for coordinates: type or paste a position in any format and see it in every other one at once. Decimal lat long, degrees and minutes, DMS, UTM, MGRS, Plus Code, Maidenhead grid squares and Geohash. It works offline, opens straight to the converter, and has no ads, no account and no sign-up.
+PlainCoords is an MGRS and GPS coordinate converter: type or paste a position in any format and see it in every other one at once. Read an MGRS grid off a paper map, check it as lat long, or convert between MGRS, UTM and DMS on one screen.
+
+It also handles decimal degrees, degrees and minutes, Plus Code, Maidenhead grid squares and Geohash. It works offline, opens straight to the converter, and has no ads, no account and no sign-up.
 
 ### Any format in
 
@@ -32,29 +34,29 @@ Paste whatever you have and PlainCoords works out what it is:
 
 - Decimal degrees: 48.8582, 2.2945 or -33.857 151.215
 - Degrees, minutes, seconds: 40°26′46″N 79°58′56″W, with or without symbols, letters before or after
-- Degrees and decimal minutes: N 1° 17.000′ E 103° 51.000′
+- Degrees with decimal minutes: N 1° 17.000′ E 103° 51.000′
 - UTM: 31U 448251 5411932 (zone with band letter or N/S)
 - MGRS / USNG: 31U DQ 48251 11932, with or without spaces, at any precision
-- Plus Code (full codes), Maidenhead QTH locators like FN31pr, and Geohash
-- geo: links and map links with a position in them
-If something can be read two ways (a grid square that is also a geohash), it says so and lets you switch.
+- Plus Code (full codes), Maidenhead QTH locators like FN31pr and Geohash
+- geo: links and map links with a position inside them
+If something can be read two ways (a grid square that is also a geohash), it says so, then lets you switch.
 
 ### Every format out
 
-- One big, clear readout in the format you choose, so you can read it out over a radio or copy it into a form
-- All the other formats listed under it: tap any line to copy it
-- Share every format at once as text, or open the spot in your map app
-- DMS to decimal, decimal to DMS, lat long to UTM, UTM to MGRS: all in one screen
+- One big, clear readout in your chosen format: read it over a radio or copy it into a form
+- Every other format listed beneath it: tap any line to copy
+- Share all formats as text, or open the spot in your map app
+- DMS to decimal, decimal to DMS, lat long to UTM, UTM to MGRS: one screen
 
 ### Where am i?
 
-The Here tab shows your own GPS position in every format, with its accuracy and GPS altitude, and follows you as you move. Location is asked for only when you tap "Use my location", and only while the app is open.
+The Here tab shows your own GPS position in every format, with its accuracy and GPS altitude, follows you as you move, and lets you copy any format. Location is asked for only when you tap "Use my location", and only while the app is open.
 
 ### Saved places, distance and bearing
 
 - Save any coordinate or your current position with a name
 - Add a place by typing any format, for example a QTH locator or an MGRS grid from a paper map
-- See the distance and bearing between two saved places (WGS84 ellipsoid, accurate to the metre), plus the distance and bearing to every other place
+- See the distance and bearing between two saved places (WGS84 ellipsoid, accurate to the metre), plus distance and bearing to every other place
 - Rename, delete with undo
 - Export all places as CSV (every format in its own column), GPX waypoints for GPS units and hiking apps, or KML for globe and map apps
 
