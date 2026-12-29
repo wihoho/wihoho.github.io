@@ -111,4 +111,4 @@ It suits families who want motivation for homework and practice, an allowance an
 
 {% include play-cta.html id="starlight" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 7, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 26, 2026.*

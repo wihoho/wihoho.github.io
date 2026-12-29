@@ -109,4 +109,4 @@ Ideal for family board games, tabletop role-playing campaigns, party games, clas
 
 {% include play-cta.html id="plaindice" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Nov 15, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 29, 2026.*

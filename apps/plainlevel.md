@@ -24,7 +24,7 @@ generated: true
 ## What it does
 
 {% raw %}
-PlainLevel is an angle finder that opens straight to a bubble level: no splash screen, no video before the tool, no consent pop-ups, no trial and no sign-up. Lay your phone on a shelf, a table or a picture frame and this angle finder shows at once which side is high and by how much. Everything in the app is available to everyone, including the camera level.
+PlainLevel is a phone angle finder that opens straight to a bubble level, with no splash screen, no video before the tool, no consent pop-ups, no trial and no sign-up. Set the phone on a shelf, a table or a picture frame and the angle finder shows at once which side is high and by how much. Everything in the app is available to everyone, including the camera.
 
 ### Bubble level and spirit level
 
@@ -32,23 +32,23 @@ PlainLevel is an angle finder that opens straight to a bubble level: no splash s
 - Stand the phone on any edge: a long vial, like a carpenter's spirit level, for shelves, frames and worktops
 - Big, steady numbers in degrees, smoothed so they don't jump around, but quick when you move
 - Says which side is high ("Right side is high"), so you know which way to adjust
-- Turns green with a click and a buzz when it is level; choose how strict that is (0.1° to 1°)
-- Hold a reading to read it after you take the phone away
+- Turns green with a click and a buzz when the surface is flat; choose how strict that is (0.1° to 1°)
+- Hold a reading to keep it on screen after you take the phone away
 
-Use it as a bubble level app when you hang a shelf, or as a level app for Android that keeps working with no signal.
+Hanging a shelf? PlainLevel works as a bubble level app that keeps going with no signal, so it is a handy level tool for any room or job site.
 
 ### Calibration you can see
 
 Every phone's sensor is a little off. PlainLevel calibrates in two steps: measure, turn the phone half a turn on the same spot, measure again. The two readings cancel out the tilt of the table, so it doesn't need to be flat. Your calibration is kept after a restart. The app shows when it was calibrated and by how much your phone was off, and you can reset it any time. A quick one-step zero is there too.
 
-### Angle finder, inclinometer and roof pitch
+### Inclinometer and roof pitch
 
 - Lay the phone's edge along a slope, a rafter or a ramp
 - Read the angle in degrees, the slope in percent, the roof pitch (like 6 : 12) and the rise in mm per metre or inches per foot
 - Long edge or short edge, and "Set zero" to measure one angle against another
 - Handy for stairs, roofs, garden paths and drainage
 
-Measure a ramp or a rafter and you have a clinometer app and angle meter in your pocket, with numbers you can save and write down.
+Hold the phone against a ramp or a rafter and your pocket holds a clinometer and an angle meter. On a roof it works as a roof pitch gauge, giving you rise over run without any maths.
 
 ### Camera level
 
@@ -62,7 +62,7 @@ Measure a ramp or a rafter and you have a clinometer app and angle meter in your
 - Photos from the camera are kept with their reading
 - Rename, delete with undo, and export everything as a CSV file for a spreadsheet
 
-Having a clinometer and bubble level in one app means a single tool for flat jobs and sloped ones.
+Flat jobs and sloped ones are covered by a single tool.
 
 ### Private and simple
 

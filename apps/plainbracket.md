@@ -51,6 +51,7 @@ PlainBracket is a tournament maker for knockout brackets, leagues and round robi
 - Big, clear team logos from your own pictures (picked with the system photo picker, no storage permission)
 - Team colours and player lists
 - Duplicate a tournament for the next season with the same teams
+- Your own tournament logo, and a big trophy for the champion
 
 ### Share it
 
@@ -111,4 +112,4 @@ Made for football and futsal, basketball, volleyball, tennis and padel, table te
 
 {% include play-cta.html id="plainbracket" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 29, 2026.*
