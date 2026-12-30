@@ -60,8 +60,9 @@ PlainCut is an MP3 cutter, audio cutter, audio editor and ringtone maker that wo
 
 ### Plaincut pro: one payment, no subscription
 
-Everything above stays free, with no ads and no limits. PlainCut Pro is an optional one-time purchase that adds three time-savers:
+Everything above stays free, with no ads and no limits. PlainCut Pro is an optional one-time purchase that adds:
 
+- AI vocal remover: make an instrumental (karaoke) or keep just the vocals, separated on your phone by an on-device AI model. Free users can hear a 36-second preview.
 - Batch edit: fade, even out loudness, trim silence and convert up to 50 files at once.
 - Split at silences: cut a long recording into parts wherever it goes quiet.
 - Trim silence: remove the quiet at the start and end in one tap.
@@ -119,4 +120,4 @@ PlainCut edits the songs, recordings and videos you already have. It is not a mu
 
 {% include play-cta.html id="plaincut" content="app" %}
 
-*Facts on this page come from the App Store and Google Play listings, updated Dec 28, 2026.*
+*Facts on this page come from the App Store and Google Play listings, updated Dec 30, 2026.*

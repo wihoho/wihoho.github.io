@@ -30,6 +30,7 @@ Cast videos to your TV, play a music playlist, or show a photo slideshow in a fe
 ### What it does
 
 - Finds TVs on your Wi-Fi automatically: TVs and sticks with built-in Cast, and smart TVs that support DLNA/UPnP media playback. Network media players with a remote-control API are supported in beta.
+- Works on your phone's hotspot and on Wi-Fi without internet: connect the TV to your phone and cast.
 - Videos of any length: play, pause, seek, skip and change the TV volume from your phone.
 - Subtitles: add an .srt or .vtt file to any video (Cast devices and many DLNA smart TVs).
 - Picks up where you left off: each video resumes where you stopped watching.
@@ -88,4 +89,4 @@ No account, no ads, no analytics. Your files go straight from your phone to your
 
 {% include play-cta.html id="plaincast" content="app" %}
 
-*Facts on this page come from the Google Play listing, updated Dec 15, 2026.*
+*Facts on this page come from the Google Play listing, updated Dec 30, 2026.*
